@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "partycore-audio-lab"
+version = "0.1.0"
+description = "Breakcore-style audio structure analysis lab for Partycore timelines"
+requires-python = ">=3.10"
+dependencies = [
+    "librosa>=0.10",
+    "numpy>=1.26",
+    "pandas>=2.1",
+    "scipy>=1.11",
+    "scikit-learn>=1.4",
+    "matplotlib>=3.8",
+    "soundfile>=0.12",
+    "audioread>=3.0",
+]
+
+[project.scripts]
+partycore-audio = "partycore_audio_lab.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

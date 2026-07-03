@@ -1,0 +1,1451 @@
+# === pkg/features === (from features.cpython-314.pyc)
+
+## STRUCTURE
+# code object: <module>
+# argcount=0 posonly=0 kwonly=0
+# varnames=()
+# names=('__future__', 'annotations', 'math', 'dataclasses', 'dataclass', 'pathlib', 'Path', 'numpy', 'np', 'pandas', 'pd', 'AudioData', 'load_audio', '_minmax', '_cosine_similarity_matrix', '_tonal_focus', 'compute_window_features', 'style_label', 'add_style_labels')
+# literal consts=[0, ('annotations',), None, ('dataclass',), ('Path',), True, ('frozen',), 'AudioData', (22050,), (4.0, 2.0, 1024)]
+
+  # code object: AudioData
+  # docstring: 'AudioData'
+  # argcount=0 posonly=0 kwonly=0
+  # varnames=()
+  # names=('__name__', '__module__', '__qualname__', '__firstlineno__', '__annotations__', '__static_attributes__')
+  # literal consts=['AudioData', 'Path', 'path', 'np.ndarray', 'y', 'int', 'sr', 'float', 'duration_sec', (), None]
+
+  # code object: __annotate__
+  # argcount=1 posonly=1 kwonly=0
+  # varnames=('format',)
+  # names=()
+  # literal consts=[2, 'path', 'str | Path', 'sr', 'int', 'return', 'AudioData']
+
+  # code object: load_audio
+  # argcount=2 posonly=0 kwonly=0
+  # varnames=('path', 'sr', 'librosa', 'audio_path', 'y', 'loaded_sr', 'duration')
+  # names=('librosa', 'Path', 'load', 'float', 'get_duration', 'AudioData')
+  # literal consts=[0, None, True, ('sr', 'mono'), ('y', 'sr'), ('path', 'y', 'sr', 'duration_sec')]
+
+  # code object: __annotate__
+  # argcount=1 posonly=1 kwonly=0
+  # varnames=('format',)
+  # names=()
+  # literal consts=[2, 'values', 'np.ndarray', 'return']
+
+  # code object: _minmax
+  # argcount=1 posonly=0 kwonly=0
+  # varnames=('values', 'arr', 'lo', 'hi')
+  # names=('np', 'asarray', 'float', 'nanmin', 'nanmax', 'isfinite', 'abs', 'zeros_like')
+  # literal consts=[('dtype',), 1e-12]
+
+  # code object: __annotate__
+  # argcount=1 posonly=1 kwonly=0
+  # varnames=('format',)
+  # names=()
+  # literal consts=[2, 'x', 'np.ndarray', 'return']
+
+  # code object: _cosine_similarity_matrix
+  # argcount=1 posonly=0 kwonly=0
+  # varnames=('x', 'norm', 'xn')
+  # names=('np', 'linalg', 'norm', 'clip', 'T')
+  # literal consts=[1, True, ('axis', 'keepdims'), 1e-12, 1.0, -1.0]
+
+  # code object: __annotate__
+  # argcount=1 posonly=1 kwonly=0
+  # varnames=('format',)
+  # names=()
+  # literal consts=[2, 'chroma_window', 'np.ndarray', 'return', 'float']
+
+  # code object: _tonal_focus
+  # argcount=1 posonly=0 kwonly=0
+  # varnames=('chroma_window', 'chroma_mean', 'probs', 'entropy')
+  # names=('mean', 'sum', 'np', 'log2', 'math', 'float')
+  # literal consts=[1, ('axis',), 1e-12, 1.0]
+
+  # code object: __annotate__
+  # argcount=1 posonly=1 kwonly=0
+  # varnames=('format',)
+  # names=()
+  # literal consts=[2, 'audio', 'AudioData', 'window_sec', 'float', 'hop_sec', 'frame_hop', 'int', 'return', 'tuple[pd.DataFrame, np.ndarray]']
+
+  # code object: compute_window_features
+  # argcount=4 posonly=0 kwonly=0
+  # varnames=('audio', 'window_sec', 'hop_sec', 'frame_hop', 'librosa', 'y', 'sr', 'rms', 'centroid', 'flatness', 'zcr', 'onset_env', 'onset_frames', 'onset_times', 'chroma', 'mfcc', 'harmonic', 'percussive', 'harmonic_rms', 'percussive_rms', 'frame_count', 'frame_times', 'rows', 'embeddings', 'last_start', 'starts', 'start', 'end', 'idx', 'harmonic_mean', 'percussive_mean', 'total', 'onset_rate', 'chroma_window', 'mfcc_window', 'df', 'base_cols', 'col', 'embedding_array', 'semantic', 'combined', 'similarity', 'adjacent_distance', 'previous_similarity', 'i')
+  # names=('librosa', 'y', 'sr', 'feature', 'rms', 'spectral_centroid', 'spectral_flatness', 'zero_crossing_rate', 'onset', 'onset_strength', 'onset_detect', 'frames_to_time', 'chroma_stft', 'mfcc', 'effects', 'hpss', 'min', 'len', 'shape', 'np', 'arange', 'max', 'duration_sec', 'array', 'where', 'float', 'mean', 'sum', 'append', '_tonal_focus', 'concatenate', 'pd', 'DataFrame', 'empty', 'ValueError', 'path', '_minmax', 'to_numpy', 'clip', 'asarray', '_cosine_similarity_matrix', 'zeros', 'diag', 'range')
+  # literal consts=[0, None, 2048, ('y', 'frame_length', 'hop_length'), ('y', 'sr', 'hop_length'), ('y', 'hop_length'), ('frame_length', 'hop_length'), False, ('onset_envelope', 'sr', 'hop_length', 'backtrack'), ('sr', 'hop_length'), ('y', 'sr', 'n_mfcc', 'hop_length'), 0.0, 1e-09, 1e-12, slice(None, None, None), 'start_sec', 'end_sec', 'rms', 'onset_rate', 'onset_strength', 'spectral_centroid', 'spectral_flatness', 'zero_crossing_rate', 'percussive_ratio', 'harmonic_ratio', 'tonal_focus', ('axis',), 'No analysis windows could be created for ', '_01', 0.4, 'rms_01', 0.35, 'onset_rate_01', 0.25, 'onset_strength_01', 1.0, 'intensity_01', 0.65, 'percussive_ratio_01', 'rhythm_density_01', 0.45, 'spectral_flatness_01', 0.3, 'zero_crossing_rate_01', 'spectral_centroid_01', 'noise_glitch_01', 'tonal_focus_01', 'melody_focus_01', 'percussive_focus_01', ('dtype',), ('k',), slice(1, None, None), 'style_change_score_01', 'material_similarity_score_01', ('rms', 'onset_rate', 'onset_strength', 'spectral_centroid', 'spectral_flatness', 'zero_crossing_rate', 'percussive_ratio', 'harmonic_ratio', 'tonal_focus'), ('intensity_01', 'rhythm_density_01', 'noise_glitch_01', 'melody_focus_01', 'percussive_focus_01'), -1]
+
+  # code object: __annotate__
+  # argcount=1 posonly=1 kwonly=0
+  # varnames=('format',)
+  # names=()
+  # literal consts=[2, 'row', 'pd.Series', 'return', 'str']
+
+  # code object: style_label
+  # docstring: 'rhythm_density_01'
+  # argcount=1 posonly=0 kwonly=0
+  # varnames=('row', 'parts')
+  # names=('append', 'join')
+  # literal consts=['rhythm_density_01', 0.66, 'dense breaks', 0.38, 'active rhythm', 'open/low-density', 'noise_glitch_01', 0.62, 'glitch/noise-bright', 'melody_focus_01', 0.5, 'melody-forward', 'intensity_01', 'high pressure', 0.33, 'low pressure', ' + ']
+
+  # code object: __annotate__
+  # argcount=1 posonly=1 kwonly=0
+  # varnames=('format',)
+  # names=()
+  # literal consts=[2, 'df', 'pd.DataFrame', 'return']
+
+  # code object: add_style_labels
+  # argcount=1 posonly=0 kwonly=0
+  # varnames=('df', 'out')
+  # names=('copy', 'apply', 'style_label')
+  # literal consts=[1, ('axis',), 'style_state']
+
+
+## FULL DISASSEMBLY
+  0           RESUME                   0
+
+  1           LOAD_SMALL_INT           0
+              LOAD_CONST               1 (('annotations',))
+              IMPORT_NAME              0 (__future__)
+              IMPORT_FROM              1 (annotations)
+              STORE_NAME               1 (annotations)
+              POP_TOP
+
+  3           LOAD_SMALL_INT           0
+              LOAD_CONST               2 (None)
+              IMPORT_NAME              2 (math)
+              STORE_NAME               2 (math)
+
+  4           LOAD_SMALL_INT           0
+              LOAD_CONST               3 (('dataclass',))
+              IMPORT_NAME              3 (dataclasses)
+              IMPORT_FROM              4 (dataclass)
+              STORE_NAME               4 (dataclass)
+              POP_TOP
+
+  5           LOAD_SMALL_INT           0
+              LOAD_CONST               4 (('Path',))
+              IMPORT_NAME              5 (pathlib)
+              IMPORT_FROM              6 (Path)
+              STORE_NAME               6 (Path)
+              POP_TOP
+
+  7           LOAD_SMALL_INT           0
+              LOAD_CONST               2 (None)
+              IMPORT_NAME              7 (numpy)
+              STORE_NAME               8 (np)
+
+  8           LOAD_SMALL_INT           0
+              LOAD_CONST               2 (None)
+              IMPORT_NAME              9 (pandas)
+              STORE_NAME              10 (pd)
+
+ 11           LOAD_NAME                4 (dataclass)
+              PUSH_NULL
+              LOAD_CONST               5 (True)
+              LOAD_CONST               6 (('frozen',))
+              CALL_KW                  1
+
+ 12           LOAD_BUILD_CLASS
+              PUSH_NULL
+              LOAD_CONST               7 (<code object AudioData at 0x104a7f660, file "partycore-audio-lab/src/partycore_audio_lab/features.py", line 11>)
+              MAKE_FUNCTION
+              LOAD_CONST               8 ('AudioData')
+              CALL                     2
+
+ 11           CALL                     0
+
+ 12           STORE_NAME              11 (AudioData)
+
+ 19           LOAD_CONST              23 ((22050,))
+              LOAD_CONST               9 (<code object __annotate__ at 0x104ad8330, file "partycore-audio-lab/src/partycore_audio_lab/features.py", line 19>)
+              MAKE_FUNCTION
+              LOAD_CONST              10 (<code object load_audio at 0x104a56b50, file "partycore-audio-lab/src/partycore_audio_lab/features.py", line 19>)
+              MAKE_FUNCTION
+              SET_FUNCTION_ATTRIBUTE  16 (annotate)
+              SET_FUNCTION_ATTRIBUTE   1 (defaults)
+              STORE_NAME              12 (load_audio)
+
+ 28           LOAD_CONST              11 (<code object __annotate__ at 0x104a883f0, file "partycore-audio-lab/src/partycore_audio_lab/features.py", line 28>)
+              MAKE_FUNCTION
+              LOAD_CONST              12 (<code object _minmax at 0x12f8375a0, file "partycore-audio-lab/src/partycore_audio_lab/features.py", line 28>)
+              MAKE_FUNCTION
+              SET_FUNCTION_ATTRIBUTE  16 (annotate)
+              STORE_NAME              13 (_minmax)
+
+ 37           LOAD_CONST              13 (<code object __annotate__ at 0x104a8a100, file "partycore-audio-lab/src/partycore_audio_lab/features.py", line 37>)
+              MAKE_FUNCTION
+              LOAD_CONST              14 (<code object _cosine_similarity_matrix at 0x104aafd20, file "partycore-audio-lab/src/partycore_audio_lab/features.py", line 37>)
+              MAKE_FUNCTION
+              SET_FUNCTION_ATTRIBUTE  16 (annotate)
+              STORE_NAME              14 (_cosine_similarity_matrix)
+
+ 43           LOAD_CONST              15 (<code object __annotate__ at 0x104a8a1f0, file "partycore-audio-lab/src/partycore_audio_lab/features.py", line 43>)
+              MAKE_FUNCTION
+              LOAD_CONST              16 (<code object _tonal_focus at 0x1048bfa50, file "partycore-audio-lab/src/partycore_audio_lab/features.py", line 43>)
+              MAKE_FUNCTION
+              SET_FUNCTION_ATTRIBUTE  16 (annotate)
+              STORE_NAME              15 (_tonal_focus)
+
+ 50           LOAD_CONST              24 ((4.0, 2.0, 1024))
+              LOAD_CONST              17 (<code object __annotate__ at 0x104a3cd30, file "partycore-audio-lab/src/partycore_audio_lab/features.py", line 50>)
+              MAKE_FUNCTION
+              LOAD_CONST              18 (<code object compute_window_features at 0x138053600, file "partycore-audio-lab/src/partycore_audio_lab/features.py", line 50>)
+              MAKE_FUNCTION
+              SET_FUNCTION_ATTRIBUTE  16 (annotate)
+              SET_FUNCTION_ATTRIBUTE   1 (defaults)
+              STORE_NAME              16 (compute_window_features)
+
+188           LOAD_CONST              19 (<code object __annotate__ at 0x104a8a2e0, file "partycore-audio-lab/src/partycore_audio_lab/features.py", line 188>)
+              MAKE_FUNCTION
+              LOAD_CONST              20 (<code object style_label at 0x12f82d530, file "partycore-audio-lab/src/partycore_audio_lab/features.py", line 188>)
+              MAKE_FUNCTION
+              SET_FUNCTION_ATTRIBUTE  16 (annotate)
+              STORE_NAME              17 (style_label)
+
+209           LOAD_CONST              21 (<code object __annotate__ at 0x104a8a3d0, file "partycore-audio-lab/src/partycore_audio_lab/features.py", line 209>)
+              MAKE_FUNCTION
+              LOAD_CONST              22 (<code object add_style_labels at 0x104b00030, file "partycore-audio-lab/src/partycore_audio_lab/features.py", line 209>)
+              MAKE_FUNCTION
+              SET_FUNCTION_ATTRIBUTE  16 (annotate)
+              STORE_NAME              18 (add_style_labels)
+              LOAD_CONST               2 (None)
+              RETURN_VALUE
+
+Disassembly of <code object AudioData at 0x104a7f660, file "partycore-audio-lab/src/partycore_audio_lab/features.py", line 11>:
+ 11           RESUME                   0
+              LOAD_NAME                0 (__name__)
+              STORE_NAME               1 (__module__)
+              LOAD_CONST               0 ('AudioData')
+              STORE_NAME               2 (__qualname__)
+              LOAD_SMALL_INT          11
+              STORE_NAME               3 (__firstlineno__)
+              SETUP_ANNOTATIONS
+
+ 13           LOAD_CONST               1 ('Path')
+              LOAD_NAME                4 (__annotations__)
+              LOAD_CONST               2 ('path')
+              STORE_SUBSCR
+
+ 14           LOAD_CONST               3 ('np.ndarray')
+              LOAD_NAME                4 (__annotations__)
+              LOAD_CONST               4 ('y')
+              STORE_SUBSCR
+
+ 15           LOAD_CONST               5 ('int')
+              LOAD_NAME                4 (__annotations__)
+              LOAD_CONST               6 ('sr')
+              STORE_SUBSCR
+
+ 16           LOAD_CONST               7 ('float')
+              LOAD_NAME                4 (__annotations__)
+              LOAD_CONST               8 ('duration_sec')
+              STORE_SUBSCR
+              LOAD_CONST               9 (())
+              STORE_NAME               5 (__static_attributes__)
+              LOAD_CONST              10 (None)
+              RETURN_VALUE
+
+Disassembly of <code object __annotate__ at 0x104ad8330, file "partycore-audio-lab/src/partycore_audio_lab/features.py", line 19>:
+ 19           RESUME                   0
+              LOAD_FAST_BORROW         0 (format)
+              LOAD_SMALL_INT           2
+              COMPARE_OP             132 (>)
+              POP_JUMP_IF_FALSE        3 (to L1)
+              NOT_TAKEN
+              LOAD_COMMON_CONSTANT     1 (NotImplementedError)
+              RAISE_VARARGS            1
+      L1:     LOAD_CONST               1 ('path')
+              LOAD_CONST               2 ('str | Path')
+              LOAD_CONST               3 ('sr')
+              LOAD_CONST               4 ('int')
+              LOAD_CONST               5 ('return')
+              LOAD_CONST               6 ('AudioData')
+              BUILD_MAP                3
+              RETURN_VALUE
+
+Disassembly of <code object load_audio at 0x104a56b50, file "partycore-audio-lab/src/partycore_audio_lab/features.py", line 19>:
+ 19           RESUME                   0
+
+ 20           LOAD_SMALL_INT           0
+              LOAD_CONST               1 (None)
+              IMPORT_NAME              0 (librosa)
+              STORE_FAST               2 (librosa)
+
+ 22           LOAD_GLOBAL              3 (Path + NULL)
+              LOAD_FAST_BORROW         0 (path)
+              CALL                     1
+              STORE_FAST               3 (audio_path)
+
+ 23           LOAD_FAST_BORROW         2 (librosa)
+              LOAD_ATTR                5 (load + NULL|self)
+              LOAD_FAST_BORROW_LOAD_FAST_BORROW 49 (audio_path, sr)
+              LOAD_CONST               2 (True)
+              LOAD_CONST               3 (('sr', 'mono'))
+              CALL_KW                  3
+              UNPACK_SEQUENCE          2
+              STORE_FAST_STORE_FAST   69 (y, loaded_sr)
+
+ 24           LOAD_GLOBAL              7 (float + NULL)
+              LOAD_FAST_BORROW         2 (librosa)
+              LOAD_ATTR                9 (get_duration + NULL|self)
+              LOAD_FAST_BORROW_LOAD_FAST_BORROW 69 (y, loaded_sr)
+              LOAD_CONST               4 (('y', 'sr'))
+              CALL_KW                  2
+              CALL                     1
+              STORE_FAST               6 (duration)
+
+ 25           LOAD_GLOBAL             11 (AudioData + NULL)
+              LOAD_FAST_BORROW_LOAD_FAST_BORROW 52 (audio_path, y)
+              LOAD_FAST_BORROW_LOAD_FAST_BORROW 86 (loaded_sr, duration)
+              LOAD_CONST               5 (('path', 'y', 'sr', 'duration_sec'))
+              CALL_KW                  4
+              RETURN_VALUE
+
+Disassembly of <code object __annotate__ at 0x104a883f0, file "partycore-audio-lab/src/partycore_audio_lab/features.py", line 28>:
+ 28           RESUME                   0
+              LOAD_FAST_BORROW         0 (format)
+              LOAD_SMALL_INT           2
+              COMPARE_OP             132 (>)
+              POP_JUMP_IF_FALSE        3 (to L1)
+              NOT_TAKEN
+              LOAD_COMMON_CONSTANT     1 (NotImplementedError)
+              RAISE_VARARGS            1
+      L1:     LOAD_CONST               1 ('values')
+              LOAD_CONST               2 ('np.ndarray')
+              LOAD_CONST               3 ('return')
+              LOAD_CONST               2 ('np.ndarray')
+              BUILD_MAP                2
+              RETURN_VALUE
+
+Disassembly of <code object _minmax at 0x12f8375a0, file "partycore-audio-lab/src/partycore_audio_lab/features.py", line 28>:
+ 28           RESUME                   0
+
+ 29           LOAD_GLOBAL              0 (np)
+              LOAD_ATTR                2 (asarray)
+              PUSH_NULL
+              LOAD_FAST_BORROW         0 (values)
+              LOAD_GLOBAL              4 (float)
+              LOAD_CONST               0 (('dtype',))
+              CALL_KW                  2
+              STORE_FAST               1 (arr)
+
+ 30           LOAD_GLOBAL              0 (np)
+              LOAD_ATTR                6 (nanmin)
+              PUSH_NULL
+              LOAD_FAST_BORROW         1 (arr)
+              CALL                     1
+              STORE_FAST               2 (lo)
+
+ 31           LOAD_GLOBAL              0 (np)
+              LOAD_ATTR                8 (nanmax)
+              PUSH_NULL
+              LOAD_FAST_BORROW         1 (arr)
+              CALL                     1
+              STORE_FAST               3 (hi)
+
+ 32           LOAD_GLOBAL              0 (np)
+              LOAD_ATTR               10 (isfinite)
+              PUSH_NULL
+              LOAD_FAST_BORROW         2 (lo)
+              CALL                     1
+              TO_BOOL
+              POP_JUMP_IF_FALSE       51 (to L1)
+              NOT_TAKEN
+              LOAD_GLOBAL              0 (np)
+              LOAD_ATTR               10 (isfinite)
+              PUSH_NULL
+              LOAD_FAST_BORROW         3 (hi)
+              CALL                     1
+              TO_BOOL
+              POP_JUMP_IF_FALSE       23 (to L1)
+              NOT_TAKEN
+              LOAD_GLOBAL             13 (abs + NULL)
+              LOAD_FAST_BORROW_LOAD_FAST_BORROW 50 (hi, lo)
+              BINARY_OP               10 (-)
+              CALL                     1
+              LOAD_CONST               1 (1e-12)
+              COMPARE_OP              18 (bool(<))
+              POP_JUMP_IF_FALSE       29 (to L2)
+              NOT_TAKEN
+
+ 33   L1:     LOAD_GLOBAL              0 (np)
+              LOAD_ATTR               14 (zeros_like)
+              PUSH_NULL
+              LOAD_FAST_BORROW         1 (arr)
+              LOAD_GLOBAL              4 (float)
+              LOAD_CONST               0 (('dtype',))
+              CALL_KW                  2
+              RETURN_VALUE
+
+ 34   L2:     LOAD_FAST_BORROW_LOAD_FAST_BORROW 18 (arr, lo)
+              BINARY_OP               10 (-)
+              LOAD_FAST_BORROW_LOAD_FAST_BORROW 50 (hi, lo)
+              BINARY_OP               10 (-)
+              BINARY_OP               11 (/)
+              RETURN_VALUE
+
+Disassembly of <code object __annotate__ at 0x104a8a100, file "partycore-audio-lab/src/partycore_audio_lab/features.py", line 37>:
+ 37           RESUME                   0
+              LOAD_FAST_BORROW         0 (format)
+              LOAD_SMALL_INT           2
+              COMPARE_OP             132 (>)
+              POP_JUMP_IF_FALSE        3 (to L1)
+              NOT_TAKEN
+              LOAD_COMMON_CONSTANT     1 (NotImplementedError)
+              RAISE_VARARGS            1
+      L1:     LOAD_CONST               1 ('x')
+              LOAD_CONST               2 ('np.ndarray')
+              LOAD_CONST               3 ('return')
+              LOAD_CONST               2 ('np.ndarray')
+              BUILD_MAP                2
+              RETURN_VALUE
+
+Disassembly of <code object _cosine_similarity_matrix at 0x104aafd20, file "partycore-audio-lab/src/partycore_audio_lab/features.py", line 37>:
+ 37           RESUME                   0
+
+ 38           LOAD_GLOBAL              0 (np)
+              LOAD_ATTR                2 (linalg)
+              LOAD_ATTR                5 (norm + NULL|self)
+              LOAD_FAST_BORROW         0 (x)
+              LOAD_SMALL_INT           1
+              LOAD_CONST               1 (True)
+              LOAD_CONST               2 (('axis', 'keepdims'))
+              CALL_KW                  3
+              LOAD_CONST               3 (1e-12)
+              BINARY_OP                0 (+)
+              STORE_FAST               1 (norm)
+
+ 39           LOAD_FAST_BORROW_LOAD_FAST_BORROW 1 (x, norm)
+              BINARY_OP               11 (/)
+              STORE_FAST               2 (xn)
+
+ 40           LOAD_GLOBAL              0 (np)
+              LOAD_ATTR                6 (clip)
+              PUSH_NULL
+              LOAD_FAST_BORROW_LOAD_FAST_BORROW 34 (xn, xn)
+              LOAD_ATTR                8 (T)
+              BINARY_OP                4 (@)
+              LOAD_CONST               5 (-1.0)
+              LOAD_CONST               4 (1.0)
+              CALL                     3
+              RETURN_VALUE
+
+Disassembly of <code object __annotate__ at 0x104a8a1f0, file "partycore-audio-lab/src/partycore_audio_lab/features.py", line 43>:
+ 43           RESUME                   0
+              LOAD_FAST_BORROW         0 (format)
+              LOAD_SMALL_INT           2
+              COMPARE_OP             132 (>)
+              POP_JUMP_IF_FALSE        3 (to L1)
+              NOT_TAKEN
+              LOAD_COMMON_CONSTANT     1 (NotImplementedError)
+              RAISE_VARARGS            1
+      L1:     LOAD_CONST               1 ('chroma_window')
+              LOAD_CONST               2 ('np.ndarray')
+              LOAD_CONST               3 ('return')
+              LOAD_CONST               4 ('float')
+              BUILD_MAP                2
+              RETURN_VALUE
+
+Disassembly of <code object _tonal_focus at 0x1048bfa50, file "partycore-audio-lab/src/partycore_audio_lab/features.py", line 43>:
+ 43           RESUME                   0
+
+ 44           LOAD_FAST_BORROW         0 (chroma_window)
+              LOAD_ATTR                1 (mean + NULL|self)
+              LOAD_SMALL_INT           1
+              LOAD_CONST               1 (('axis',))
+              CALL_KW                  1
+              STORE_FAST               1 (chroma_mean)
+
+ 45           LOAD_FAST_BORROW_LOAD_FAST_BORROW 17 (chroma_mean, chroma_mean)
+              LOAD_ATTR                3 (sum + NULL|self)
+              CALL                     0
+              LOAD_CONST               2 (1e-12)
+              BINARY_OP                0 (+)
+              BINARY_OP               11 (/)
+              STORE_FAST               2 (probs)
+
+ 46           LOAD_FAST_BORROW         2 (probs)
+              LOAD_GLOBAL              4 (np)
+              LOAD_ATTR                6 (log2)
+              PUSH_NULL
+              LOAD_FAST_BORROW         2 (probs)
+              LOAD_CONST               2 (1e-12)
+              BINARY_OP                0 (+)
+              CALL                     1
+              BINARY_OP                5 (*)
+              LOAD_ATTR                3 (sum + NULL|self)
+              CALL                     0
+              UNARY_NEGATIVE
+              LOAD_GLOBAL              8 (math)
+              LOAD_ATTR                6 (log2)
+              PUSH_NULL
+              LOAD_SMALL_INT          12
+              CALL                     1
+              BINARY_OP               11 (/)
+              STORE_FAST               3 (entropy)
+
+ 47           LOAD_GLOBAL             11 (float + NULL)
+              LOAD_CONST               3 (1.0)
+              LOAD_FAST_BORROW         3 (entropy)
+              BINARY_OP               10 (-)
+              CALL                     1
+              RETURN_VALUE
+
+Disassembly of <code object __annotate__ at 0x104a3cd30, file "partycore-audio-lab/src/partycore_audio_lab/features.py", line 50>:
+ 50           RESUME                   0
+              LOAD_FAST_BORROW         0 (format)
+              LOAD_SMALL_INT           2
+              COMPARE_OP             132 (>)
+              POP_JUMP_IF_FALSE        3 (to L1)
+              NOT_TAKEN
+              LOAD_COMMON_CONSTANT     1 (NotImplementedError)
+              RAISE_VARARGS            1
+      L1:     LOAD_CONST               1 ('audio')
+
+ 51           LOAD_CONST               2 ('AudioData')
+
+ 50           LOAD_CONST               3 ('window_sec')
+
+ 52           LOAD_CONST               4 ('float')
+
+ 50           LOAD_CONST               5 ('hop_sec')
+
+ 53           LOAD_CONST               4 ('float')
+
+ 50           LOAD_CONST               6 ('frame_hop')
+
+ 54           LOAD_CONST               7 ('int')
+
+ 50           LOAD_CONST               8 ('return')
+
+ 55           LOAD_CONST               9 ('tuple[pd.DataFrame, np.ndarray]')
+
+ 50           BUILD_MAP                5
+              RETURN_VALUE
+
+Disassembly of <code object compute_window_features at 0x138053600, file "partycore-audio-lab/src/partycore_audio_lab/features.py", line 50>:
+ 50            RESUME                   0
+
+ 56            LOAD_SMALL_INT           0
+               LOAD_CONST               1 (None)
+               IMPORT_NAME              0 (librosa)
+               STORE_FAST               4 (librosa)
+
+ 58            LOAD_FAST_BORROW         0 (audio)
+               LOAD_ATTR                2 (y)
+               STORE_FAST               5 (y)
+
+ 59            LOAD_FAST_BORROW         0 (audio)
+               LOAD_ATTR                4 (sr)
+               STORE_FAST               6 (sr)
+
+ 60            LOAD_FAST_BORROW         4 (librosa)
+               LOAD_ATTR                6 (feature)
+               LOAD_ATTR                9 (rms + NULL|self)
+               LOAD_FAST_BORROW         5 (y)
+               LOAD_CONST               2 (2048)
+               LOAD_FAST_BORROW         3 (frame_hop)
+               LOAD_CONST               3 (('y', 'frame_length', 'hop_length'))
+               CALL_KW                  3
+               LOAD_SMALL_INT           0
+               BINARY_OP               26 ([])
+               STORE_FAST               7 (rms)
+
+ 61            LOAD_FAST_BORROW         4 (librosa)
+               LOAD_ATTR                6 (feature)
+               LOAD_ATTR               11 (spectral_centroid + NULL|self)
+               LOAD_FAST_BORROW_LOAD_FAST_BORROW 86 (y, sr)
+               LOAD_FAST_BORROW         3 (frame_hop)
+               LOAD_CONST               4 (('y', 'sr', 'hop_length'))
+               CALL_KW                  3
+               LOAD_SMALL_INT           0
+               BINARY_OP               26 ([])
+               STORE_FAST               8 (centroid)
+
+ 62            LOAD_FAST_BORROW         4 (librosa)
+               LOAD_ATTR                6 (feature)
+               LOAD_ATTR               13 (spectral_flatness + NULL|self)
+               LOAD_FAST_BORROW_LOAD_FAST_BORROW 83 (y, frame_hop)
+               LOAD_CONST               5 (('y', 'hop_length'))
+               CALL_KW                  2
+               LOAD_SMALL_INT           0
+               BINARY_OP               26 ([])
+               STORE_FAST               9 (flatness)
+
+ 63            LOAD_FAST_BORROW         4 (librosa)
+               LOAD_ATTR                6 (feature)
+               LOAD_ATTR               15 (zero_crossing_rate + NULL|self)
+               LOAD_FAST_BORROW         5 (y)
+               LOAD_CONST               2 (2048)
+               LOAD_FAST_BORROW         3 (frame_hop)
+               LOAD_CONST               6 (('frame_length', 'hop_length'))
+               CALL_KW                  3
+               LOAD_SMALL_INT           0
+               BINARY_OP               26 ([])
+               STORE_FAST              10 (zcr)
+
+ 64            LOAD_FAST_BORROW         4 (librosa)
+               LOAD_ATTR               16 (onset)
+               LOAD_ATTR               19 (onset_strength + NULL|self)
+               LOAD_FAST_BORROW_LOAD_FAST_BORROW 86 (y, sr)
+               LOAD_FAST_BORROW         3 (frame_hop)
+               LOAD_CONST               4 (('y', 'sr', 'hop_length'))
+               CALL_KW                  3
+               STORE_FAST              11 (onset_env)
+
+ 65            LOAD_FAST_BORROW         4 (librosa)
+               LOAD_ATTR               16 (onset)
+               LOAD_ATTR               21 (onset_detect + NULL|self)
+
+ 66            LOAD_FAST_BORROW        11 (onset_env)
+
+ 67            LOAD_FAST_BORROW         6 (sr)
+
+ 68            LOAD_FAST_BORROW         3 (frame_hop)
+
+ 69            LOAD_CONST               7 (False)
+
+ 65            LOAD_CONST               8 (('onset_envelope', 'sr', 'hop_length', 'backtrack'))
+               CALL_KW                  4
+               STORE_FAST              12 (onset_frames)
+
+ 71            LOAD_FAST_BORROW         4 (librosa)
+               LOAD_ATTR               23 (frames_to_time + NULL|self)
+               LOAD_FAST_BORROW_LOAD_FAST_BORROW 198 (onset_frames, sr)
+               LOAD_FAST_BORROW         3 (frame_hop)
+               LOAD_CONST               9 (('sr', 'hop_length'))
+               CALL_KW                  3
+               STORE_FAST              13 (onset_times)
+
+ 72            LOAD_FAST_BORROW         4 (librosa)
+               LOAD_ATTR                6 (feature)
+               LOAD_ATTR               25 (chroma_stft + NULL|self)
+               LOAD_FAST_BORROW_LOAD_FAST_BORROW 86 (y, sr)
+               LOAD_FAST_BORROW         3 (frame_hop)
+               LOAD_CONST               4 (('y', 'sr', 'hop_length'))
+               CALL_KW                  3
+               STORE_FAST              14 (chroma)
+
+ 73            LOAD_FAST_BORROW         4 (librosa)
+               LOAD_ATTR                6 (feature)
+               LOAD_ATTR               27 (mfcc + NULL|self)
+               LOAD_FAST_BORROW_LOAD_FAST_BORROW 86 (y, sr)
+               LOAD_SMALL_INT          13
+               LOAD_FAST_BORROW         3 (frame_hop)
+               LOAD_CONST              10 (('y', 'sr', 'n_mfcc', 'hop_length'))
+               CALL_KW                  4
+               STORE_FAST              15 (mfcc)
+
+ 74            LOAD_FAST_BORROW         4 (librosa)
+               LOAD_ATTR               28 (effects)
+               LOAD_ATTR               31 (hpss + NULL|self)
+               LOAD_FAST_BORROW         5 (y)
+               CALL                     1
+               UNPACK_SEQUENCE          2
+               STORE_FAST              16 (harmonic)
+               STORE_FAST              17 (percussive)
+
+ 75            LOAD_FAST_BORROW         4 (librosa)
+               LOAD_ATTR                6 (feature)
+               LOAD_ATTR                9 (rms + NULL|self)
+               LOAD_FAST_BORROW        16 (harmonic)
+               LOAD_CONST               2 (2048)
+               LOAD_FAST_BORROW         3 (frame_hop)
+               LOAD_CONST               3 (('y', 'frame_length', 'hop_length'))
+               CALL_KW                  3
+               LOAD_SMALL_INT           0
+               BINARY_OP               26 ([])
+               STORE_FAST              18 (harmonic_rms)
+
+ 76            LOAD_FAST_BORROW         4 (librosa)
+               LOAD_ATTR                6 (feature)
+               LOAD_ATTR                9 (rms + NULL|self)
+               LOAD_FAST_BORROW        17 (percussive)
+               LOAD_CONST               2 (2048)
+               LOAD_FAST_BORROW         3 (frame_hop)
+               LOAD_CONST               3 (('y', 'frame_length', 'hop_length'))
+               CALL_KW                  3
+               LOAD_SMALL_INT           0
+               BINARY_OP               26 ([])
+               STORE_FAST              19 (percussive_rms)
+
+ 78            LOAD_GLOBAL             33 (min + NULL)
+
+ 79            LOAD_GLOBAL             35 (len + NULL)
+               LOAD_FAST_BORROW         7 (rms)
+               CALL                     1
+
+ 80            LOAD_GLOBAL             35 (len + NULL)
+               LOAD_FAST_BORROW         8 (centroid)
+               CALL                     1
+
+ 81            LOAD_GLOBAL             35 (len + NULL)
+               LOAD_FAST_BORROW         9 (flatness)
+               CALL                     1
+
+ 82            LOAD_GLOBAL             35 (len + NULL)
+               LOAD_FAST_BORROW        10 (zcr)
+               CALL                     1
+
+ 83            LOAD_GLOBAL             35 (len + NULL)
+               LOAD_FAST_BORROW        11 (onset_env)
+               CALL                     1
+
+ 84            LOAD_FAST_BORROW        14 (chroma)
+               LOAD_ATTR               36 (shape)
+               LOAD_SMALL_INT           1
+               BINARY_OP               26 ([])
+
+ 85            LOAD_FAST_BORROW        15 (mfcc)
+               LOAD_ATTR               36 (shape)
+               LOAD_SMALL_INT           1
+               BINARY_OP               26 ([])
+
+ 86            LOAD_GLOBAL             35 (len + NULL)
+               LOAD_FAST_BORROW        18 (harmonic_rms)
+               CALL                     1
+
+ 87            LOAD_GLOBAL             35 (len + NULL)
+               LOAD_FAST_BORROW        19 (percussive_rms)
+               CALL                     1
+
+ 78            CALL                     9
+               STORE_FAST              20 (frame_count)
+
+ 89            LOAD_FAST_BORROW         4 (librosa)
+               LOAD_ATTR               23 (frames_to_time + NULL|self)
+               LOAD_GLOBAL             38 (np)
+               LOAD_ATTR               40 (arange)
+               PUSH_NULL
+               LOAD_FAST_BORROW        20 (frame_count)
+               CALL                     1
+               LOAD_FAST_BORROW_LOAD_FAST_BORROW 99 (sr, frame_hop)
+               LOAD_CONST               9 (('sr', 'hop_length'))
+               CALL_KW                  3
+               STORE_FAST              21 (frame_times)
+
+ 91            BUILD_LIST               0
+               STORE_FAST              22 (rows)
+
+ 92            BUILD_LIST               0
+               STORE_FAST              23 (embeddings)
+
+ 93            LOAD_GLOBAL             43 (max + NULL)
+               LOAD_CONST              11 (0.0)
+               LOAD_FAST_BORROW         0 (audio)
+               LOAD_ATTR               44 (duration_sec)
+               LOAD_GLOBAL             33 (min + NULL)
+               LOAD_FAST_BORROW_LOAD_FAST_BORROW 16 (window_sec, audio)
+               LOAD_ATTR               44 (duration_sec)
+               CALL                     2
+               BINARY_OP               10 (-)
+               CALL                     2
+               STORE_FAST              24 (last_start)
+
+ 94            LOAD_GLOBAL             38 (np)
+               LOAD_ATTR               40 (arange)
+               PUSH_NULL
+               LOAD_CONST              11 (0.0)
+               LOAD_FAST_BORROW        24 (last_start)
+               LOAD_CONST              12 (1e-09)
+               BINARY_OP                0 (+)
+               LOAD_FAST_BORROW         2 (hop_sec)
+               CALL                     3
+               STORE_FAST              25 (starts)
+
+ 95            LOAD_GLOBAL             35 (len + NULL)
+               LOAD_FAST_BORROW        25 (starts)
+               CALL                     1
+               LOAD_SMALL_INT           0
+               COMPARE_OP              88 (bool(==))
+               POP_JUMP_IF_FALSE       24 (to L1)
+               NOT_TAKEN
+
+ 96            LOAD_GLOBAL             38 (np)
+               LOAD_ATTR               46 (array)
+               PUSH_NULL
+               LOAD_CONST              11 (0.0)
+               BUILD_LIST               1
+               CALL                     1
+               STORE_FAST              25 (starts)
+
+ 98    L1:     LOAD_FAST_BORROW        25 (starts)
+               GET_ITER
+       L2:     EXTENDED_ARG             2
+               FOR_ITER               598 (to L4)
+               STORE_FAST              26 (start)
+
+ 99            LOAD_GLOBAL             33 (min + NULL)
+               LOAD_FAST_BORROW         0 (audio)
+               LOAD_ATTR               44 (duration_sec)
+               LOAD_FAST_BORROW        26 (start)
+               LOAD_FAST_BORROW         1 (window_sec)
+               BINARY_OP                0 (+)
+               CALL                     2
+               STORE_FAST              27 (end)
+
+100            LOAD_GLOBAL             38 (np)
+               LOAD_ATTR               48 (where)
+               PUSH_NULL
+               LOAD_FAST_BORROW        21 (frame_times)
+               LOAD_FAST_BORROW        26 (start)
+               COMPARE_OP             172 (>=)
+               LOAD_FAST_BORROW        21 (frame_times)
+               LOAD_FAST_BORROW        27 (end)
+               COMPARE_OP               2 (<)
+               BINARY_OP                1 (&)
+               CALL                     1
+               LOAD_SMALL_INT           0
+               BINARY_OP               26 ([])
+               STORE_FAST              28 (idx)
+
+101            LOAD_GLOBAL             35 (len + NULL)
+               LOAD_FAST_BORROW        28 (idx)
+               CALL                     1
+               LOAD_SMALL_INT           3
+               COMPARE_OP              18 (bool(<))
+               POP_JUMP_IF_FALSE        3 (to L3)
+               NOT_TAKEN
+
+102            JUMP_BACKWARD           93 (to L2)
+
+104    L3:     LOAD_GLOBAL             51 (float + NULL)
+               LOAD_FAST_BORROW        18 (harmonic_rms)
+               LOAD_FAST_BORROW        28 (idx)
+               BINARY_OP               26 ([])
+               LOAD_ATTR               53 (mean + NULL|self)
+               CALL                     0
+               CALL                     1
+               STORE_FAST              29 (harmonic_mean)
+
+105            LOAD_GLOBAL             51 (float + NULL)
+               LOAD_FAST_BORROW        19 (percussive_rms)
+               LOAD_FAST_BORROW        28 (idx)
+               BINARY_OP               26 ([])
+               LOAD_ATTR               53 (mean + NULL|self)
+               CALL                     0
+               CALL                     1
+               STORE_FAST              30 (percussive_mean)
+
+106            LOAD_FAST_BORROW        29 (harmonic_mean)
+               LOAD_FAST_BORROW        30 (percussive_mean)
+               BINARY_OP                0 (+)
+               LOAD_CONST              13 (1e-12)
+               BINARY_OP                0 (+)
+               STORE_FAST              31 (total)
+
+107            LOAD_GLOBAL             51 (float + NULL)
+               LOAD_FAST_BORROW        13 (onset_times)
+               LOAD_FAST_BORROW        26 (start)
+               COMPARE_OP             172 (>=)
+               LOAD_FAST_BORROW        13 (onset_times)
+               LOAD_FAST_BORROW        27 (end)
+               COMPARE_OP               2 (<)
+               BINARY_OP                1 (&)
+               LOAD_ATTR               55 (sum + NULL|self)
+               CALL                     0
+               LOAD_GLOBAL             43 (max + NULL)
+               LOAD_FAST_BORROW        27 (end)
+               LOAD_FAST_BORROW        26 (start)
+               BINARY_OP               10 (-)
+               LOAD_CONST              12 (1e-09)
+               CALL                     2
+               BINARY_OP               11 (/)
+               CALL                     1
+               STORE_FAST              32 (onset_rate)
+
+108            LOAD_FAST_BORROW        14 (chroma)
+               LOAD_CONST              14 (slice(None, None, None))
+               LOAD_CONST               1 (None)
+               LOAD_FAST_BORROW        20 (frame_count)
+               BUILD_SLICE              2
+               BUILD_TUPLE              2
+               BINARY_OP               26 ([])
+               LOAD_CONST              14 (slice(None, None, None))
+               LOAD_FAST_BORROW        28 (idx)
+               BUILD_TUPLE              2
+               BINARY_OP               26 ([])
+               STORE_FAST              33 (chroma_window)
+
+109            LOAD_FAST_BORROW        15 (mfcc)
+               LOAD_CONST              14 (slice(None, None, None))
+               LOAD_CONST               1 (None)
+               LOAD_FAST_BORROW        20 (frame_count)
+               BUILD_SLICE              2
+               BUILD_TUPLE              2
+               BINARY_OP               26 ([])
+               LOAD_CONST              14 (slice(None, None, None))
+               LOAD_FAST_BORROW        28 (idx)
+               BUILD_TUPLE              2
+               BINARY_OP               26 ([])
+               STORE_FAST              34 (mfcc_window)
+
+111            LOAD_FAST_BORROW        22 (rows)
+               LOAD_ATTR               57 (append + NULL|self)
+
+113            LOAD_CONST              15 ('start_sec')
+               LOAD_GLOBAL             51 (float + NULL)
+               LOAD_FAST_BORROW        26 (start)
+               CALL                     1
+
+114            LOAD_CONST              16 ('end_sec')
+               LOAD_GLOBAL             51 (float + NULL)
+               LOAD_FAST_BORROW        27 (end)
+               CALL                     1
+
+115            LOAD_CONST              17 ('rms')
+               LOAD_GLOBAL             51 (float + NULL)
+               LOAD_FAST_BORROW         7 (rms)
+               LOAD_FAST_BORROW        28 (idx)
+               BINARY_OP               26 ([])
+               LOAD_ATTR               53 (mean + NULL|self)
+               CALL                     0
+               CALL                     1
+
+116            LOAD_CONST              18 ('onset_rate')
+               LOAD_FAST_BORROW        32 (onset_rate)
+
+117            LOAD_CONST              19 ('onset_strength')
+               LOAD_GLOBAL             51 (float + NULL)
+               LOAD_FAST_BORROW        11 (onset_env)
+               LOAD_FAST_BORROW        28 (idx)
+               BINARY_OP               26 ([])
+               LOAD_ATTR               53 (mean + NULL|self)
+               CALL                     0
+               CALL                     1
+
+118            LOAD_CONST              20 ('spectral_centroid')
+               LOAD_GLOBAL             51 (float + NULL)
+               LOAD_FAST_BORROW         8 (centroid)
+               LOAD_FAST_BORROW        28 (idx)
+               BINARY_OP               26 ([])
+               LOAD_ATTR               53 (mean + NULL|self)
+               CALL                     0
+               CALL                     1
+
+119            LOAD_CONST              21 ('spectral_flatness')
+               LOAD_GLOBAL             51 (float + NULL)
+               LOAD_FAST_BORROW         9 (flatness)
+               LOAD_FAST_BORROW        28 (idx)
+               BINARY_OP               26 ([])
+               LOAD_ATTR               53 (mean + NULL|self)
+               CALL                     0
+               CALL                     1
+
+120            LOAD_CONST              22 ('zero_crossing_rate')
+               LOAD_GLOBAL             51 (float + NULL)
+               LOAD_FAST_BORROW        10 (zcr)
+               LOAD_FAST_BORROW        28 (idx)
+               BINARY_OP               26 ([])
+               LOAD_ATTR               53 (mean + NULL|self)
+               CALL                     0
+               CALL                     1
+
+121            LOAD_CONST              23 ('percussive_ratio')
+               LOAD_GLOBAL             51 (float + NULL)
+               LOAD_FAST_BORROW        30 (percussive_mean)
+               LOAD_FAST_BORROW        31 (total)
+               BINARY_OP               11 (/)
+               CALL                     1
+
+122            LOAD_CONST              24 ('harmonic_ratio')
+               LOAD_GLOBAL             51 (float + NULL)
+               LOAD_FAST_BORROW        29 (harmonic_mean)
+               LOAD_FAST_BORROW        31 (total)
+               BINARY_OP               11 (/)
+               CALL                     1
+
+123            LOAD_CONST              25 ('tonal_focus')
+               LOAD_GLOBAL             59 (_tonal_focus + NULL)
+               LOAD_FAST_BORROW        33 (chroma_window)
+               CALL                     1
+
+112            BUILD_MAP               11
+
+111            CALL                     1
+               POP_TOP
+
+126            LOAD_FAST_BORROW        23 (embeddings)
+               LOAD_ATTR               57 (append + NULL|self)
+               LOAD_GLOBAL             38 (np)
+               LOAD_ATTR               60 (concatenate)
+               PUSH_NULL
+               LOAD_FAST_BORROW        34 (mfcc_window)
+               LOAD_ATTR               53 (mean + NULL|self)
+               LOAD_SMALL_INT           1
+               LOAD_CONST              26 (('axis',))
+               CALL_KW                  1
+               LOAD_FAST_BORROW        33 (chroma_window)
+               LOAD_ATTR               53 (mean + NULL|self)
+               LOAD_SMALL_INT           1
+               LOAD_CONST              26 (('axis',))
+               CALL_KW                  1
+               BUILD_LIST               2
+               CALL                     1
+               CALL                     1
+               POP_TOP
+               EXTENDED_ARG             2
+               JUMP_BACKWARD          601 (to L2)
+
+ 98    L4:     END_FOR
+               POP_ITER
+
+128            LOAD_GLOBAL             62 (pd)
+               LOAD_ATTR               64 (DataFrame)
+               PUSH_NULL
+               LOAD_FAST_BORROW        22 (rows)
+               CALL                     1
+               STORE_FAST              35 (df)
+
+129            LOAD_FAST_BORROW        35 (df)
+               LOAD_ATTR               66 (empty)
+               TO_BOOL
+               POP_JUMP_IF_FALSE       25 (to L5)
+               NOT_TAKEN
+
+130            LOAD_GLOBAL             69 (ValueError + NULL)
+               LOAD_CONST              27 ('No analysis windows could be created for ')
+               LOAD_FAST_BORROW         0 (audio)
+               LOAD_ATTR               70 (path)
+               FORMAT_SIMPLE
+               BUILD_STRING             2
+               CALL                     1
+               RAISE_VARARGS            1
+
+132    L5:     BUILD_LIST               0
+               LOAD_CONST              54 (('rms', 'onset_rate', 'onset_strength', 'spectral_centroid', 'spectral_flatness', 'zero_crossing_rate', 'percussive_ratio', 'harmonic_ratio', 'tonal_focus'))
+               LIST_EXTEND              1
+               STORE_FAST              36 (base_cols)
+
+143            LOAD_FAST_BORROW        36 (base_cols)
+               GET_ITER
+       L6:     FOR_ITER                41 (to L7)
+               STORE_FAST              37 (col)
+
+144            LOAD_GLOBAL             73 (_minmax + NULL)
+               LOAD_FAST_BORROW        35 (df)
+               LOAD_FAST_BORROW        37 (col)
+               BINARY_OP               26 ([])
+               LOAD_ATTR               75 (to_numpy + NULL|self)
+               CALL                     0
+               CALL                     1
+               LOAD_FAST_BORROW        35 (df)
+               LOAD_FAST_BORROW        37 (col)
+               FORMAT_SIMPLE
+               LOAD_CONST              28 ('_01')
+               BUILD_STRING             2
+               STORE_SUBSCR
+               JUMP_BACKWARD           43 (to L6)
+
+143    L7:     END_FOR
+               POP_ITER
+
+147            LOAD_CONST              29 (0.4)
+               LOAD_FAST_BORROW        35 (df)
+               LOAD_CONST              30 ('rms_01')
+               BINARY_OP               26 ([])
+               BINARY_OP                5 (*)
+               LOAD_CONST              31 (0.35)
+               LOAD_FAST_BORROW        35 (df)
+               LOAD_CONST              32 ('onset_rate_01')
+               BINARY_OP               26 ([])
+               BINARY_OP                5 (*)
+               BINARY_OP                0 (+)
+               LOAD_CONST              33 (0.25)
+               LOAD_FAST_BORROW        35 (df)
+               LOAD_CONST              34 ('onset_strength_01')
+               BINARY_OP               26 ([])
+               BINARY_OP                5 (*)
+               BINARY_OP                0 (+)
+
+148            LOAD_ATTR               77 (clip + NULL|self)
+               LOAD_CONST              11 (0.0)
+               LOAD_CONST              35 (1.0)
+               CALL                     2
+
+146            LOAD_FAST_BORROW        35 (df)
+               LOAD_CONST              36 ('intensity_01')
+               STORE_SUBSCR
+
+150            LOAD_CONST              37 (0.65)
+               LOAD_FAST_BORROW        35 (df)
+               LOAD_CONST              32 ('onset_rate_01')
+               BINARY_OP               26 ([])
+               BINARY_OP                5 (*)
+               LOAD_CONST              31 (0.35)
+               LOAD_FAST_BORROW        35 (df)
+               LOAD_CONST              38 ('percussive_ratio_01')
+               BINARY_OP               26 ([])
+               BINARY_OP                5 (*)
+               BINARY_OP                0 (+)
+
+151            LOAD_ATTR               77 (clip + NULL|self)
+               LOAD_CONST              11 (0.0)
+               LOAD_CONST              35 (1.0)
+               CALL                     2
+
+149            LOAD_FAST_BORROW        35 (df)
+               LOAD_CONST              39 ('rhythm_density_01')
+               STORE_SUBSCR
+
+153            LOAD_CONST              40 (0.45)
+               LOAD_FAST_BORROW        35 (df)
+               LOAD_CONST              41 ('spectral_flatness_01')
+               BINARY_OP               26 ([])
+               BINARY_OP                5 (*)
+
+154            LOAD_CONST              42 (0.3)
+               LOAD_FAST_BORROW        35 (df)
+               LOAD_CONST              43 ('zero_crossing_rate_01')
+               BINARY_OP               26 ([])
+               BINARY_OP                5 (*)
+
+153            BINARY_OP                0 (+)
+
+155            LOAD_CONST              33 (0.25)
+               LOAD_FAST_BORROW        35 (df)
+               LOAD_CONST              44 ('spectral_centroid_01')
+               BINARY_OP               26 ([])
+               BINARY_OP                5 (*)
+
+153            BINARY_OP                0 (+)
+
+156            LOAD_ATTR               77 (clip + NULL|self)
+               LOAD_CONST              11 (0.0)
+               LOAD_CONST              35 (1.0)
+               CALL                     2
+
+152            LOAD_FAST_BORROW        35 (df)
+               LOAD_CONST              45 ('noise_glitch_01')
+               STORE_SUBSCR
+
+157            LOAD_FAST_BORROW        35 (df)
+               LOAD_CONST              46 ('tonal_focus_01')
+               BINARY_OP               26 ([])
+               LOAD_CONST              35 (1.0)
+               LOAD_CONST              31 (0.35)
+               LOAD_FAST_BORROW        35 (df)
+               LOAD_CONST              45 ('noise_glitch_01')
+               BINARY_OP               26 ([])
+               BINARY_OP                5 (*)
+               BINARY_OP               10 (-)
+               BINARY_OP                5 (*)
+               LOAD_ATTR               77 (clip + NULL|self)
+               LOAD_CONST              11 (0.0)
+               LOAD_CONST              35 (1.0)
+               CALL                     2
+               LOAD_FAST_BORROW        35 (df)
+               LOAD_CONST              47 ('melody_focus_01')
+               STORE_SUBSCR
+
+158            LOAD_FAST_BORROW        35 (df)
+               LOAD_CONST              38 ('percussive_ratio_01')
+               BINARY_OP               26 ([])
+               LOAD_ATTR               77 (clip + NULL|self)
+               LOAD_CONST              11 (0.0)
+               LOAD_CONST              35 (1.0)
+               CALL                     2
+               LOAD_FAST_BORROW        35 (df)
+               LOAD_CONST              48 ('percussive_focus_01')
+               STORE_SUBSCR
+
+160            LOAD_GLOBAL             38 (np)
+               LOAD_ATTR               78 (asarray)
+               PUSH_NULL
+               LOAD_FAST_BORROW        23 (embeddings)
+               LOAD_GLOBAL             50 (float)
+               LOAD_CONST              49 (('dtype',))
+               CALL_KW                  2
+               STORE_FAST              38 (embedding_array)
+
+161            LOAD_FAST_BORROW        35 (df)
+
+162            BUILD_LIST               0
+               LOAD_CONST              55 (('intensity_01', 'rhythm_density_01', 'noise_glitch_01', 'melody_focus_01', 'percussive_focus_01'))
+               LIST_EXTEND              1
+
+161            BINARY_OP               26 ([])
+
+169            LOAD_ATTR               75 (to_numpy + NULL|self)
+               CALL                     0
+
+161            STORE_FAST              39 (semantic)
+
+170            LOAD_GLOBAL             38 (np)
+               LOAD_ATTR               60 (concatenate)
+               PUSH_NULL
+               LOAD_FAST_BORROW        38 (embedding_array)
+               LOAD_FAST_BORROW        39 (semantic)
+               BUILD_LIST               2
+               LOAD_SMALL_INT           1
+               LOAD_CONST              26 (('axis',))
+               CALL_KW                  2
+               STORE_FAST              40 (combined)
+
+171            LOAD_GLOBAL             81 (_cosine_similarity_matrix + NULL)
+               LOAD_FAST_BORROW        40 (combined)
+               CALL                     1
+               STORE_FAST              41 (similarity)
+
+173            LOAD_GLOBAL             38 (np)
+               LOAD_ATTR               82 (zeros)
+               PUSH_NULL
+               LOAD_GLOBAL             35 (len + NULL)
+               LOAD_FAST_BORROW        35 (df)
+               CALL                     1
+               LOAD_GLOBAL             50 (float)
+               LOAD_CONST              49 (('dtype',))
+               CALL_KW                  2
+               STORE_FAST              42 (adjacent_distance)
+
+174            LOAD_GLOBAL             35 (len + NULL)
+               LOAD_FAST_BORROW        35 (df)
+               CALL                     1
+               LOAD_SMALL_INT           1
+               COMPARE_OP             148 (bool(>))
+               POP_JUMP_IF_FALSE       35 (to L8)
+               NOT_TAKEN
+
+175            LOAD_CONST              35 (1.0)
+               LOAD_GLOBAL             38 (np)
+               LOAD_ATTR               84 (diag)
+               PUSH_NULL
+               LOAD_FAST_BORROW        41 (similarity)
+               LOAD_CONST              56 (-1)
+               LOAD_CONST              50 (('k',))
+               CALL_KW                  2
+               BINARY_OP               10 (-)
+               LOAD_FAST_BORROW        42 (adjacent_distance)
+               LOAD_CONST              51 (slice(1, None, None))
+               STORE_SUBSCR
+
+176    L8:     LOAD_GLOBAL             73 (_minmax + NULL)
+               LOAD_FAST_BORROW        42 (adjacent_distance)
+               CALL                     1
+               LOAD_FAST_BORROW        35 (df)
+               LOAD_CONST              52 ('style_change_score_01')
+               STORE_SUBSCR
+
+178            LOAD_GLOBAL             38 (np)
+               LOAD_ATTR               82 (zeros)
+               PUSH_NULL
+               LOAD_GLOBAL             35 (len + NULL)
+               LOAD_FAST_BORROW        35 (df)
+               CALL                     1
+               LOAD_GLOBAL             50 (float)
+               LOAD_CONST              49 (('dtype',))
+               CALL_KW                  2
+               STORE_FAST              43 (previous_similarity)
+
+179            LOAD_GLOBAL             87 (range + NULL)
+               LOAD_GLOBAL             35 (len + NULL)
+               LOAD_FAST_BORROW        35 (df)
+               CALL                     1
+               CALL                     1
+               GET_ITER
+       L9:     FOR_ITER                62 (to L11)
+               STORE_FAST              44 (i)
+
+180            LOAD_FAST_BORROW        44 (i)
+               LOAD_SMALL_INT           0
+               COMPARE_OP              88 (bool(==))
+               POP_JUMP_IF_FALSE        8 (to L10)
+               NOT_TAKEN
+
+181            LOAD_CONST              11 (0.0)
+               LOAD_FAST_BORROW        43 (previous_similarity)
+               LOAD_FAST_BORROW        44 (i)
+               STORE_SUBSCR
+               JUMP_BACKWARD           17 (to L9)
+
+183   L10:     LOAD_GLOBAL             51 (float + NULL)
+               LOAD_GLOBAL             38 (np)
+               LOAD_ATTR               42 (max)
+               PUSH_NULL
+               LOAD_FAST_BORROW        41 (similarity)
+               LOAD_FAST_BORROW        44 (i)
+               LOAD_CONST               1 (None)
+               LOAD_FAST_BORROW        44 (i)
+               BUILD_SLICE              2
+               BUILD_TUPLE              2
+               BINARY_OP               26 ([])
+               CALL                     1
+               CALL                     1
+               LOAD_FAST_BORROW        43 (previous_similarity)
+               LOAD_FAST_BORROW        44 (i)
+               STORE_SUBSCR
+               JUMP_BACKWARD           64 (to L9)
+
+179   L11:     END_FOR
+               POP_ITER
+
+184            LOAD_GLOBAL             73 (_minmax + NULL)
+               LOAD_FAST_BORROW        43 (previous_similarity)
+               CALL                     1
+               LOAD_FAST_BORROW        35 (df)
+               LOAD_CONST              53 ('material_similarity_score_01')
+               STORE_SUBSCR
+
+185            LOAD_FAST_BORROW        35 (df)
+               LOAD_FAST_BORROW        41 (similarity)
+               BUILD_TUPLE              2
+               RETURN_VALUE
+
+Disassembly of <code object __annotate__ at 0x104a8a2e0, file "partycore-audio-lab/src/partycore_audio_lab/features.py", line 188>:
+188           RESUME                   0
+              LOAD_FAST_BORROW         0 (format)
+              LOAD_SMALL_INT           2
+              COMPARE_OP             132 (>)
+              POP_JUMP_IF_FALSE        3 (to L1)
+              NOT_TAKEN
+              LOAD_COMMON_CONSTANT     1 (NotImplementedError)
+              RAISE_VARARGS            1
+      L1:     LOAD_CONST               1 ('row')
+              LOAD_CONST               2 ('pd.Series')
+              LOAD_CONST               3 ('return')
+              LOAD_CONST               4 ('str')
+              BUILD_MAP                2
+              RETURN_VALUE
+
+Disassembly of <code object style_label at 0x12f82d530, file "partycore-audio-lab/src/partycore_audio_lab/features.py", line 188>:
+188           RESUME                   0
+
+189           BUILD_LIST               0
+              STORE_FAST               1 (parts)
+
+190           LOAD_FAST_BORROW         0 (row)
+              LOAD_CONST               0 ('rhythm_density_01')
+              BINARY_OP               26 ([])
+              LOAD_CONST               1 (0.66)
+              COMPARE_OP             148 (bool(>))
+              POP_JUMP_IF_FALSE       19 (to L1)
+              NOT_TAKEN
+
+191           LOAD_FAST_BORROW         1 (parts)
+              LOAD_ATTR                1 (append + NULL|self)
+              LOAD_CONST               2 ('dense breaks')
+              CALL                     1
+              POP_TOP
+              JUMP_FORWARD            49 (to L3)
+
+192   L1:     LOAD_FAST_BORROW         0 (row)
+              LOAD_CONST               0 ('rhythm_density_01')
+              BINARY_OP               26 ([])
+              LOAD_CONST               3 (0.38)
+              COMPARE_OP             148 (bool(>))
+              POP_JUMP_IF_FALSE       19 (to L2)
+              NOT_TAKEN
+
+193           LOAD_FAST_BORROW         1 (parts)
+              LOAD_ATTR                1 (append + NULL|self)
+              LOAD_CONST               4 ('active rhythm')
+              CALL                     1
+              POP_TOP
+              JUMP_FORWARD            17 (to L3)
+
+195   L2:     LOAD_FAST_BORROW         1 (parts)
+              LOAD_ATTR                1 (append + NULL|self)
+              LOAD_CONST               5 ('open/low-density')
+              CALL                     1
+              POP_TOP
+
+197   L3:     LOAD_FAST_BORROW         0 (row)
+              LOAD_CONST               6 ('noise_glitch_01')
+              BINARY_OP               26 ([])
+              LOAD_CONST               7 (0.62)
+              COMPARE_OP             148 (bool(>))
+              POP_JUMP_IF_FALSE       19 (to L4)
+              NOT_TAKEN
+
+198           LOAD_FAST_BORROW         1 (parts)
+              LOAD_ATTR                1 (append + NULL|self)
+              LOAD_CONST               8 ('glitch/noise-bright')
+              CALL                     1
+              POP_TOP
+              JUMP_FORWARD            31 (to L5)
+
+199   L4:     LOAD_FAST_BORROW         0 (row)
+              LOAD_CONST               9 ('melody_focus_01')
+              BINARY_OP               26 ([])
+              LOAD_CONST              10 (0.5)
+              COMPARE_OP             148 (bool(>))
+              POP_JUMP_IF_FALSE       18 (to L5)
+              NOT_TAKEN
+
+200           LOAD_FAST_BORROW         1 (parts)
+              LOAD_ATTR                1 (append + NULL|self)
+              LOAD_CONST              11 ('melody-forward')
+              CALL                     1
+              POP_TOP
+
+202   L5:     LOAD_FAST_BORROW         0 (row)
+              LOAD_CONST              12 ('intensity_01')
+              BINARY_OP               26 ([])
+              LOAD_CONST               1 (0.66)
+              COMPARE_OP             148 (bool(>))
+              POP_JUMP_IF_FALSE       19 (to L6)
+              NOT_TAKEN
+
+203           LOAD_FAST_BORROW         1 (parts)
+              LOAD_ATTR                1 (append + NULL|self)
+              LOAD_CONST              13 ('high pressure')
+              CALL                     1
+              POP_TOP
+              JUMP_FORWARD            31 (to L7)
+
+204   L6:     LOAD_FAST_BORROW         0 (row)
+              LOAD_CONST              12 ('intensity_01')
+              BINARY_OP               26 ([])
+              LOAD_CONST              14 (0.33)
+              COMPARE_OP              18 (bool(<))
+              POP_JUMP_IF_FALSE       18 (to L7)
+              NOT_TAKEN
+
+205           LOAD_FAST_BORROW         1 (parts)
+              LOAD_ATTR                1 (append + NULL|self)
+              LOAD_CONST              15 ('low pressure')
+              CALL                     1
+              POP_TOP
+
+206   L7:     LOAD_CONST              16 (' + ')
+              LOAD_ATTR                3 (join + NULL|self)
+              LOAD_FAST_BORROW         1 (parts)
+              CALL                     1
+              RETURN_VALUE
+
+Disassembly of <code object __annotate__ at 0x104a8a3d0, file "partycore-audio-lab/src/partycore_audio_lab/features.py", line 209>:
+209           RESUME                   0
+              LOAD_FAST_BORROW         0 (format)
+              LOAD_SMALL_INT           2
+              COMPARE_OP             132 (>)
+              POP_JUMP_IF_FALSE        3 (to L1)
+              NOT_TAKEN
+              LOAD_COMMON_CONSTANT     1 (NotImplementedError)
+              RAISE_VARARGS            1
+      L1:     LOAD_CONST               1 ('df')
+              LOAD_CONST               2 ('pd.DataFrame')
+              LOAD_CONST               3 ('return')
+              LOAD_CONST               2 ('pd.DataFrame')
+              BUILD_MAP                2
+              RETURN_VALUE
+
+Disassembly of <code object add_style_labels at 0x104b00030, file "partycore-audio-lab/src/partycore_audio_lab/features.py", line 209>:
+209           RESUME                   0
+
+210           LOAD_FAST_BORROW         0 (df)
+              LOAD_ATTR                1 (copy + NULL|self)
+              CALL                     0
+              STORE_FAST               1 (out)
+
+211           LOAD_FAST_BORROW         1 (out)
+              LOAD_ATTR                3 (apply + NULL|self)
+              LOAD_GLOBAL              4 (style_label)
+              LOAD_SMALL_INT           1
+              LOAD_CONST               1 (('axis',))
+              CALL_KW                  2
+              LOAD_FAST_BORROW         1 (out)
+              LOAD_CONST               2 ('style_state')
+              STORE_SUBSCR
+
+212           LOAD_FAST_BORROW         1 (out)
+              RETURN_VALUE

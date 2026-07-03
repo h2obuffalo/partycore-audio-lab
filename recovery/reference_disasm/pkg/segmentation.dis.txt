@@ -1,0 +1,708 @@
+# === pkg/segmentation === (from segmentation.cpython-314.pyc)
+
+## STRUCTURE
+# code object: <module>
+# argcount=0 posonly=0 kwonly=0
+# varnames=()
+# names=('__future__', 'annotations', 'pandas', 'pd', 'SUMMARY_COLS', 'segment_windows', '_summarize_segments', '_merge_short_segments', '_normalize_boundaries')
+# literal consts=[0, ('annotations',), None, ('intensity_01', 'rhythm_density_01', 'noise_glitch_01', 'melody_focus_01', 'percussive_focus_01', 'style_change_score_01', 'material_similarity_score_01', 'onset_rate'), (6.0,)]
+
+  # code object: __annotate__
+  # argcount=1 posonly=1 kwonly=0
+  # varnames=('format',)
+  # names=()
+  # literal consts=[2, 'df', 'pd.DataFrame', 'min_segment_sec', 'float', 'return']
+
+  # code object: segment_windows
+  # argcount=2 posonly=0 kwonly=0
+  # varnames=('df', 'min_segment_sec', 'change_cutoff', 'segment_ids', 'current', 'i', 'label_changed', 'material_changed', 'novelty', 'working', 'segments')
+  # names=('empty', 'pd', 'DataFrame', 'max', 'float', 'quantile', 'range', 'len', 'iloc', 'append', 'copy', '_summarize_segments', '_normalize_boundaries', '_merge_short_segments')
+  # literal consts=[0.55, 'style_change_score_01', 0.82, 'style_state', 'material_id', '_segment', ('min_segment_sec',)]
+
+  # code object: __annotate__
+  # argcount=1 posonly=1 kwonly=0
+  # varnames=('format',)
+  # names=()
+  # literal consts=[2, 'df', 'pd.DataFrame', 'return']
+
+  # code object: _summarize_segments
+  # docstring: '_segment'
+  # argcount=1 posonly=0 kwonly=0
+  # varnames=('df', 'rows', '_', 'group', 'row', 'col')
+  # names=('groupby', 'float', 'iloc', 'int', 'len', 'str', 'mode', 'bool', 'max', 'mean', 'SUMMARY_COLS', 'append', 'pd', 'DataFrame')
+  # literal consts=['_segment', True, ('sort',), 'start_sec', 'end_sec', 'windows', 'style_state', 'material_id', 'human_check_needed', 'style_change_score_01', 0.65, 'material_similarity_score_01', 0.35, -1]
+
+  # code object: __annotate__
+  # argcount=1 posonly=1 kwonly=0
+  # varnames=('format',)
+  # names=()
+  # literal consts=[2, 'segments', 'pd.DataFrame', 'min_segment_sec', 'float', 'return']
+
+  # code object: _merge_short_segments
+  # argcount=2 posonly=0 kwonly=0
+  # varnames=('segments', 'min_segment_sec', 'rows', 'merged', 'row', 'duration', 'prev', 'prev_duration', 'total', 'col')
+  # names=('empty', 'len', 'to_dict', 'float', 'SUMMARY_COLS', 'max', 'int', 'bool', 'append', 'copy', 'pd', 'DataFrame')
+  # literal consts=[1, 'records', 'end_sec', 'start_sec', 1e-09, 'windows', 'human_check_needed', 'style_change_score_01', 'style_state', -1]
+
+  # code object: __annotate__
+  # argcount=1 posonly=1 kwonly=0
+  # varnames=('format',)
+  # names=()
+  # literal consts=[2, 'segments', 'pd.DataFrame', 'return']
+
+  # code object: _normalize_boundaries
+  # argcount=1 posonly=0 kwonly=0
+  # varnames=('segments', 'out', 'i', 'next_start')
+  # names=('empty', 'len', 'copy', 'range', 'float', 'iloc', 'iat', 'columns', 'get_loc')
+  # literal consts=[1, 'start_sec', 'end_sec']
+
+
+## FULL DISASSEMBLY
+  0           RESUME                   0
+
+  1           LOAD_SMALL_INT           0
+              LOAD_CONST               1 (('annotations',))
+              IMPORT_NAME              0 (__future__)
+              IMPORT_FROM              1 (annotations)
+              STORE_NAME               1 (annotations)
+              POP_TOP
+
+  3           LOAD_SMALL_INT           0
+              LOAD_CONST               2 (None)
+              IMPORT_NAME              2 (pandas)
+              STORE_NAME               3 (pd)
+
+  5           BUILD_LIST               0
+              LOAD_CONST              11 (('intensity_01', 'rhythm_density_01', 'noise_glitch_01', 'melody_focus_01', 'percussive_focus_01', 'style_change_score_01', 'material_similarity_score_01', 'onset_rate'))
+              LIST_EXTEND              1
+              STORE_NAME               4 (SUMMARY_COLS)
+
+ 17           LOAD_CONST              12 ((6.0,))
+              LOAD_CONST               3 (<code object __annotate__ at 0x104a3e930, file "partycore-audio-lab/src/partycore_audio_lab/segmentation.py", line 17>)
+              MAKE_FUNCTION
+              LOAD_CONST               4 (<code object segment_windows at 0x11e6539c0, file "partycore-audio-lab/src/partycore_audio_lab/segmentation.py", line 17>)
+              MAKE_FUNCTION
+              SET_FUNCTION_ATTRIBUTE  16 (annotate)
+              SET_FUNCTION_ATTRIBUTE   1 (defaults)
+              STORE_NAME               5 (segment_windows)
+
+ 38           LOAD_CONST               5 (<code object __annotate__ at 0x104a89f20, file "partycore-audio-lab/src/partycore_audio_lab/segmentation.py", line 38>)
+              MAKE_FUNCTION
+              LOAD_CONST               6 (<code object _summarize_segments at 0x11e655f70, file "partycore-audio-lab/src/partycore_audio_lab/segmentation.py", line 38>)
+              MAKE_FUNCTION
+              SET_FUNCTION_ATTRIBUTE  16 (annotate)
+              STORE_NAME               6 (_summarize_segments)
+
+ 58           LOAD_CONST               7 (<code object __annotate__ at 0x104a3cd30, file "partycore-audio-lab/src/partycore_audio_lab/segmentation.py", line 58>)
+              MAKE_FUNCTION
+              LOAD_CONST               8 (<code object _merge_short_segments at 0x11e84d400, file "partycore-audio-lab/src/partycore_audio_lab/segmentation.py", line 58>)
+              MAKE_FUNCTION
+              SET_FUNCTION_ATTRIBUTE  16 (annotate)
+              STORE_NAME               7 (_merge_short_segments)
+
+ 82           LOAD_CONST               9 (<code object __annotate__ at 0x104a883f0, file "partycore-audio-lab/src/partycore_audio_lab/segmentation.py", line 82>)
+              MAKE_FUNCTION
+              LOAD_CONST              10 (<code object _normalize_boundaries at 0x11e661220, file "partycore-audio-lab/src/partycore_audio_lab/segmentation.py", line 82>)
+              MAKE_FUNCTION
+              SET_FUNCTION_ATTRIBUTE  16 (annotate)
+              STORE_NAME               8 (_normalize_boundaries)
+              LOAD_CONST               2 (None)
+              RETURN_VALUE
+
+Disassembly of <code object __annotate__ at 0x104a3e930, file "partycore-audio-lab/src/partycore_audio_lab/segmentation.py", line 17>:
+ 17           RESUME                   0
+              LOAD_FAST_BORROW         0 (format)
+              LOAD_SMALL_INT           2
+              COMPARE_OP             132 (>)
+              POP_JUMP_IF_FALSE        3 (to L1)
+              NOT_TAKEN
+              LOAD_COMMON_CONSTANT     1 (NotImplementedError)
+              RAISE_VARARGS            1
+      L1:     LOAD_CONST               1 ('df')
+              LOAD_CONST               2 ('pd.DataFrame')
+              LOAD_CONST               3 ('min_segment_sec')
+              LOAD_CONST               4 ('float')
+              LOAD_CONST               5 ('return')
+              LOAD_CONST               2 ('pd.DataFrame')
+              BUILD_MAP                3
+              RETURN_VALUE
+
+Disassembly of <code object segment_windows at 0x11e6539c0, file "partycore-audio-lab/src/partycore_audio_lab/segmentation.py", line 17>:
+ 17           RESUME                   0
+
+ 18           LOAD_FAST_BORROW         0 (df)
+              LOAD_ATTR                0 (empty)
+              TO_BOOL
+              POP_JUMP_IF_FALSE       22 (to L1)
+              NOT_TAKEN
+
+ 19           LOAD_GLOBAL              2 (pd)
+              LOAD_ATTR                4 (DataFrame)
+              PUSH_NULL
+              CALL                     0
+              RETURN_VALUE
+
+ 21   L1:     LOAD_GLOBAL              7 (max + NULL)
+              LOAD_CONST               0 (0.55)
+              LOAD_GLOBAL              9 (float + NULL)
+              LOAD_FAST_BORROW         0 (df)
+              LOAD_CONST               1 ('style_change_score_01')
+              BINARY_OP               26 ([])
+              LOAD_ATTR               11 (quantile + NULL|self)
+              LOAD_CONST               2 (0.82)
+              CALL                     1
+              CALL                     1
+              CALL                     2
+              STORE_FAST               2 (change_cutoff)
+
+ 22           LOAD_SMALL_INT           0
+              BUILD_LIST               1
+              STORE_FAST               3 (segment_ids)
+
+ 23           LOAD_SMALL_INT           0
+              STORE_FAST               4 (current)
+
+ 24           LOAD_GLOBAL             13 (range + NULL)
+              LOAD_SMALL_INT           1
+              LOAD_GLOBAL             15 (len + NULL)
+              LOAD_FAST_BORROW         0 (df)
+              CALL                     1
+              CALL                     2
+              GET_ITER
+      L2:     FOR_ITER               202 (to L5)
+              STORE_FAST               5 (i)
+
+ 25           LOAD_FAST_BORROW         0 (df)
+              LOAD_ATTR               16 (iloc)
+              LOAD_FAST_BORROW         5 (i)
+              BINARY_OP               26 ([])
+              LOAD_CONST               3 ('style_state')
+              BINARY_OP               26 ([])
+              LOAD_FAST_BORROW         0 (df)
+              LOAD_ATTR               16 (iloc)
+              LOAD_FAST_BORROW         5 (i)
+              LOAD_SMALL_INT           1
+              BINARY_OP               10 (-)
+              BINARY_OP               26 ([])
+              LOAD_CONST               3 ('style_state')
+              BINARY_OP               26 ([])
+              COMPARE_OP             103 (!=)
+              STORE_FAST               6 (label_changed)
+
+ 26           LOAD_FAST_BORROW         0 (df)
+              LOAD_ATTR               16 (iloc)
+              LOAD_FAST_BORROW         5 (i)
+              BINARY_OP               26 ([])
+              LOAD_CONST               4 ('material_id')
+              BINARY_OP               26 ([])
+              LOAD_FAST_BORROW         0 (df)
+              LOAD_ATTR               16 (iloc)
+              LOAD_FAST_BORROW         5 (i)
+              LOAD_SMALL_INT           1
+              BINARY_OP               10 (-)
+              BINARY_OP               26 ([])
+              LOAD_CONST               4 ('material_id')
+              BINARY_OP               26 ([])
+              COMPARE_OP             103 (!=)
+              STORE_FAST               7 (material_changed)
+
+ 27           LOAD_FAST_BORROW         0 (df)
+              LOAD_ATTR               16 (iloc)
+              LOAD_FAST_BORROW         5 (i)
+              BINARY_OP               26 ([])
+              LOAD_CONST               1 ('style_change_score_01')
+              BINARY_OP               26 ([])
+              LOAD_FAST_BORROW         2 (change_cutoff)
+              COMPARE_OP             172 (>=)
+              STORE_FAST               8 (novelty)
+
+ 28           LOAD_FAST_BORROW         6 (label_changed)
+              TO_BOOL
+              POP_JUMP_IF_TRUE        17 (to L3)
+              NOT_TAKEN
+              LOAD_FAST_BORROW         8 (novelty)
+              TO_BOOL
+              POP_JUMP_IF_FALSE       18 (to L4)
+              NOT_TAKEN
+              LOAD_FAST_BORROW         7 (material_changed)
+              TO_BOOL
+              POP_JUMP_IF_FALSE       10 (to L4)
+              NOT_TAKEN
+
+ 29   L3:     LOAD_FAST_BORROW         4 (current)
+              LOAD_SMALL_INT           1
+              BINARY_OP               13 (+=)
+              STORE_FAST               4 (current)
+
+ 30   L4:     LOAD_FAST_BORROW         3 (segment_ids)
+              LOAD_ATTR               19 (append + NULL|self)
+              LOAD_FAST_BORROW         4 (current)
+              CALL                     1
+              POP_TOP
+              JUMP_BACKWARD          204 (to L2)
+
+ 24   L5:     END_FOR
+              POP_ITER
+
+ 32           LOAD_FAST_BORROW         0 (df)
+              LOAD_ATTR               21 (copy + NULL|self)
+              CALL                     0
+              STORE_FAST               9 (working)
+
+ 33           LOAD_FAST_BORROW_LOAD_FAST_BORROW 57 (segment_ids, working)
+              LOAD_CONST               5 ('_segment')
+              STORE_SUBSCR
+
+ 34           LOAD_GLOBAL             23 (_summarize_segments + NULL)
+              LOAD_FAST_BORROW         9 (working)
+              CALL                     1
+              STORE_FAST              10 (segments)
+
+ 35           LOAD_GLOBAL             25 (_normalize_boundaries + NULL)
+              LOAD_GLOBAL             27 (_merge_short_segments + NULL)
+              LOAD_FAST_BORROW_LOAD_FAST_BORROW 161 (segments, min_segment_sec)
+              LOAD_CONST               6 (('min_segment_sec',))
+              CALL_KW                  2
+              CALL                     1
+              RETURN_VALUE
+
+Disassembly of <code object __annotate__ at 0x104a89f20, file "partycore-audio-lab/src/partycore_audio_lab/segmentation.py", line 38>:
+ 38           RESUME                   0
+              LOAD_FAST_BORROW         0 (format)
+              LOAD_SMALL_INT           2
+              COMPARE_OP             132 (>)
+              POP_JUMP_IF_FALSE        3 (to L1)
+              NOT_TAKEN
+              LOAD_COMMON_CONSTANT     1 (NotImplementedError)
+              RAISE_VARARGS            1
+      L1:     LOAD_CONST               1 ('df')
+              LOAD_CONST               2 ('pd.DataFrame')
+              LOAD_CONST               3 ('return')
+              LOAD_CONST               2 ('pd.DataFrame')
+              BUILD_MAP                2
+              RETURN_VALUE
+
+Disassembly of <code object _summarize_segments at 0x11e655f70, file "partycore-audio-lab/src/partycore_audio_lab/segmentation.py", line 38>:
+ 38           RESUME                   0
+
+ 39           BUILD_LIST               0
+              STORE_FAST               1 (rows)
+
+ 40           LOAD_FAST_BORROW         0 (df)
+              LOAD_ATTR                1 (groupby + NULL|self)
+              LOAD_CONST               0 ('_segment')
+              LOAD_CONST               1 (True)
+              LOAD_CONST               2 (('sort',))
+              CALL_KW                  2
+              GET_ITER
+      L1:     EXTENDED_ARG             1
+              FOR_ITER               328 (to L5)
+              UNPACK_SEQUENCE          2
+              STORE_FAST_STORE_FAST   35 (_, group)
+
+ 42           LOAD_CONST               3 ('start_sec')
+              LOAD_GLOBAL              3 (float + NULL)
+              LOAD_FAST_BORROW         3 (group)
+              LOAD_CONST               3 ('start_sec')
+              BINARY_OP               26 ([])
+              LOAD_ATTR                4 (iloc)
+              LOAD_SMALL_INT           0
+              BINARY_OP               26 ([])
+              CALL                     1
+
+ 43           LOAD_CONST               4 ('end_sec')
+              LOAD_GLOBAL              3 (float + NULL)
+              LOAD_FAST_BORROW         3 (group)
+              LOAD_CONST               4 ('end_sec')
+              BINARY_OP               26 ([])
+              LOAD_ATTR                4 (iloc)
+              LOAD_CONST              13 (-1)
+              BINARY_OP               26 ([])
+              CALL                     1
+
+ 44           LOAD_CONST               5 ('windows')
+              LOAD_GLOBAL              7 (int + NULL)
+              LOAD_GLOBAL              9 (len + NULL)
+              LOAD_FAST_BORROW         3 (group)
+              CALL                     1
+              CALL                     1
+
+ 45           LOAD_CONST               6 ('style_state')
+              LOAD_GLOBAL             11 (str + NULL)
+              LOAD_FAST_BORROW         3 (group)
+              LOAD_CONST               6 ('style_state')
+              BINARY_OP               26 ([])
+              LOAD_ATTR               13 (mode + NULL|self)
+              CALL                     0
+              LOAD_ATTR                4 (iloc)
+              LOAD_SMALL_INT           0
+              BINARY_OP               26 ([])
+              CALL                     1
+
+ 46           LOAD_CONST               7 ('material_id')
+              LOAD_GLOBAL             11 (str + NULL)
+              LOAD_FAST_BORROW         3 (group)
+              LOAD_CONST               7 ('material_id')
+              BINARY_OP               26 ([])
+              LOAD_ATTR               13 (mode + NULL|self)
+              CALL                     0
+              LOAD_ATTR                4 (iloc)
+              LOAD_SMALL_INT           0
+              BINARY_OP               26 ([])
+              CALL                     1
+
+ 47           LOAD_CONST               8 ('human_check_needed')
+              LOAD_GLOBAL             15 (bool + NULL)
+
+ 48           LOAD_FAST_BORROW         3 (group)
+              LOAD_CONST               9 ('style_change_score_01')
+              BINARY_OP               26 ([])
+              LOAD_ATTR               17 (max + NULL|self)
+              CALL                     0
+              LOAD_CONST              10 (0.65)
+              COMPARE_OP             132 (>)
+              COPY                     1
+              TO_BOOL
+              POP_JUMP_IF_TRUE        27 (to L2)
+              NOT_TAKEN
+              POP_TOP
+
+ 49           LOAD_FAST_BORROW         3 (group)
+              LOAD_CONST              11 ('material_similarity_score_01')
+              BINARY_OP               26 ([])
+              LOAD_ATTR               19 (mean + NULL|self)
+              CALL                     0
+              LOAD_CONST              12 (0.35)
+              COMPARE_OP               2 (<)
+
+ 47   L2:     CALL                     1
+
+ 41           BUILD_MAP                6
+              STORE_FAST               4 (row)
+
+ 52           LOAD_GLOBAL             20 (SUMMARY_COLS)
+              GET_ITER
+      L3:     FOR_ITER                36 (to L4)
+              STORE_FAST               5 (col)
+
+ 53           LOAD_GLOBAL              3 (float + NULL)
+              LOAD_FAST_BORROW_LOAD_FAST_BORROW 53 (group, col)
+              BINARY_OP               26 ([])
+              LOAD_ATTR               19 (mean + NULL|self)
+              CALL                     0
+              CALL                     1
+              LOAD_FAST_BORROW_LOAD_FAST_BORROW 69 (row, col)
+              STORE_SUBSCR
+              JUMP_BACKWARD           38 (to L3)
+
+ 52   L4:     END_FOR
+              POP_ITER
+
+ 54           LOAD_FAST_BORROW         1 (rows)
+              LOAD_ATTR               23 (append + NULL|self)
+              LOAD_FAST_BORROW         4 (row)
+              CALL                     1
+              POP_TOP
+              EXTENDED_ARG             1
+              JUMP_BACKWARD          331 (to L1)
+
+ 40   L5:     END_FOR
+              POP_ITER
+
+ 55           LOAD_GLOBAL             24 (pd)
+              LOAD_ATTR               26 (DataFrame)
+              PUSH_NULL
+              LOAD_FAST_BORROW         1 (rows)
+              CALL                     1
+              RETURN_VALUE
+
+Disassembly of <code object __annotate__ at 0x104a3cd30, file "partycore-audio-lab/src/partycore_audio_lab/segmentation.py", line 58>:
+ 58           RESUME                   0
+              LOAD_FAST_BORROW         0 (format)
+              LOAD_SMALL_INT           2
+              COMPARE_OP             132 (>)
+              POP_JUMP_IF_FALSE        3 (to L1)
+              NOT_TAKEN
+              LOAD_COMMON_CONSTANT     1 (NotImplementedError)
+              RAISE_VARARGS            1
+      L1:     LOAD_CONST               1 ('segments')
+              LOAD_CONST               2 ('pd.DataFrame')
+              LOAD_CONST               3 ('min_segment_sec')
+              LOAD_CONST               4 ('float')
+              LOAD_CONST               5 ('return')
+              LOAD_CONST               2 ('pd.DataFrame')
+              BUILD_MAP                3
+              RETURN_VALUE
+
+Disassembly of <code object _merge_short_segments at 0x11e84d400, file "partycore-audio-lab/src/partycore_audio_lab/segmentation.py", line 58>:
+ 58           RESUME                   0
+
+ 59           LOAD_FAST_BORROW         0 (segments)
+              LOAD_ATTR                0 (empty)
+              TO_BOOL
+              POP_JUMP_IF_TRUE        17 (to L1)
+              NOT_TAKEN
+              LOAD_GLOBAL              3 (len + NULL)
+              LOAD_FAST_BORROW         0 (segments)
+              CALL                     1
+              LOAD_SMALL_INT           1
+              COMPARE_OP              88 (bool(==))
+              POP_JUMP_IF_FALSE        3 (to L2)
+              NOT_TAKEN
+
+ 60   L1:     LOAD_FAST_BORROW         0 (segments)
+              RETURN_VALUE
+
+ 62   L2:     LOAD_FAST_BORROW         0 (segments)
+              LOAD_ATTR                5 (to_dict + NULL|self)
+              LOAD_CONST               1 ('records')
+              CALL                     1
+              STORE_FAST               2 (rows)
+
+ 63           BUILD_LIST               0
+              STORE_FAST               3 (merged)
+
+ 64           LOAD_FAST_BORROW         2 (rows)
+              GET_ITER
+      L3:     EXTENDED_ARG             1
+              FOR_ITER               383 (to L9)
+              STORE_FAST               4 (row)
+
+ 65           LOAD_GLOBAL              7 (float + NULL)
+              LOAD_FAST_BORROW         4 (row)
+              LOAD_CONST               2 ('end_sec')
+              BINARY_OP               26 ([])
+              CALL                     1
+              LOAD_GLOBAL              7 (float + NULL)
+              LOAD_FAST_BORROW         4 (row)
+              LOAD_CONST               3 ('start_sec')
+              BINARY_OP               26 ([])
+              CALL                     1
+              BINARY_OP               10 (-)
+              STORE_FAST               5 (duration)
+
+ 66           LOAD_FAST_BORROW         3 (merged)
+              TO_BOOL
+              EXTENDED_ARG             1
+              POP_JUMP_IF_FALSE      299 (to L8)
+              NOT_TAKEN
+              LOAD_FAST_BORROW_LOAD_FAST_BORROW 81 (duration, min_segment_sec)
+              COMPARE_OP              18 (bool(<))
+              EXTENDED_ARG             1
+              POP_JUMP_IF_FALSE      292 (to L8)
+              NOT_TAKEN
+
+ 67           LOAD_FAST_BORROW         3 (merged)
+              LOAD_CONST               9 (-1)
+              BINARY_OP               26 ([])
+              STORE_FAST               6 (prev)
+
+ 68           LOAD_GLOBAL              7 (float + NULL)
+              LOAD_FAST_BORROW         6 (prev)
+              LOAD_CONST               2 ('end_sec')
+              BINARY_OP               26 ([])
+              CALL                     1
+              LOAD_GLOBAL              7 (float + NULL)
+              LOAD_FAST_BORROW         6 (prev)
+              LOAD_CONST               3 ('start_sec')
+              BINARY_OP               26 ([])
+              CALL                     1
+              BINARY_OP               10 (-)
+              STORE_FAST               7 (prev_duration)
+
+ 69           LOAD_FAST_BORROW_LOAD_FAST_BORROW 117 (prev_duration, duration)
+              BINARY_OP                0 (+)
+              STORE_FAST               8 (total)
+
+ 70           LOAD_GLOBAL              8 (SUMMARY_COLS)
+              GET_ITER
+      L4:     FOR_ITER                75 (to L5)
+              STORE_FAST               9 (col)
+
+ 71           LOAD_GLOBAL              7 (float + NULL)
+              LOAD_FAST_BORROW_LOAD_FAST_BORROW 105 (prev, col)
+              BINARY_OP               26 ([])
+              CALL                     1
+              LOAD_FAST_BORROW         7 (prev_duration)
+              BINARY_OP                5 (*)
+              LOAD_GLOBAL              7 (float + NULL)
+              LOAD_FAST_BORROW_LOAD_FAST_BORROW 73 (row, col)
+              BINARY_OP               26 ([])
+              CALL                     1
+              LOAD_FAST_BORROW         5 (duration)
+              BINARY_OP                5 (*)
+              BINARY_OP                0 (+)
+              LOAD_GLOBAL             11 (max + NULL)
+              LOAD_FAST_BORROW         8 (total)
+              LOAD_CONST               4 (1e-09)
+              CALL                     2
+              BINARY_OP               11 (/)
+              LOAD_FAST_BORROW_LOAD_FAST_BORROW 105 (prev, col)
+              STORE_SUBSCR
+              JUMP_BACKWARD           77 (to L4)
+
+ 70   L5:     END_FOR
+              POP_ITER
+
+ 72           LOAD_FAST_BORROW         4 (row)
+              LOAD_CONST               2 ('end_sec')
+              BINARY_OP               26 ([])
+              LOAD_FAST_BORROW         6 (prev)
+              LOAD_CONST               2 ('end_sec')
+              STORE_SUBSCR
+
+ 73           LOAD_GLOBAL             13 (int + NULL)
+              LOAD_FAST_BORROW         6 (prev)
+              LOAD_CONST               5 ('windows')
+              BINARY_OP               26 ([])
+              CALL                     1
+              LOAD_GLOBAL             13 (int + NULL)
+              LOAD_FAST_BORROW         4 (row)
+              LOAD_CONST               5 ('windows')
+              BINARY_OP               26 ([])
+              CALL                     1
+              BINARY_OP                0 (+)
+              LOAD_FAST_BORROW         6 (prev)
+              LOAD_CONST               5 ('windows')
+              STORE_SUBSCR
+
+ 74           LOAD_GLOBAL             15 (bool + NULL)
+              LOAD_FAST_BORROW         6 (prev)
+              LOAD_CONST               6 ('human_check_needed')
+              BINARY_OP               26 ([])
+              COPY                     1
+              TO_BOOL
+              POP_JUMP_IF_TRUE        10 (to L6)
+              NOT_TAKEN
+              POP_TOP
+              LOAD_FAST_BORROW         4 (row)
+              LOAD_CONST               6 ('human_check_needed')
+              BINARY_OP               26 ([])
+      L6:     CALL                     1
+              LOAD_FAST_BORROW         6 (prev)
+              LOAD_CONST               6 ('human_check_needed')
+              STORE_SUBSCR
+
+ 75           LOAD_GLOBAL              7 (float + NULL)
+              LOAD_FAST_BORROW         4 (row)
+              LOAD_CONST               7 ('style_change_score_01')
+              BINARY_OP               26 ([])
+              CALL                     1
+              LOAD_GLOBAL              7 (float + NULL)
+              LOAD_FAST_BORROW         6 (prev)
+              LOAD_CONST               7 ('style_change_score_01')
+              BINARY_OP               26 ([])
+              CALL                     1
+              COMPARE_OP             148 (bool(>))
+              POP_JUMP_IF_FALSE       13 (to L7)
+              NOT_TAKEN
+
+ 76           LOAD_FAST_BORROW         4 (row)
+              LOAD_CONST               8 ('style_state')
+              BINARY_OP               26 ([])
+              LOAD_FAST_BORROW         6 (prev)
+              LOAD_CONST               8 ('style_state')
+              STORE_SUBSCR
+
+ 77   L7:     EXTENDED_ARG             1
+              JUMP_BACKWARD          352 (to L3)
+
+ 78   L8:     LOAD_FAST_BORROW         3 (merged)
+              LOAD_ATTR               17 (append + NULL|self)
+              LOAD_FAST_BORROW         4 (row)
+              LOAD_ATTR               19 (copy + NULL|self)
+              CALL                     0
+              CALL                     1
+              POP_TOP
+              EXTENDED_ARG             1
+              JUMP_BACKWARD          386 (to L3)
+
+ 64   L9:     END_FOR
+              POP_ITER
+
+ 79           LOAD_GLOBAL             20 (pd)
+              LOAD_ATTR               22 (DataFrame)
+              PUSH_NULL
+              LOAD_FAST_BORROW         3 (merged)
+              CALL                     1
+              RETURN_VALUE
+
+Disassembly of <code object __annotate__ at 0x104a883f0, file "partycore-audio-lab/src/partycore_audio_lab/segmentation.py", line 82>:
+ 82           RESUME                   0
+              LOAD_FAST_BORROW         0 (format)
+              LOAD_SMALL_INT           2
+              COMPARE_OP             132 (>)
+              POP_JUMP_IF_FALSE        3 (to L1)
+              NOT_TAKEN
+              LOAD_COMMON_CONSTANT     1 (NotImplementedError)
+              RAISE_VARARGS            1
+      L1:     LOAD_CONST               1 ('segments')
+              LOAD_CONST               2 ('pd.DataFrame')
+              LOAD_CONST               3 ('return')
+              LOAD_CONST               2 ('pd.DataFrame')
+              BUILD_MAP                2
+              RETURN_VALUE
+
+Disassembly of <code object _normalize_boundaries at 0x11e661220, file "partycore-audio-lab/src/partycore_audio_lab/segmentation.py", line 82>:
+ 82           RESUME                   0
+
+ 83           LOAD_FAST_BORROW         0 (segments)
+              LOAD_ATTR                0 (empty)
+              TO_BOOL
+              POP_JUMP_IF_TRUE        17 (to L1)
+              NOT_TAKEN
+              LOAD_GLOBAL              3 (len + NULL)
+              LOAD_FAST_BORROW         0 (segments)
+              CALL                     1
+              LOAD_SMALL_INT           1
+              COMPARE_OP              88 (bool(==))
+              POP_JUMP_IF_FALSE        3 (to L2)
+              NOT_TAKEN
+
+ 84   L1:     LOAD_FAST_BORROW         0 (segments)
+              RETURN_VALUE
+
+ 86   L2:     LOAD_FAST_BORROW         0 (segments)
+              LOAD_ATTR                5 (copy + NULL|self)
+              CALL                     0
+              STORE_FAST               1 (out)
+
+ 87           LOAD_GLOBAL              7 (range + NULL)
+              LOAD_GLOBAL              3 (len + NULL)
+              LOAD_FAST_BORROW         1 (out)
+              CALL                     1
+              LOAD_SMALL_INT           1
+              BINARY_OP               10 (-)
+              CALL                     1
+              GET_ITER
+      L3:     FOR_ITER                85 (to L4)
+              STORE_FAST               2 (i)
+
+ 88           LOAD_GLOBAL              9 (float + NULL)
+              LOAD_FAST_BORROW         1 (out)
+              LOAD_ATTR               10 (iloc)
+              LOAD_FAST_BORROW         2 (i)
+              LOAD_SMALL_INT           1
+              BINARY_OP                0 (+)
+              BINARY_OP               26 ([])
+              LOAD_CONST               1 ('start_sec')
+              BINARY_OP               26 ([])
+              CALL                     1
+              STORE_FAST               3 (next_start)
+
+ 89           LOAD_FAST_BORROW_LOAD_FAST_BORROW 49 (next_start, out)
+              LOAD_ATTR               12 (iat)
+              LOAD_FAST_BORROW_LOAD_FAST_BORROW 33 (i, out)
+              LOAD_ATTR               14 (columns)
+              LOAD_ATTR               17 (get_loc + NULL|self)
+              LOAD_CONST               2 ('end_sec')
+              CALL                     1
+              BUILD_TUPLE              2
+              STORE_SUBSCR
+              JUMP_BACKWARD           87 (to L3)
+
+ 87   L4:     END_FOR
+              POP_ITER
+
+ 90           LOAD_FAST_BORROW         1 (out)
+              RETURN_VALUE

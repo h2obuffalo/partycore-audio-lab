@@ -1,0 +1,353 @@
+# === pkg/util === (from util.cpython-314.pyc)
+
+## STRUCTURE
+# code object: <module>
+# argcount=0 posonly=0 kwonly=0
+# varnames=()
+# names=('__future__', 'annotations', 're', 'pathlib', 'Path', 'SUPPORTED_AUDIO_EXTS', 'slugify', 'track_title', 'format_time', 'iter_audio_files')
+# literal consts=[0, ('annotations',), None, ('Path',), frozenset({'.m4a', '.mp3', '.aif', '.flac', '.wav', '.aiff', '.ogg'})]
+
+  # code object: __annotate__
+  # argcount=1 posonly=1 kwonly=0
+  # varnames=('format',)
+  # names=()
+  # literal consts=[2, 'value', 'str', 'return']
+
+  # code object: slugify
+  # docstring: '[^a-zA-Z0-9]+'
+  # argcount=1 posonly=0 kwonly=0
+  # varnames=('value', 'slug')
+  # names=('re', 'sub', 'strip', 'lower')
+  # literal consts=['[^a-zA-Z0-9]+', '_', '_+', 'track']
+
+  # code object: __annotate__
+  # argcount=1 posonly=1 kwonly=0
+  # varnames=('format',)
+  # names=()
+  # literal consts=[2, 'path', 'Path', 'return', 'str']
+
+  # code object: track_title
+  # docstring: '_'
+  # argcount=1 posonly=0 kwonly=0
+  # varnames=('path', 'stem')
+  # names=('stem', 'replace', 're', 'sub', 'strip', 'title')
+  # literal consts=['_', ' ', '-', '\\s+', 'Untitled Track']
+
+  # code object: __annotate__
+  # argcount=1 posonly=1 kwonly=0
+  # varnames=('format',)
+  # names=()
+  # literal consts=[2, 'seconds', 'float', 'return', 'str']
+
+  # code object: format_time
+  # argcount=1 posonly=0 kwonly=0
+  # varnames=('seconds', 'minutes', 'rest')
+  # names=('int',)
+  # literal consts=[60, '02d', ':', '05.2f']
+
+  # code object: __annotate__
+  # argcount=1 posonly=1 kwonly=0
+  # varnames=('format',)
+  # names=()
+  # literal consts=[2, 'root', 'Path', 'return', 'list[Path]']
+
+  # code object: iter_audio_files
+  # argcount=1 posonly=0 kwonly=0
+  # varnames=('root',)
+  # names=('is_file', 'suffix', 'lower', 'SUPPORTED_AUDIO_EXTS', 'sorted', 'rglob')
+  # literal consts=['*']
+
+    # code object: <genexpr>
+    # argcount=1 posonly=0 kwonly=0
+    # varnames=('.0', 'p')
+    # names=('suffix', 'lower', 'SUPPORTED_AUDIO_EXTS')
+    # literal consts=[None]
+
+
+## FULL DISASSEMBLY
+  0           RESUME                   0
+
+  1           LOAD_SMALL_INT           0
+              LOAD_CONST               1 (('annotations',))
+              IMPORT_NAME              0 (__future__)
+              IMPORT_FROM              1 (annotations)
+              STORE_NAME               1 (annotations)
+              POP_TOP
+
+  3           LOAD_SMALL_INT           0
+              LOAD_CONST               2 (None)
+              IMPORT_NAME              2 (re)
+              STORE_NAME               2 (re)
+
+  4           LOAD_SMALL_INT           0
+              LOAD_CONST               3 (('Path',))
+              IMPORT_NAME              3 (pathlib)
+              IMPORT_FROM              4 (Path)
+              STORE_NAME               4 (Path)
+              POP_TOP
+
+  7           BUILD_SET                0
+              LOAD_CONST              12 (frozenset({'.m4a', '.mp3', '.aif', '.flac', '.wav', '.aiff', '.ogg'}))
+              SET_UPDATE               1
+              STORE_NAME               5 (SUPPORTED_AUDIO_EXTS)
+
+ 10           LOAD_CONST               4 (<code object __annotate__ at 0x104a89f20, file "partycore-audio-lab/src/partycore_audio_lab/util.py", line 10>)
+              MAKE_FUNCTION
+              LOAD_CONST               5 (<code object slugify at 0x104886c10, file "partycore-audio-lab/src/partycore_audio_lab/util.py", line 10>)
+              MAKE_FUNCTION
+              SET_FUNCTION_ATTRIBUTE  16 (annotate)
+              STORE_NAME               6 (slugify)
+
+ 16           LOAD_CONST               6 (<code object __annotate__ at 0x104a883f0, file "partycore-audio-lab/src/partycore_audio_lab/util.py", line 16>)
+              MAKE_FUNCTION
+              LOAD_CONST               7 (<code object track_title at 0x104aec1e0, file "partycore-audio-lab/src/partycore_audio_lab/util.py", line 16>)
+              MAKE_FUNCTION
+              SET_FUNCTION_ATTRIBUTE  16 (annotate)
+              STORE_NAME               7 (track_title)
+
+ 22           LOAD_CONST               8 (<code object __annotate__ at 0x104a8a100, file "partycore-audio-lab/src/partycore_audio_lab/util.py", line 22>)
+              MAKE_FUNCTION
+              LOAD_CONST               9 (<code object format_time at 0x104b00030, file "partycore-audio-lab/src/partycore_audio_lab/util.py", line 22>)
+              MAKE_FUNCTION
+              SET_FUNCTION_ATTRIBUTE  16 (annotate)
+              STORE_NAME               8 (format_time)
+
+ 28           LOAD_CONST              10 (<code object __annotate__ at 0x104a8a1f0, file "partycore-audio-lab/src/partycore_audio_lab/util.py", line 28>)
+              MAKE_FUNCTION
+              LOAD_CONST              11 (<code object iter_audio_files at 0x104aafd20, file "partycore-audio-lab/src/partycore_audio_lab/util.py", line 28>)
+              MAKE_FUNCTION
+              SET_FUNCTION_ATTRIBUTE  16 (annotate)
+              STORE_NAME               9 (iter_audio_files)
+              LOAD_CONST               2 (None)
+              RETURN_VALUE
+
+Disassembly of <code object __annotate__ at 0x104a89f20, file "partycore-audio-lab/src/partycore_audio_lab/util.py", line 10>:
+ 10           RESUME                   0
+              LOAD_FAST_BORROW         0 (format)
+              LOAD_SMALL_INT           2
+              COMPARE_OP             132 (>)
+              POP_JUMP_IF_FALSE        3 (to L1)
+              NOT_TAKEN
+              LOAD_COMMON_CONSTANT     1 (NotImplementedError)
+              RAISE_VARARGS            1
+      L1:     LOAD_CONST               1 ('value')
+              LOAD_CONST               2 ('str')
+              LOAD_CONST               3 ('return')
+              LOAD_CONST               2 ('str')
+              BUILD_MAP                2
+              RETURN_VALUE
+
+Disassembly of <code object slugify at 0x104886c10, file "partycore-audio-lab/src/partycore_audio_lab/util.py", line 10>:
+ 10           RESUME                   0
+
+ 11           LOAD_GLOBAL              0 (re)
+              LOAD_ATTR                2 (sub)
+              PUSH_NULL
+              LOAD_CONST               0 ('[^a-zA-Z0-9]+')
+              LOAD_CONST               1 ('_')
+              LOAD_FAST_BORROW         0 (value)
+              LOAD_ATTR                5 (strip + NULL|self)
+              CALL                     0
+              LOAD_ATTR                7 (lower + NULL|self)
+              CALL                     0
+              CALL                     3
+              STORE_FAST               1 (slug)
+
+ 12           LOAD_GLOBAL              0 (re)
+              LOAD_ATTR                2 (sub)
+              PUSH_NULL
+              LOAD_CONST               2 ('_+')
+              LOAD_CONST               1 ('_')
+              LOAD_FAST_BORROW         1 (slug)
+              CALL                     3
+              LOAD_ATTR                5 (strip + NULL|self)
+              LOAD_CONST               1 ('_')
+              CALL                     1
+              STORE_FAST               1 (slug)
+
+ 13           LOAD_FAST                1 (slug)
+              COPY                     1
+              TO_BOOL
+              POP_JUMP_IF_TRUE         3 (to L1)
+              NOT_TAKEN
+              POP_TOP
+              LOAD_CONST               3 ('track')
+      L1:     RETURN_VALUE
+
+Disassembly of <code object __annotate__ at 0x104a883f0, file "partycore-audio-lab/src/partycore_audio_lab/util.py", line 16>:
+ 16           RESUME                   0
+              LOAD_FAST_BORROW         0 (format)
+              LOAD_SMALL_INT           2
+              COMPARE_OP             132 (>)
+              POP_JUMP_IF_FALSE        3 (to L1)
+              NOT_TAKEN
+              LOAD_COMMON_CONSTANT     1 (NotImplementedError)
+              RAISE_VARARGS            1
+      L1:     LOAD_CONST               1 ('path')
+              LOAD_CONST               2 ('Path')
+              LOAD_CONST               3 ('return')
+              LOAD_CONST               4 ('str')
+              BUILD_MAP                2
+              RETURN_VALUE
+
+Disassembly of <code object track_title at 0x104aec1e0, file "partycore-audio-lab/src/partycore_audio_lab/util.py", line 16>:
+ 16           RESUME                   0
+
+ 17           LOAD_FAST_BORROW         0 (path)
+              LOAD_ATTR                0 (stem)
+              LOAD_ATTR                3 (replace + NULL|self)
+              LOAD_CONST               0 ('_')
+              LOAD_CONST               1 (' ')
+              CALL                     2
+              LOAD_ATTR                3 (replace + NULL|self)
+              LOAD_CONST               2 ('-')
+              LOAD_CONST               1 (' ')
+              CALL                     2
+              STORE_FAST               1 (stem)
+
+ 18           LOAD_GLOBAL              4 (re)
+              LOAD_ATTR                6 (sub)
+              PUSH_NULL
+              LOAD_CONST               3 ('\\s+')
+              LOAD_CONST               1 (' ')
+              LOAD_FAST_BORROW         1 (stem)
+              CALL                     3
+              LOAD_ATTR                9 (strip + NULL|self)
+              CALL                     0
+              STORE_FAST               1 (stem)
+
+ 19           LOAD_FAST_BORROW         1 (stem)
+              TO_BOOL
+              POP_JUMP_IF_FALSE       17 (to L1)
+              NOT_TAKEN
+              LOAD_FAST_BORROW         1 (stem)
+              LOAD_ATTR               11 (title + NULL|self)
+              CALL                     0
+              RETURN_VALUE
+      L1:     LOAD_CONST               4 ('Untitled Track')
+              RETURN_VALUE
+
+Disassembly of <code object __annotate__ at 0x104a8a100, file "partycore-audio-lab/src/partycore_audio_lab/util.py", line 22>:
+ 22           RESUME                   0
+              LOAD_FAST_BORROW         0 (format)
+              LOAD_SMALL_INT           2
+              COMPARE_OP             132 (>)
+              POP_JUMP_IF_FALSE        3 (to L1)
+              NOT_TAKEN
+              LOAD_COMMON_CONSTANT     1 (NotImplementedError)
+              RAISE_VARARGS            1
+      L1:     LOAD_CONST               1 ('seconds')
+              LOAD_CONST               2 ('float')
+              LOAD_CONST               3 ('return')
+              LOAD_CONST               4 ('str')
+              BUILD_MAP                2
+              RETURN_VALUE
+
+Disassembly of <code object format_time at 0x104b00030, file "partycore-audio-lab/src/partycore_audio_lab/util.py", line 22>:
+ 22           RESUME                   0
+
+ 23           LOAD_GLOBAL              1 (int + NULL)
+              LOAD_FAST_BORROW         0 (seconds)
+              LOAD_SMALL_INT          60
+              BINARY_OP                2 (//)
+              CALL                     1
+              STORE_FAST               1 (minutes)
+
+ 24           LOAD_FAST_BORROW_LOAD_FAST_BORROW 1 (seconds, minutes)
+              LOAD_SMALL_INT          60
+              BINARY_OP                5 (*)
+              BINARY_OP               10 (-)
+              STORE_FAST               2 (rest)
+
+ 25           LOAD_FAST_BORROW         1 (minutes)
+              LOAD_CONST               1 ('02d')
+              FORMAT_WITH_SPEC
+              LOAD_CONST               2 (':')
+              LOAD_FAST_BORROW         2 (rest)
+              LOAD_CONST               3 ('05.2f')
+              FORMAT_WITH_SPEC
+              BUILD_STRING             3
+              RETURN_VALUE
+
+Disassembly of <code object __annotate__ at 0x104a8a1f0, file "partycore-audio-lab/src/partycore_audio_lab/util.py", line 28>:
+ 28           RESUME                   0
+              LOAD_FAST_BORROW         0 (format)
+              LOAD_SMALL_INT           2
+              COMPARE_OP             132 (>)
+              POP_JUMP_IF_FALSE        3 (to L1)
+              NOT_TAKEN
+              LOAD_COMMON_CONSTANT     1 (NotImplementedError)
+              RAISE_VARARGS            1
+      L1:     LOAD_CONST               1 ('root')
+              LOAD_CONST               2 ('Path')
+              LOAD_CONST               3 ('return')
+              LOAD_CONST               4 ('list[Path]')
+              BUILD_MAP                2
+              RETURN_VALUE
+
+Disassembly of <code object iter_audio_files at 0x104aafd20, file "partycore-audio-lab/src/partycore_audio_lab/util.py", line 28>:
+ 28           RESUME                   0
+
+ 29           LOAD_FAST_BORROW         0 (root)
+              LOAD_ATTR                1 (is_file + NULL|self)
+              CALL                     0
+              TO_BOOL
+              POP_JUMP_IF_FALSE       41 (to L2)
+              NOT_TAKEN
+
+ 30           LOAD_FAST_BORROW         0 (root)
+              LOAD_ATTR                2 (suffix)
+              LOAD_ATTR                5 (lower + NULL|self)
+              CALL                     0
+              LOAD_GLOBAL              6 (SUPPORTED_AUDIO_EXTS)
+              CONTAINS_OP              0 (in)
+              POP_JUMP_IF_FALSE        4 (to L1)
+              NOT_TAKEN
+              LOAD_FAST_BORROW         0 (root)
+              BUILD_LIST               1
+              RETURN_VALUE
+      L1:     BUILD_LIST               0
+              RETURN_VALUE
+
+ 31   L2:     LOAD_GLOBAL              9 (sorted + NULL)
+              LOAD_CONST               0 (<code object <genexpr> at 0x104afca30, file "partycore-audio-lab/src/partycore_audio_lab/util.py", line 31>)
+              MAKE_FUNCTION
+              LOAD_FAST_BORROW         0 (root)
+              LOAD_ATTR               11 (rglob + NULL|self)
+              LOAD_CONST               1 ('*')
+              CALL                     1
+              GET_ITER
+              CALL                     0
+              CALL                     1
+              RETURN_VALUE
+
+Disassembly of <code object <genexpr> at 0x104afca30, file "partycore-audio-lab/src/partycore_audio_lab/util.py", line 31>:
+  31           RETURN_GENERATOR
+               POP_TOP
+       L1:     RESUME                   0
+               LOAD_FAST                0 (.0)
+       L2:     FOR_ITER                43 (to L5)
+               STORE_FAST_LOAD_FAST    17 (p, p)
+               LOAD_ATTR                0 (suffix)
+               LOAD_ATTR                3 (lower + NULL|self)
+               CALL                     0
+               LOAD_GLOBAL              4 (SUPPORTED_AUDIO_EXTS)
+               CONTAINS_OP              0 (in)
+       L3:     POP_JUMP_IF_TRUE         3 (to L4)
+               NOT_TAKEN
+               JUMP_BACKWARD           39 (to L2)
+       L4:     LOAD_FAST_BORROW         1 (p)
+               YIELD_VALUE              0
+               RESUME                   5
+               POP_TOP
+               JUMP_BACKWARD           45 (to L2)
+       L5:     END_FOR
+               POP_ITER
+               LOAD_CONST               0 (None)
+               RETURN_VALUE
+
+  --   L6:     CALL_INTRINSIC_1         3 (INTRINSIC_STOPITERATION_ERROR)
+               RERAISE                  1
+ExceptionTable:
+  L1 to L3 -> L6 [0] lasti
+  L4 to L6 -> L6 [0] lasti

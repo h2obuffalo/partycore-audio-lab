@@ -1,0 +1,165 @@
+# === pkg/batch_analyse === (from batch_analyse.cpython-314.pyc)
+
+## STRUCTURE
+# code object: <module>
+# argcount=0 posonly=0 kwonly=0
+# varnames=()
+# names=('__future__', 'annotations', 'pathlib', 'Path', 'analyse_track', 'util', 'iter_audio_files', 'batch_analyse')
+# literal consts=[0, ('annotations',), ('Path',), ('analyse_track',), ('iter_audio_files',), None, ('outputs', 4.0, 2.0, 22050, True)]
+
+  # code object: __annotate__
+  # argcount=1 posonly=1 kwonly=0
+  # varnames=('format',)
+  # names=()
+  # literal consts=[2, 'audio_root', 'str | Path', 'out_root', 'window_sec', 'float', 'hop_sec', 'sr', 'int', 'make_plots', 'bool', 'return', 'list[Path]']
+
+  # code object: batch_analyse
+  # docstring: 'No supported audio files found under '
+  # argcount=6 posonly=0 kwonly=0
+  # varnames=('audio_root', 'out_root', 'window_sec', 'hop_sec', 'sr', 'make_plots', 'paths', 'outputs', 'path')
+  # names=('iter_audio_files', 'Path', 'FileNotFoundError', 'append', 'analyse_track')
+  # literal consts=['No supported audio files found under ', ('out_root', 'window_sec', 'hop_sec', 'sr', 'make_plots')]
+
+
+## FULL DISASSEMBLY
+  0           RESUME                   0
+
+  1           LOAD_SMALL_INT           0
+              LOAD_CONST               1 (('annotations',))
+              IMPORT_NAME              0 (__future__)
+              IMPORT_FROM              1 (annotations)
+              STORE_NAME               1 (annotations)
+              POP_TOP
+
+  3           LOAD_SMALL_INT           0
+              LOAD_CONST               2 (('Path',))
+              IMPORT_NAME              2 (pathlib)
+              IMPORT_FROM              3 (Path)
+              STORE_NAME               3 (Path)
+              POP_TOP
+
+  5           LOAD_SMALL_INT           1
+              LOAD_CONST               3 (('analyse_track',))
+              IMPORT_NAME              4 (analyse_track)
+              IMPORT_FROM              4 (analyse_track)
+              STORE_NAME               4 (analyse_track)
+              POP_TOP
+
+  6           LOAD_SMALL_INT           1
+              LOAD_CONST               4 (('iter_audio_files',))
+              IMPORT_NAME              5 (util)
+              IMPORT_FROM              6 (iter_audio_files)
+              STORE_NAME               6 (iter_audio_files)
+              POP_TOP
+
+  9           LOAD_CONST               8 (('outputs', 4.0, 2.0, 22050, True))
+              LOAD_CONST               5 (<code object __annotate__ at 0x104a7f660, file "partycore-audio-lab/src/partycore_audio_lab/batch_analyse.py", line 9>)
+              MAKE_FUNCTION
+              LOAD_CONST               6 (<code object batch_analyse at 0x104a947b0, file "partycore-audio-lab/src/partycore_audio_lab/batch_analyse.py", line 9>)
+              MAKE_FUNCTION
+              SET_FUNCTION_ATTRIBUTE  16 (annotate)
+              SET_FUNCTION_ATTRIBUTE   1 (defaults)
+              STORE_NAME               7 (batch_analyse)
+              LOAD_CONST               7 (None)
+              RETURN_VALUE
+
+Disassembly of <code object __annotate__ at 0x104a7f660, file "partycore-audio-lab/src/partycore_audio_lab/batch_analyse.py", line 9>:
+  9           RESUME                   0
+              LOAD_FAST_BORROW         0 (format)
+              LOAD_SMALL_INT           2
+              COMPARE_OP             132 (>)
+              POP_JUMP_IF_FALSE        3 (to L1)
+              NOT_TAKEN
+              LOAD_COMMON_CONSTANT     1 (NotImplementedError)
+              RAISE_VARARGS            1
+      L1:     LOAD_CONST               1 ('audio_root')
+
+ 10           LOAD_CONST               2 ('str | Path')
+
+  9           LOAD_CONST               3 ('out_root')
+
+ 11           LOAD_CONST               2 ('str | Path')
+
+  9           LOAD_CONST               4 ('window_sec')
+
+ 12           LOAD_CONST               5 ('float')
+
+  9           LOAD_CONST               6 ('hop_sec')
+
+ 13           LOAD_CONST               5 ('float')
+
+  9           LOAD_CONST               7 ('sr')
+
+ 14           LOAD_CONST               8 ('int')
+
+  9           LOAD_CONST               9 ('make_plots')
+
+ 15           LOAD_CONST              10 ('bool')
+
+  9           LOAD_CONST              11 ('return')
+
+ 16           LOAD_CONST              12 ('list[Path]')
+
+  9           BUILD_MAP                7
+              RETURN_VALUE
+
+Disassembly of <code object batch_analyse at 0x104a947b0, file "partycore-audio-lab/src/partycore_audio_lab/batch_analyse.py", line 9>:
+  9           RESUME                   0
+
+ 17           LOAD_GLOBAL              1 (iter_audio_files + NULL)
+              LOAD_GLOBAL              3 (Path + NULL)
+              LOAD_FAST_BORROW         0 (audio_root)
+              CALL                     1
+              CALL                     1
+              STORE_FAST               6 (paths)
+
+ 18           LOAD_FAST_BORROW         6 (paths)
+              TO_BOOL
+              POP_JUMP_IF_TRUE        15 (to L1)
+              NOT_TAKEN
+
+ 19           LOAD_GLOBAL              5 (FileNotFoundError + NULL)
+              LOAD_CONST               0 ('No supported audio files found under ')
+              LOAD_FAST_BORROW         0 (audio_root)
+              FORMAT_SIMPLE
+              BUILD_STRING             2
+              CALL                     1
+              RAISE_VARARGS            1
+
+ 20   L1:     BUILD_LIST               0
+              STORE_FAST               7 (outputs)
+
+ 21           LOAD_FAST_BORROW         6 (paths)
+              GET_ITER
+      L2:     FOR_ITER                35 (to L3)
+              STORE_FAST               8 (path)
+
+ 22           LOAD_FAST_BORROW         7 (outputs)
+              LOAD_ATTR                7 (append + NULL|self)
+
+ 23           LOAD_GLOBAL              9 (analyse_track + NULL)
+
+ 24           LOAD_FAST_BORROW         8 (path)
+
+ 25           LOAD_FAST_BORROW         1 (out_root)
+
+ 26           LOAD_FAST_BORROW         2 (window_sec)
+
+ 27           LOAD_FAST_BORROW         3 (hop_sec)
+
+ 28           LOAD_FAST_BORROW         4 (sr)
+
+ 29           LOAD_FAST_BORROW         5 (make_plots)
+
+ 23           LOAD_CONST               1 (('out_root', 'window_sec', 'hop_sec', 'sr', 'make_plots'))
+              CALL_KW                  6
+
+ 22           CALL                     1
+              POP_TOP
+              JUMP_BACKWARD           37 (to L2)
+
+ 21   L3:     END_FOR
+              POP_ITER
+
+ 32           LOAD_FAST_BORROW         7 (outputs)
+              RETURN_VALUE

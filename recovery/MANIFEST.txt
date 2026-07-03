@@ -1,0 +1,45 @@
+# partycore-audio-lab — recovery manifest
+# Captured from the egg-info metadata before it is gitignored. Use this to
+# rebuild pyproject.toml and README.md during source recovery.
+
+[package]
+name = partycore-audio-lab
+version = 0.1.0
+summary = Breakcore-style audio structure analysis lab for Partycore timelines
+requires-python = >=3.10
+top-level package = partycore_audio_lab
+layout = src/   (src-layout: package under src/partycore_audio_lab/)
+
+[console_scripts]
+partycore-audio = partycore_audio_lab.cli:main
+
+[dependencies]
+librosa>=0.10
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+scikit-learn>=1.4
+matplotlib>=3.8
+soundfile>=0.12
+audioread>=3.0
+
+[original source files] (from egg-info SOURCES.txt — all to be reconstructed)
+README.md
+pyproject.toml
+src/partycore_audio_lab/__init__.py
+src/partycore_audio_lab/analyse_track.py
+src/partycore_audio_lab/annotations.py
+src/partycore_audio_lab/batch_analyse.py
+src/partycore_audio_lab/cli.py
+src/partycore_audio_lab/export_partycore_timeline.py
+src/partycore_audio_lab/features.py
+src/partycore_audio_lab/plotting.py
+src/partycore_audio_lab/segmentation.py
+src/partycore_audio_lab/similarity.py
+src/partycore_audio_lab/util.py
+
+[script wrappers] (in scripts/, each a thin wrapper that inserts repo root on
+sys.path then calls partycore_audio_lab.cli:main — see reference_disasm/)
+scripts/analyse_track.py
+scripts/batch_analyse.py
+scripts/merge_human_labels.py

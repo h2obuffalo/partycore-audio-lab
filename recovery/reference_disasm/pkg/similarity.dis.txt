@@ -1,0 +1,237 @@
+# === pkg/similarity === (from similarity.cpython-314.pyc)
+
+## STRUCTURE
+# code object: <module>
+# argcount=0 posonly=0 kwonly=0
+# varnames=()
+# names=('__future__', 'annotations', 'numpy', 'np', 'pandas', 'pd', 'assign_material_ids')
+# literal consts=[0, ('annotations',), None, (0.82,)]
+
+  # code object: __annotate__
+  # argcount=1 posonly=1 kwonly=0
+  # varnames=('format',)
+  # names=()
+  # literal consts=[2, 'df', 'pd.DataFrame', 'similarity_threshold', 'float', 'return', 'pd.Series']
+
+  # code object: assign_material_ids
+  # docstring: 'intensity_01'
+  # argcount=2 posonly=0 kwonly=0
+  # varnames=('df', 'similarity_threshold', 'feature_cols', 'x', 'ids', 'prototypes', 'row', 'prototype_array', 'numerator', 'denom', 'sims', 'best')
+  # names=('to_numpy', 'float', 'append', 'copy', 'np', 'vstack', 'linalg', 'norm', 'int', 'argmax', 'chr', 'ord', 'len', 'pd', 'Series', 'index')
+  # literal consts=['intensity_01', ('dtype',), 'pattern_A', ('axis',), 1e-12, 'pattern_', 'A', 0.8, 0.2, ('index',), ('intensity_01', 'rhythm_density_01', 'noise_glitch_01', 'melody_focus_01', 'percussive_focus_01', 'material_similarity_score_01')]
+
+
+## FULL DISASSEMBLY
+  0           RESUME                   0
+
+  1           LOAD_SMALL_INT           0
+              LOAD_CONST               1 (('annotations',))
+              IMPORT_NAME              0 (__future__)
+              IMPORT_FROM              1 (annotations)
+              STORE_NAME               1 (annotations)
+              POP_TOP
+
+  3           LOAD_SMALL_INT           0
+              LOAD_CONST               2 (None)
+              IMPORT_NAME              2 (numpy)
+              STORE_NAME               3 (np)
+
+  4           LOAD_SMALL_INT           0
+              LOAD_CONST               2 (None)
+              IMPORT_NAME              4 (pandas)
+              STORE_NAME               5 (pd)
+
+  7           LOAD_CONST               5 ((0.82,))
+              LOAD_CONST               3 (<code object __annotate__ at 0x104a3eb30, file "partycore-audio-lab/src/partycore_audio_lab/similarity.py", line 7>)
+              MAKE_FUNCTION
+              LOAD_CONST               4 (<code object assign_material_ids at 0x11e87d200, file "partycore-audio-lab/src/partycore_audio_lab/similarity.py", line 7>)
+              MAKE_FUNCTION
+              SET_FUNCTION_ATTRIBUTE  16 (annotate)
+              SET_FUNCTION_ATTRIBUTE   1 (defaults)
+              STORE_NAME               6 (assign_material_ids)
+              LOAD_CONST               2 (None)
+              RETURN_VALUE
+
+Disassembly of <code object __annotate__ at 0x104a3eb30, file "partycore-audio-lab/src/partycore_audio_lab/similarity.py", line 7>:
+  7           RESUME                   0
+              LOAD_FAST_BORROW         0 (format)
+              LOAD_SMALL_INT           2
+              COMPARE_OP             132 (>)
+              POP_JUMP_IF_FALSE        3 (to L1)
+              NOT_TAKEN
+              LOAD_COMMON_CONSTANT     1 (NotImplementedError)
+              RAISE_VARARGS            1
+      L1:     LOAD_CONST               1 ('df')
+              LOAD_CONST               2 ('pd.DataFrame')
+              LOAD_CONST               3 ('similarity_threshold')
+              LOAD_CONST               4 ('float')
+              LOAD_CONST               5 ('return')
+              LOAD_CONST               6 ('pd.Series')
+              BUILD_MAP                3
+              RETURN_VALUE
+
+Disassembly of <code object assign_material_ids at 0x11e87d200, file "partycore-audio-lab/src/partycore_audio_lab/similarity.py", line 7>:
+  7           RESUME                   0
+
+  8           BUILD_LIST               0
+              LOAD_CONST              10 (('intensity_01', 'rhythm_density_01', 'noise_glitch_01', 'melody_focus_01', 'percussive_focus_01', 'material_similarity_score_01'))
+              LIST_EXTEND              1
+              STORE_FAST               2 (feature_cols)
+
+ 16           LOAD_FAST_BORROW_LOAD_FAST_BORROW 2 (df, feature_cols)
+              BINARY_OP               26 ([])
+              LOAD_ATTR                1 (to_numpy + NULL|self)
+              LOAD_GLOBAL              2 (float)
+              LOAD_CONST               1 (('dtype',))
+              CALL_KW                  1
+              STORE_FAST               3 (x)
+
+ 17           BUILD_LIST               0
+              STORE_FAST               4 (ids)
+
+ 18           BUILD_LIST               0
+              STORE_FAST               5 (prototypes)
+
+ 20           LOAD_FAST_BORROW         3 (x)
+              GET_ITER
+      L1:     EXTENDED_ARG             1
+              FOR_ITER               391 (to L4)
+              STORE_FAST               6 (row)
+
+ 21           LOAD_FAST_BORROW         5 (prototypes)
+              TO_BOOL
+              POP_JUMP_IF_TRUE        51 (to L2)
+              NOT_TAKEN
+
+ 22           LOAD_FAST_BORROW         5 (prototypes)
+              LOAD_ATTR                5 (append + NULL|self)
+              LOAD_FAST_BORROW         6 (row)
+              LOAD_ATTR                7 (copy + NULL|self)
+              CALL                     0
+              CALL                     1
+              POP_TOP
+
+ 23           LOAD_FAST_BORROW         4 (ids)
+              LOAD_ATTR                5 (append + NULL|self)
+              LOAD_CONST               2 ('pattern_A')
+              CALL                     1
+              POP_TOP
+
+ 24           JUMP_BACKWARD           62 (to L1)
+
+ 26   L2:     LOAD_GLOBAL              8 (np)
+              LOAD_ATTR               10 (vstack)
+              PUSH_NULL
+              LOAD_FAST_BORROW         5 (prototypes)
+              CALL                     1
+              STORE_FAST               7 (prototype_array)
+
+ 27           LOAD_FAST_BORROW_LOAD_FAST_BORROW 118 (prototype_array, row)
+              BINARY_OP                4 (@)
+              STORE_FAST               8 (numerator)
+
+ 28           LOAD_GLOBAL              8 (np)
+              LOAD_ATTR               12 (linalg)
+              LOAD_ATTR               15 (norm + NULL|self)
+              LOAD_FAST_BORROW         7 (prototype_array)
+              LOAD_SMALL_INT           1
+              LOAD_CONST               3 (('axis',))
+              CALL_KW                  2
+              LOAD_GLOBAL              8 (np)
+              LOAD_ATTR               12 (linalg)
+              LOAD_ATTR               15 (norm + NULL|self)
+              LOAD_FAST_BORROW         6 (row)
+              CALL                     1
+              BINARY_OP                5 (*)
+              LOAD_CONST               4 (1e-12)
+              BINARY_OP                0 (+)
+              STORE_FAST               9 (denom)
+
+ 29           LOAD_FAST_BORROW_LOAD_FAST_BORROW 137 (numerator, denom)
+              BINARY_OP               11 (/)
+              STORE_FAST              10 (sims)
+
+ 30           LOAD_GLOBAL             17 (int + NULL)
+              LOAD_GLOBAL              8 (np)
+              LOAD_ATTR               18 (argmax)
+              PUSH_NULL
+              LOAD_FAST_BORROW        10 (sims)
+              CALL                     1
+              CALL                     1
+              STORE_FAST              11 (best)
+
+ 31           LOAD_FAST_BORROW_LOAD_FAST_BORROW 171 (sims, best)
+              BINARY_OP               26 ([])
+              LOAD_FAST_BORROW         1 (similarity_threshold)
+              COMPARE_OP             188 (bool(>=))
+              POP_JUMP_IF_FALSE       80 (to L3)
+              NOT_TAKEN
+
+ 32           LOAD_FAST_BORROW         4 (ids)
+              LOAD_ATTR                5 (append + NULL|self)
+              LOAD_CONST               5 ('pattern_')
+              LOAD_GLOBAL             21 (chr + NULL)
+              LOAD_GLOBAL             23 (ord + NULL)
+              LOAD_CONST               6 ('A')
+              CALL                     1
+              LOAD_FAST_BORROW        11 (best)
+              BINARY_OP                0 (+)
+              CALL                     1
+              FORMAT_SIMPLE
+              BUILD_STRING             2
+              CALL                     1
+              POP_TOP
+
+ 33           LOAD_CONST               7 (0.8)
+              LOAD_FAST_BORROW_LOAD_FAST_BORROW 91 (prototypes, best)
+              BINARY_OP               26 ([])
+              BINARY_OP                5 (*)
+              LOAD_CONST               8 (0.2)
+              LOAD_FAST_BORROW         6 (row)
+              BINARY_OP                5 (*)
+              BINARY_OP                0 (+)
+              LOAD_FAST_BORROW_LOAD_FAST_BORROW 91 (prototypes, best)
+              STORE_SUBSCR
+              EXTENDED_ARG             1
+              JUMP_BACKWARD          299 (to L1)
+
+ 35   L3:     LOAD_FAST_BORROW         5 (prototypes)
+              LOAD_ATTR                5 (append + NULL|self)
+              LOAD_FAST_BORROW         6 (row)
+              LOAD_ATTR                7 (copy + NULL|self)
+              CALL                     0
+              CALL                     1
+              POP_TOP
+
+ 36           LOAD_FAST_BORROW         4 (ids)
+              LOAD_ATTR                5 (append + NULL|self)
+              LOAD_CONST               5 ('pattern_')
+              LOAD_GLOBAL             21 (chr + NULL)
+              LOAD_GLOBAL             23 (ord + NULL)
+              LOAD_CONST               6 ('A')
+              CALL                     1
+              LOAD_GLOBAL             25 (len + NULL)
+              LOAD_FAST_BORROW         5 (prototypes)
+              CALL                     1
+              BINARY_OP                0 (+)
+              LOAD_SMALL_INT           1
+              BINARY_OP               10 (-)
+              CALL                     1
+              FORMAT_SIMPLE
+              BUILD_STRING             2
+              CALL                     1
+              POP_TOP
+              EXTENDED_ARG             1
+              JUMP_BACKWARD          394 (to L1)
+
+ 20   L4:     END_FOR
+              POP_ITER
+
+ 38           LOAD_GLOBAL             26 (pd)
+              LOAD_ATTR               28 (Series)
+              PUSH_NULL
+              LOAD_FAST_BORROW_LOAD_FAST_BORROW 64 (ids, df)
+              LOAD_ATTR               30 (index)
+              LOAD_CONST               9 (('index',))
+              CALL_KW                  2
+              RETURN_VALUE

@@ -1,0 +1,86 @@
+# === scripts/batch_analyse === (from batch_analyse.cpython-314.pyc)
+
+## STRUCTURE
+# code object: <module>
+# argcount=0 posonly=0 kwonly=0
+# varnames=()
+# names=('__future__', 'annotations', 'sys', 'pathlib', 'Path', '__file__', 'resolve', 'parents', 'ROOT', 'path', 'insert', 'str', 'partycore_audio_lab.cli', 'main', '__name__', 'SystemExit', 'argv')
+# literal consts=[0, ('annotations',), None, ('Path',), 'src', ('main',), '__main__', 'batch', slice(1, None, None)]
+
+
+## FULL DISASSEMBLY
+  0           RESUME                   0
+
+  2           LOAD_SMALL_INT           0
+              LOAD_CONST               1 (('annotations',))
+              IMPORT_NAME              0 (__future__)
+              IMPORT_FROM              1 (annotations)
+              STORE_NAME               1 (annotations)
+              POP_TOP
+
+  4           LOAD_SMALL_INT           0
+              LOAD_CONST               2 (None)
+              IMPORT_NAME              2 (sys)
+              STORE_NAME               2 (sys)
+
+  5           LOAD_SMALL_INT           0
+              LOAD_CONST               3 (('Path',))
+              IMPORT_NAME              3 (pathlib)
+              IMPORT_FROM              4 (Path)
+              STORE_NAME               4 (Path)
+              POP_TOP
+
+  7           LOAD_NAME                4 (Path)
+              PUSH_NULL
+              LOAD_NAME                5 (__file__)
+              CALL                     1
+              LOAD_ATTR               13 (resolve + NULL|self)
+              CALL                     0
+              LOAD_ATTR               14 (parents)
+              LOAD_SMALL_INT           1
+              BINARY_OP               26 ([])
+              STORE_NAME               8 (ROOT)
+
+  8           LOAD_NAME                2 (sys)
+              LOAD_ATTR               18 (path)
+              LOAD_ATTR               21 (insert + NULL|self)
+              LOAD_SMALL_INT           0
+              LOAD_NAME               11 (str)
+              PUSH_NULL
+              LOAD_NAME                8 (ROOT)
+              LOAD_CONST               4 ('src')
+              BINARY_OP               11 (/)
+              CALL                     1
+              CALL                     2
+              POP_TOP
+
+ 10           LOAD_SMALL_INT           0
+              LOAD_CONST               5 (('main',))
+              IMPORT_NAME             12 (partycore_audio_lab.cli)
+              IMPORT_FROM             13 (main)
+              STORE_NAME              13 (main)
+              POP_TOP
+
+ 13           LOAD_NAME               14 (__name__)
+              LOAD_CONST               6 ('__main__')
+              COMPARE_OP              88 (bool(==))
+              POP_JUMP_IF_FALSE       35 (to L1)
+              NOT_TAKEN
+
+ 14           LOAD_NAME               15 (SystemExit)
+              PUSH_NULL
+              LOAD_NAME               13 (main)
+              PUSH_NULL
+              LOAD_CONST               7 ('batch')
+              BUILD_LIST               1
+              LOAD_NAME                2 (sys)
+              LOAD_ATTR               32 (argv)
+              LOAD_CONST               8 (slice(1, None, None))
+              BINARY_OP               26 ([])
+              LIST_EXTEND              1
+              CALL                     1
+              CALL                     1
+              RAISE_VARARGS            1
+
+ 13   L1:     LOAD_CONST               2 (None)
+              RETURN_VALUE

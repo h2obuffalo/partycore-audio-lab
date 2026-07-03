@@ -1,0 +1,680 @@
+# === pkg/export_partycore_timeline === (from export_partycore_timeline.cpython-314.pyc)
+
+## STRUCTURE
+# code object: <module>
+# argcount=0 posonly=0 kwonly=0
+# varnames=()
+# names=('__future__', 'annotations', 'json', 'pathlib', 'Path', 'pandas', 'pd', 'util', 'format_time', 'partycore_hint', 'label_machine', 'export_timeline', 'write_annotation_template')
+# literal consts=[0, ('annotations',), None, ('Path',), ('format_time',)]
+
+  # code object: __annotate__
+  # argcount=1 posonly=1 kwonly=0
+  # varnames=('format',)
+  # names=()
+  # literal consts=[2, 'row', 'pd.Series', 'return', 'str']
+
+  # code object: partycore_hint
+  # docstring: 'rhythm_density_01'
+  # argcount=1 posonly=0 kwonly=0
+  # varnames=('row',)
+  # names=()
+  # literal consts=['rhythm_density_01', 0.68, 'noise_glitch_01', 0.58, 'machine cue: visual corruption, input pressure, dense scoring pulse', 'melody_focus_01', 0.55, 'intensity_01', 'human cue candidate: establish or return motif with lower gameplay pressure', 0.7, 'machine cue: impact, screen shake, high-pressure scoring pulse', 'style_change_score_01', 0.62, 'human ear-check: candidate rule, role, or scene transition', 'machine cue: maintain current pattern skin']
+
+  # code object: __annotate__
+  # argcount=1 posonly=1 kwonly=0
+  # varnames=('format',)
+  # names=()
+  # literal consts=[2, 'row', 'pd.Series', 'return', 'str']
+
+  # code object: label_machine
+  # docstring: 'style_state'
+  # argcount=1 posonly=0 kwonly=0
+  # varnames=('row', 'style', 'material')
+  # names=('str', 'replace', 'lower')
+  # literal consts=['style_state', ' + ', '_', '/', '-', 'material_id']
+
+  # code object: __annotate__
+  # argcount=1 posonly=1 kwonly=0
+  # varnames=('format',)
+  # names=()
+  # literal consts=[2, 'track_title', 'str', 'source_file', 'Path', 'duration_sec', 'float', 'segments', 'pd.DataFrame', 'output_path', 'return', 'dict[str, object]']
+
+  # code object: export_timeline
+  # argcount=5 posonly=0 kwonly=0
+  # varnames=('track_title', 'source_file', 'duration_sec', 'segments', 'output_path', 'items', '_', 'row', 'confidence', 'data')
+  # names=('iterrows', 'min', 'float', 'append', 'round', 'format_time', 'label_machine', 'str', 'max', 'bool', 'partycore_hint', 'name', 'write_text', 'json', 'dumps')
+  # literal consts=[1.0, 0.55, 'style_change_score_01', 0.45, 'material_similarity_score_01', 'start_sec', 'end_sec', 'start', 'end', 'label_machine', 'material_id', 'style_state', 'intensity_01', 'rhythm_density_01', 'noise_glitch_01', 'melody_focus_01', 'percussive_focus_01', 'confidence_01', 0.0, 'human_check_needed', 'partycore_hint', 'track', 'source_file', 'duration_sec', 'interpretation_status', 'EXTERNAL - UNVERIFIED machine proxy; requires human ear-check', 'segments', ('indent',), '\n']
+
+  # code object: __annotate__
+  # argcount=1 posonly=1 kwonly=0
+  # varnames=('format',)
+  # names=()
+  # literal consts=[2, 'track_title', 'str', 'segments', 'pd.DataFrame', 'output_path', 'Path', 'return', 'None']
+
+  # code object: write_annotation_template
+  # docstring: 'track'
+  # argcount=3 posonly=0 kwonly=0
+  # varnames=('track_title', 'segments', 'output_path', 'rows', '_', 'row')
+  # names=('iterrows', 'append', 'round', 'float', 'pd', 'DataFrame', 'to_csv')
+  # literal consts=['track', 'start_sec', 'end_sec', 'material_id', 'style_state', 'human_label', '', 'gameplay_use', 'notes', False, ('index',), None]
+
+
+## FULL DISASSEMBLY
+  0           RESUME                   0
+
+  1           LOAD_SMALL_INT           0
+              LOAD_CONST               1 (('annotations',))
+              IMPORT_NAME              0 (__future__)
+              IMPORT_FROM              1 (annotations)
+              STORE_NAME               1 (annotations)
+              POP_TOP
+
+  3           LOAD_SMALL_INT           0
+              LOAD_CONST               2 (None)
+              IMPORT_NAME              2 (json)
+              STORE_NAME               2 (json)
+
+  4           LOAD_SMALL_INT           0
+              LOAD_CONST               3 (('Path',))
+              IMPORT_NAME              3 (pathlib)
+              IMPORT_FROM              4 (Path)
+              STORE_NAME               4 (Path)
+              POP_TOP
+
+  6           LOAD_SMALL_INT           0
+              LOAD_CONST               2 (None)
+              IMPORT_NAME              5 (pandas)
+              STORE_NAME               6 (pd)
+
+  8           LOAD_SMALL_INT           1
+              LOAD_CONST               4 (('format_time',))
+              IMPORT_NAME              7 (util)
+              IMPORT_FROM              8 (format_time)
+              STORE_NAME               8 (format_time)
+              POP_TOP
+
+ 11           LOAD_CONST               5 (<code object __annotate__ at 0x104a89f20, file "partycore-audio-lab/src/partycore_audio_lab/export_partycore_timeline.py", line 11>)
+              MAKE_FUNCTION
+              LOAD_CONST               6 (<code object partycore_hint at 0x104aafb90, file "partycore-audio-lab/src/partycore_audio_lab/export_partycore_timeline.py", line 11>)
+              MAKE_FUNCTION
+              SET_FUNCTION_ATTRIBUTE  16 (annotate)
+              STORE_NAME               9 (partycore_hint)
+
+ 23           LOAD_CONST               7 (<code object __annotate__ at 0x104a8a010, file "partycore-audio-lab/src/partycore_audio_lab/export_partycore_timeline.py", line 23>)
+              MAKE_FUNCTION
+              LOAD_CONST               8 (<code object label_machine at 0x104aec1e0, file "partycore-audio-lab/src/partycore_audio_lab/export_partycore_timeline.py", line 23>)
+              MAKE_FUNCTION
+              SET_FUNCTION_ATTRIBUTE  16 (annotate)
+              STORE_NAME              10 (label_machine)
+
+ 29           LOAD_CONST               9 (<code object __annotate__ at 0x104a3cf30, file "partycore-audio-lab/src/partycore_audio_lab/export_partycore_timeline.py", line 29>)
+              MAKE_FUNCTION
+              LOAD_CONST              10 (<code object export_timeline at 0x11e84d400, file "partycore-audio-lab/src/partycore_audio_lab/export_partycore_timeline.py", line 29>)
+              MAKE_FUNCTION
+              SET_FUNCTION_ATTRIBUTE  16 (annotate)
+              STORE_NAME              11 (export_timeline)
+
+ 76           LOAD_CONST              11 (<code object __annotate__ at 0x104a3ea30, file "partycore-audio-lab/src/partycore_audio_lab/export_partycore_timeline.py", line 76>)
+              MAKE_FUNCTION
+              LOAD_CONST              12 (<code object write_annotation_template at 0x11e653ca0, file "partycore-audio-lab/src/partycore_audio_lab/export_partycore_timeline.py", line 76>)
+              MAKE_FUNCTION
+              SET_FUNCTION_ATTRIBUTE  16 (annotate)
+              STORE_NAME              12 (write_annotation_template)
+              LOAD_CONST               2 (None)
+              RETURN_VALUE
+
+Disassembly of <code object __annotate__ at 0x104a89f20, file "partycore-audio-lab/src/partycore_audio_lab/export_partycore_timeline.py", line 11>:
+ 11           RESUME                   0
+              LOAD_FAST_BORROW         0 (format)
+              LOAD_SMALL_INT           2
+              COMPARE_OP             132 (>)
+              POP_JUMP_IF_FALSE        3 (to L1)
+              NOT_TAKEN
+              LOAD_COMMON_CONSTANT     1 (NotImplementedError)
+              RAISE_VARARGS            1
+      L1:     LOAD_CONST               1 ('row')
+              LOAD_CONST               2 ('pd.Series')
+              LOAD_CONST               3 ('return')
+              LOAD_CONST               4 ('str')
+              BUILD_MAP                2
+              RETURN_VALUE
+
+Disassembly of <code object partycore_hint at 0x104aafb90, file "partycore-audio-lab/src/partycore_audio_lab/export_partycore_timeline.py", line 11>:
+ 11           RESUME                   0
+
+ 12           LOAD_FAST_BORROW         0 (row)
+              LOAD_CONST               0 ('rhythm_density_01')
+              BINARY_OP               26 ([])
+              LOAD_CONST               1 (0.68)
+              COMPARE_OP             148 (bool(>))
+              POP_JUMP_IF_FALSE       17 (to L1)
+              NOT_TAKEN
+              LOAD_FAST_BORROW         0 (row)
+              LOAD_CONST               2 ('noise_glitch_01')
+              BINARY_OP               26 ([])
+              LOAD_CONST               3 (0.58)
+              COMPARE_OP             148 (bool(>))
+              POP_JUMP_IF_FALSE        3 (to L1)
+              NOT_TAKEN
+
+ 13           LOAD_CONST               4 ('machine cue: visual corruption, input pressure, dense scoring pulse')
+              RETURN_VALUE
+
+ 14   L1:     LOAD_FAST_BORROW         0 (row)
+              LOAD_CONST               5 ('melody_focus_01')
+              BINARY_OP               26 ([])
+              LOAD_CONST               6 (0.55)
+              COMPARE_OP             148 (bool(>))
+              POP_JUMP_IF_FALSE       17 (to L2)
+              NOT_TAKEN
+              LOAD_FAST_BORROW         0 (row)
+              LOAD_CONST               7 ('intensity_01')
+              BINARY_OP               26 ([])
+              LOAD_CONST               6 (0.55)
+              COMPARE_OP              18 (bool(<))
+              POP_JUMP_IF_FALSE        3 (to L2)
+              NOT_TAKEN
+
+ 15           LOAD_CONST               8 ('human cue candidate: establish or return motif with lower gameplay pressure')
+              RETURN_VALUE
+
+ 16   L2:     LOAD_FAST_BORROW         0 (row)
+              LOAD_CONST               7 ('intensity_01')
+              BINARY_OP               26 ([])
+              LOAD_CONST               9 (0.7)
+              COMPARE_OP             148 (bool(>))
+              POP_JUMP_IF_FALSE        3 (to L3)
+              NOT_TAKEN
+
+ 17           LOAD_CONST              10 ('machine cue: impact, screen shake, high-pressure scoring pulse')
+              RETURN_VALUE
+
+ 18   L3:     LOAD_FAST_BORROW         0 (row)
+              LOAD_CONST              11 ('style_change_score_01')
+              BINARY_OP               26 ([])
+              LOAD_CONST              12 (0.62)
+              COMPARE_OP             148 (bool(>))
+              POP_JUMP_IF_FALSE        3 (to L4)
+              NOT_TAKEN
+
+ 19           LOAD_CONST              13 ('human ear-check: candidate rule, role, or scene transition')
+              RETURN_VALUE
+
+ 20   L4:     LOAD_CONST              14 ('machine cue: maintain current pattern skin')
+              RETURN_VALUE
+
+Disassembly of <code object __annotate__ at 0x104a8a010, file "partycore-audio-lab/src/partycore_audio_lab/export_partycore_timeline.py", line 23>:
+ 23           RESUME                   0
+              LOAD_FAST_BORROW         0 (format)
+              LOAD_SMALL_INT           2
+              COMPARE_OP             132 (>)
+              POP_JUMP_IF_FALSE        3 (to L1)
+              NOT_TAKEN
+              LOAD_COMMON_CONSTANT     1 (NotImplementedError)
+              RAISE_VARARGS            1
+      L1:     LOAD_CONST               1 ('row')
+              LOAD_CONST               2 ('pd.Series')
+              LOAD_CONST               3 ('return')
+              LOAD_CONST               4 ('str')
+              BUILD_MAP                2
+              RETURN_VALUE
+
+Disassembly of <code object label_machine at 0x104aec1e0, file "partycore-audio-lab/src/partycore_audio_lab/export_partycore_timeline.py", line 23>:
+ 23           RESUME                   0
+
+ 24           LOAD_GLOBAL              1 (str + NULL)
+              LOAD_FAST_BORROW         0 (row)
+              LOAD_CONST               0 ('style_state')
+              BINARY_OP               26 ([])
+              CALL                     1
+              LOAD_ATTR                3 (replace + NULL|self)
+              LOAD_CONST               1 (' + ')
+              LOAD_CONST               2 ('_')
+              CALL                     2
+              LOAD_ATTR                3 (replace + NULL|self)
+              LOAD_CONST               3 ('/')
+              LOAD_CONST               2 ('_')
+              CALL                     2
+              LOAD_ATTR                3 (replace + NULL|self)
+              LOAD_CONST               4 ('-')
+              LOAD_CONST               2 ('_')
+              CALL                     2
+              STORE_FAST               1 (style)
+
+ 25           LOAD_GLOBAL              1 (str + NULL)
+              LOAD_FAST_BORROW         0 (row)
+              LOAD_CONST               5 ('material_id')
+              BINARY_OP               26 ([])
+              CALL                     1
+              LOAD_ATTR                5 (lower + NULL|self)
+              CALL                     0
+              STORE_FAST               2 (material)
+
+ 26           LOAD_FAST_BORROW         2 (material)
+              FORMAT_SIMPLE
+              LOAD_CONST               2 ('_')
+              LOAD_FAST_BORROW         1 (style)
+              FORMAT_SIMPLE
+              BUILD_STRING             3
+              RETURN_VALUE
+
+Disassembly of <code object __annotate__ at 0x104a3cf30, file "partycore-audio-lab/src/partycore_audio_lab/export_partycore_timeline.py", line 29>:
+ 29           RESUME                   0
+              LOAD_FAST_BORROW         0 (format)
+              LOAD_SMALL_INT           2
+              COMPARE_OP             132 (>)
+              POP_JUMP_IF_FALSE        3 (to L1)
+              NOT_TAKEN
+              LOAD_COMMON_CONSTANT     1 (NotImplementedError)
+              RAISE_VARARGS            1
+      L1:     LOAD_CONST               1 ('track_title')
+
+ 30           LOAD_CONST               2 ('str')
+
+ 29           LOAD_CONST               3 ('source_file')
+
+ 31           LOAD_CONST               4 ('Path')
+
+ 29           LOAD_CONST               5 ('duration_sec')
+
+ 32           LOAD_CONST               6 ('float')
+
+ 29           LOAD_CONST               7 ('segments')
+
+ 33           LOAD_CONST               8 ('pd.DataFrame')
+
+ 29           LOAD_CONST               9 ('output_path')
+
+ 34           LOAD_CONST               4 ('Path')
+
+ 29           LOAD_CONST              10 ('return')
+
+ 35           LOAD_CONST              11 ('dict[str, object]')
+
+ 29           BUILD_MAP                6
+              RETURN_VALUE
+
+Disassembly of <code object export_timeline at 0x11e84d400, file "partycore-audio-lab/src/partycore_audio_lab/export_partycore_timeline.py", line 29>:
+ 29           RESUME                   0
+
+ 36           BUILD_LIST               0
+              STORE_FAST               5 (items)
+
+ 37           LOAD_FAST_BORROW         3 (segments)
+              LOAD_ATTR                1 (iterrows + NULL|self)
+              CALL                     0
+              GET_ITER
+      L1:     EXTENDED_ARG             2
+              FOR_ITER               533 (to L2)
+              UNPACK_SEQUENCE          2
+              STORE_FAST_STORE_FAST  103 (_, row)
+
+ 38           LOAD_CONST               0 (1.0)
+              LOAD_GLOBAL              3 (min + NULL)
+
+ 39           LOAD_CONST               0 (1.0)
+
+ 40           LOAD_CONST               1 (0.55)
+              LOAD_GLOBAL              5 (float + NULL)
+              LOAD_FAST_BORROW         7 (row)
+              LOAD_CONST               2 ('style_change_score_01')
+              BINARY_OP               26 ([])
+              CALL                     1
+              BINARY_OP                5 (*)
+
+ 41           LOAD_CONST               3 (0.45)
+              LOAD_CONST               0 (1.0)
+              LOAD_GLOBAL              5 (float + NULL)
+              LOAD_FAST_BORROW         7 (row)
+              LOAD_CONST               4 ('material_similarity_score_01')
+              BINARY_OP               26 ([])
+              CALL                     1
+              BINARY_OP               10 (-)
+              BINARY_OP                5 (*)
+
+ 40           BINARY_OP                0 (+)
+
+ 38           CALL                     2
+              BINARY_OP               10 (-)
+              STORE_FAST               8 (confidence)
+
+ 43           LOAD_FAST_BORROW         5 (items)
+              LOAD_ATTR                7 (append + NULL|self)
+
+ 44           BUILD_MAP                0
+
+ 45           LOAD_CONST               5 ('start_sec')
+              LOAD_GLOBAL              9 (round + NULL)
+              LOAD_GLOBAL              5 (float + NULL)
+              LOAD_FAST_BORROW         7 (row)
+              LOAD_CONST               5 ('start_sec')
+              BINARY_OP               26 ([])
+              CALL                     1
+              LOAD_SMALL_INT           3
+              CALL                     2
+
+ 44           MAP_ADD                  1
+
+ 46           LOAD_CONST               6 ('end_sec')
+              LOAD_GLOBAL              9 (round + NULL)
+              LOAD_GLOBAL              5 (float + NULL)
+              LOAD_FAST_BORROW         7 (row)
+              LOAD_CONST               6 ('end_sec')
+              BINARY_OP               26 ([])
+              CALL                     1
+              LOAD_SMALL_INT           3
+              CALL                     2
+
+ 44           MAP_ADD                  1
+
+ 47           LOAD_CONST               7 ('start')
+              LOAD_GLOBAL             11 (format_time + NULL)
+              LOAD_GLOBAL              5 (float + NULL)
+              LOAD_FAST_BORROW         7 (row)
+              LOAD_CONST               5 ('start_sec')
+              BINARY_OP               26 ([])
+              CALL                     1
+              CALL                     1
+
+ 44           MAP_ADD                  1
+
+ 48           LOAD_CONST               8 ('end')
+              LOAD_GLOBAL             11 (format_time + NULL)
+              LOAD_GLOBAL              5 (float + NULL)
+              LOAD_FAST_BORROW         7 (row)
+              LOAD_CONST               6 ('end_sec')
+              BINARY_OP               26 ([])
+              CALL                     1
+              CALL                     1
+
+ 44           MAP_ADD                  1
+
+ 49           LOAD_CONST               9 ('label_machine')
+              LOAD_GLOBAL             13 (label_machine + NULL)
+              LOAD_FAST_BORROW         7 (row)
+              CALL                     1
+
+ 44           MAP_ADD                  1
+
+ 50           LOAD_CONST              10 ('material_id')
+              LOAD_GLOBAL             15 (str + NULL)
+              LOAD_FAST_BORROW         7 (row)
+              LOAD_CONST              10 ('material_id')
+              BINARY_OP               26 ([])
+              CALL                     1
+
+ 44           MAP_ADD                  1
+
+ 51           LOAD_CONST              11 ('style_state')
+              LOAD_GLOBAL             15 (str + NULL)
+              LOAD_FAST_BORROW         7 (row)
+              LOAD_CONST              11 ('style_state')
+              BINARY_OP               26 ([])
+              CALL                     1
+
+ 44           MAP_ADD                  1
+
+ 52           LOAD_CONST              12 ('intensity_01')
+              LOAD_GLOBAL              9 (round + NULL)
+              LOAD_GLOBAL              5 (float + NULL)
+              LOAD_FAST_BORROW         7 (row)
+              LOAD_CONST              12 ('intensity_01')
+              BINARY_OP               26 ([])
+              CALL                     1
+              LOAD_SMALL_INT           4
+              CALL                     2
+
+ 44           MAP_ADD                  1
+
+ 53           LOAD_CONST              13 ('rhythm_density_01')
+              LOAD_GLOBAL              9 (round + NULL)
+              LOAD_GLOBAL              5 (float + NULL)
+              LOAD_FAST_BORROW         7 (row)
+              LOAD_CONST              13 ('rhythm_density_01')
+              BINARY_OP               26 ([])
+              CALL                     1
+              LOAD_SMALL_INT           4
+              CALL                     2
+
+ 44           MAP_ADD                  1
+
+ 54           LOAD_CONST              14 ('noise_glitch_01')
+              LOAD_GLOBAL              9 (round + NULL)
+              LOAD_GLOBAL              5 (float + NULL)
+              LOAD_FAST_BORROW         7 (row)
+              LOAD_CONST              14 ('noise_glitch_01')
+              BINARY_OP               26 ([])
+              CALL                     1
+              LOAD_SMALL_INT           4
+              CALL                     2
+
+ 44           MAP_ADD                  1
+
+ 55           LOAD_CONST              15 ('melody_focus_01')
+              LOAD_GLOBAL              9 (round + NULL)
+              LOAD_GLOBAL              5 (float + NULL)
+              LOAD_FAST_BORROW         7 (row)
+              LOAD_CONST              15 ('melody_focus_01')
+              BINARY_OP               26 ([])
+              CALL                     1
+              LOAD_SMALL_INT           4
+              CALL                     2
+
+ 44           MAP_ADD                  1
+
+ 56           LOAD_CONST              16 ('percussive_focus_01')
+              LOAD_GLOBAL              9 (round + NULL)
+              LOAD_GLOBAL              5 (float + NULL)
+              LOAD_FAST_BORROW         7 (row)
+              LOAD_CONST              16 ('percussive_focus_01')
+              BINARY_OP               26 ([])
+              CALL                     1
+              LOAD_SMALL_INT           4
+              CALL                     2
+
+ 44           MAP_ADD                  1
+
+ 57           LOAD_CONST               2 ('style_change_score_01')
+              LOAD_GLOBAL              9 (round + NULL)
+              LOAD_GLOBAL              5 (float + NULL)
+              LOAD_FAST_BORROW         7 (row)
+              LOAD_CONST               2 ('style_change_score_01')
+              BINARY_OP               26 ([])
+              CALL                     1
+              LOAD_SMALL_INT           4
+              CALL                     2
+
+ 44           MAP_ADD                  1
+
+ 58           LOAD_CONST               4 ('material_similarity_score_01')
+              LOAD_GLOBAL              9 (round + NULL)
+              LOAD_GLOBAL              5 (float + NULL)
+              LOAD_FAST_BORROW         7 (row)
+              LOAD_CONST               4 ('material_similarity_score_01')
+              BINARY_OP               26 ([])
+              CALL                     1
+              LOAD_SMALL_INT           4
+              CALL                     2
+
+ 44           MAP_ADD                  1
+
+ 59           LOAD_CONST              17 ('confidence_01')
+              LOAD_GLOBAL              9 (round + NULL)
+              LOAD_GLOBAL             17 (max + NULL)
+              LOAD_CONST              18 (0.0)
+              LOAD_GLOBAL              3 (min + NULL)
+              LOAD_CONST               0 (1.0)
+              LOAD_FAST_BORROW         8 (confidence)
+              CALL                     2
+              CALL                     2
+              LOAD_SMALL_INT           4
+              CALL                     2
+
+ 44           MAP_ADD                  1
+
+ 60           LOAD_CONST              19 ('human_check_needed')
+              LOAD_GLOBAL             19 (bool + NULL)
+              LOAD_FAST_BORROW         7 (row)
+              LOAD_CONST              19 ('human_check_needed')
+              BINARY_OP               26 ([])
+              CALL                     1
+
+ 44           MAP_ADD                  1
+
+ 61           LOAD_CONST              20 ('partycore_hint')
+              LOAD_GLOBAL             21 (partycore_hint + NULL)
+              LOAD_FAST_BORROW         7 (row)
+              CALL                     1
+
+ 44           MAP_ADD                  1
+
+ 43           CALL                     1
+              POP_TOP
+              EXTENDED_ARG             2
+              JUMP_BACKWARD          536 (to L1)
+
+ 37   L2:     END_FOR
+              POP_ITER
+
+ 66           LOAD_CONST              21 ('track')
+              LOAD_FAST_BORROW         0 (track_title)
+
+ 67           LOAD_CONST              22 ('source_file')
+              LOAD_FAST_BORROW         1 (source_file)
+              LOAD_ATTR               22 (name)
+
+ 68           LOAD_CONST              23 ('duration_sec')
+              LOAD_GLOBAL              9 (round + NULL)
+              LOAD_GLOBAL              5 (float + NULL)
+              LOAD_FAST_BORROW         2 (duration_sec)
+              CALL                     1
+              LOAD_SMALL_INT           3
+              CALL                     2
+
+ 69           LOAD_CONST              24 ('interpretation_status')
+              LOAD_CONST              25 ('EXTERNAL - UNVERIFIED machine proxy; requires human ear-check')
+
+ 70           LOAD_CONST              26 ('segments')
+              LOAD_FAST_BORROW         5 (items)
+
+ 65           BUILD_MAP                5
+              STORE_FAST               9 (data)
+
+ 72           LOAD_FAST_BORROW         4 (output_path)
+              LOAD_ATTR               25 (write_text + NULL|self)
+              LOAD_GLOBAL             26 (json)
+              LOAD_ATTR               28 (dumps)
+              PUSH_NULL
+              LOAD_FAST_BORROW         9 (data)
+              LOAD_SMALL_INT           2
+              LOAD_CONST              27 (('indent',))
+              CALL_KW                  2
+              LOAD_CONST              28 ('\n')
+              BINARY_OP                0 (+)
+              CALL                     1
+              POP_TOP
+
+ 73           LOAD_FAST_BORROW         9 (data)
+              RETURN_VALUE
+
+Disassembly of <code object __annotate__ at 0x104a3ea30, file "partycore-audio-lab/src/partycore_audio_lab/export_partycore_timeline.py", line 76>:
+ 76           RESUME                   0
+              LOAD_FAST_BORROW         0 (format)
+              LOAD_SMALL_INT           2
+              COMPARE_OP             132 (>)
+              POP_JUMP_IF_FALSE        3 (to L1)
+              NOT_TAKEN
+              LOAD_COMMON_CONSTANT     1 (NotImplementedError)
+              RAISE_VARARGS            1
+      L1:     LOAD_CONST               1 ('track_title')
+              LOAD_CONST               2 ('str')
+              LOAD_CONST               3 ('segments')
+              LOAD_CONST               4 ('pd.DataFrame')
+              LOAD_CONST               5 ('output_path')
+              LOAD_CONST               6 ('Path')
+              LOAD_CONST               7 ('return')
+              LOAD_CONST               8 ('None')
+              BUILD_MAP                4
+              RETURN_VALUE
+
+Disassembly of <code object write_annotation_template at 0x11e653ca0, file "partycore-audio-lab/src/partycore_audio_lab/export_partycore_timeline.py", line 76>:
+ 76           RESUME                   0
+
+ 77           BUILD_LIST               0
+              STORE_FAST               3 (rows)
+
+ 78           LOAD_FAST_BORROW         1 (segments)
+              LOAD_ATTR                1 (iterrows + NULL|self)
+              CALL                     0
+              GET_ITER
+      L1:     FOR_ITER               104 (to L2)
+              UNPACK_SEQUENCE          2
+              STORE_FAST_STORE_FAST   69 (_, row)
+
+ 79           LOAD_FAST_BORROW         3 (rows)
+              LOAD_ATTR                3 (append + NULL|self)
+
+ 81           LOAD_CONST               0 ('track')
+              LOAD_FAST_BORROW         0 (track_title)
+
+ 82           LOAD_CONST               1 ('start_sec')
+              LOAD_GLOBAL              5 (round + NULL)
+              LOAD_GLOBAL              7 (float + NULL)
+              LOAD_FAST_BORROW         5 (row)
+              LOAD_CONST               1 ('start_sec')
+              BINARY_OP               26 ([])
+              CALL                     1
+              LOAD_SMALL_INT           3
+              CALL                     2
+
+ 83           LOAD_CONST               2 ('end_sec')
+              LOAD_GLOBAL              5 (round + NULL)
+              LOAD_GLOBAL              7 (float + NULL)
+              LOAD_FAST_BORROW         5 (row)
+              LOAD_CONST               2 ('end_sec')
+              BINARY_OP               26 ([])
+              CALL                     1
+              LOAD_SMALL_INT           3
+              CALL                     2
+
+ 84           LOAD_CONST               3 ('material_id')
+              LOAD_FAST_BORROW         5 (row)
+              LOAD_CONST               3 ('material_id')
+              BINARY_OP               26 ([])
+
+ 85           LOAD_CONST               4 ('style_state')
+              LOAD_FAST_BORROW         5 (row)
+              LOAD_CONST               4 ('style_state')
+              BINARY_OP               26 ([])
+
+ 86           LOAD_CONST               5 ('human_label')
+              LOAD_CONST               6 ('')
+
+ 87           LOAD_CONST               7 ('gameplay_use')
+              LOAD_CONST               6 ('')
+
+ 88           LOAD_CONST               8 ('notes')
+              LOAD_CONST               6 ('')
+
+ 80           BUILD_MAP                8
+
+ 79           CALL                     1
+              POP_TOP
+              JUMP_BACKWARD          106 (to L1)
+
+ 78   L2:     END_FOR
+              POP_ITER
+
+ 91           LOAD_GLOBAL              8 (pd)
+              LOAD_ATTR               10 (DataFrame)
+              PUSH_NULL
+              LOAD_FAST_BORROW         3 (rows)
+              CALL                     1
+              LOAD_ATTR               13 (to_csv + NULL|self)
+              LOAD_FAST_BORROW         2 (output_path)
+              LOAD_CONST               9 (False)
+              LOAD_CONST              10 (('index',))
+              CALL_KW                  2
+              POP_TOP
+              LOAD_CONST              11 (None)
+              RETURN_VALUE

@@ -1,0 +1,270 @@
+# === pkg/analyse_track === (from analyse_track.cpython-314.pyc)
+
+## STRUCTURE
+# code object: <module>
+# argcount=0 posonly=0 kwonly=0
+# varnames=()
+# names=('__future__', 'annotations', 'pathlib', 'Path', 'export_partycore_timeline', 'export_timeline', 'write_annotation_template', 'features', 'add_style_labels', 'compute_window_features', 'load_audio', 'plotting', 'write_plots', 'segmentation', 'segment_windows', 'similarity', 'assign_material_ids', 'util', 'slugify', 'track_title', 'analyse_track')
+# literal consts=[0, ('annotations',), ('Path',), ('export_timeline', 'write_annotation_template'), ('add_style_labels', 'compute_window_features', 'load_audio'), ('write_plots',), ('segment_windows',), ('assign_material_ids',), ('slugify', 'track_title'), None, ('outputs', 4.0, 2.0, 22050, True)]
+
+  # code object: __annotate__
+  # argcount=1 posonly=1 kwonly=0
+  # varnames=('format',)
+  # names=()
+  # literal consts=[2, 'audio_file', 'str | Path', 'out_root', 'window_sec', 'float', 'hop_sec', 'sr', 'int', 'make_plots', 'bool', 'return', 'Path']
+
+  # code object: analyse_track
+  # argcount=6 posonly=0 kwonly=0
+  # varnames=('audio_file', 'out_root', 'window_sec', 'hop_sec', 'sr', 'make_plots', 'audio', 'features', 'similarity', 'segments', 'slug', 'title', 'outdir', 'timeline_path')
+  # names=('load_audio', 'compute_window_features', 'add_style_labels', 'assign_material_ids', 'segment_windows', 'slugify', 'path', 'stem', 'track_title', 'Path', 'mkdir', 'to_csv', 'export_timeline', 'duration_sec', 'write_annotation_template', 'write_plots')
+  # literal consts=[('sr',), ('window_sec', 'hop_sec'), 'material_id', True, ('parents', 'exist_ok'), '_window_features.csv', False, ('index',), '_segments.csv', '_timeline.json', '_annotation_template.csv']
+
+
+## FULL DISASSEMBLY
+  0           RESUME                   0
+
+  1           LOAD_SMALL_INT           0
+              LOAD_CONST               1 (('annotations',))
+              IMPORT_NAME              0 (__future__)
+              IMPORT_FROM              1 (annotations)
+              STORE_NAME               1 (annotations)
+              POP_TOP
+
+  3           LOAD_SMALL_INT           0
+              LOAD_CONST               2 (('Path',))
+              IMPORT_NAME              2 (pathlib)
+              IMPORT_FROM              3 (Path)
+              STORE_NAME               3 (Path)
+              POP_TOP
+
+  5           LOAD_SMALL_INT           1
+              LOAD_CONST               3 (('export_timeline', 'write_annotation_template'))
+              IMPORT_NAME              4 (export_partycore_timeline)
+              IMPORT_FROM              5 (export_timeline)
+              STORE_NAME               5 (export_timeline)
+              IMPORT_FROM              6 (write_annotation_template)
+              STORE_NAME               6 (write_annotation_template)
+              POP_TOP
+
+  6           LOAD_SMALL_INT           1
+              LOAD_CONST               4 (('add_style_labels', 'compute_window_features', 'load_audio'))
+              IMPORT_NAME              7 (features)
+              IMPORT_FROM              8 (add_style_labels)
+              STORE_NAME               8 (add_style_labels)
+              IMPORT_FROM              9 (compute_window_features)
+              STORE_NAME               9 (compute_window_features)
+              IMPORT_FROM             10 (load_audio)
+              STORE_NAME              10 (load_audio)
+              POP_TOP
+
+  7           LOAD_SMALL_INT           1
+              LOAD_CONST               5 (('write_plots',))
+              IMPORT_NAME             11 (plotting)
+              IMPORT_FROM             12 (write_plots)
+              STORE_NAME              12 (write_plots)
+              POP_TOP
+
+  8           LOAD_SMALL_INT           1
+              LOAD_CONST               6 (('segment_windows',))
+              IMPORT_NAME             13 (segmentation)
+              IMPORT_FROM             14 (segment_windows)
+              STORE_NAME              14 (segment_windows)
+              POP_TOP
+
+  9           LOAD_SMALL_INT           1
+              LOAD_CONST               7 (('assign_material_ids',))
+              IMPORT_NAME             15 (similarity)
+              IMPORT_FROM             16 (assign_material_ids)
+              STORE_NAME              16 (assign_material_ids)
+              POP_TOP
+
+ 10           LOAD_SMALL_INT           1
+              LOAD_CONST               8 (('slugify', 'track_title'))
+              IMPORT_NAME             17 (util)
+              IMPORT_FROM             18 (slugify)
+              STORE_NAME              18 (slugify)
+              IMPORT_FROM             19 (track_title)
+              STORE_NAME              19 (track_title)
+              POP_TOP
+
+ 13           LOAD_CONST              12 (('outputs', 4.0, 2.0, 22050, True))
+              LOAD_CONST               9 (<code object __annotate__ at 0x104a7f660, file "src/partycore_audio_lab/analyse_track.py", line 13>)
+              MAKE_FUNCTION
+              LOAD_CONST              10 (<code object analyse_track at 0x11e6617d0, file "src/partycore_audio_lab/analyse_track.py", line 13>)
+              MAKE_FUNCTION
+              SET_FUNCTION_ATTRIBUTE  16 (annotate)
+              SET_FUNCTION_ATTRIBUTE   1 (defaults)
+              STORE_NAME              20 (analyse_track)
+              LOAD_CONST              11 (None)
+              RETURN_VALUE
+
+Disassembly of <code object __annotate__ at 0x104a7f660, file "src/partycore_audio_lab/analyse_track.py", line 13>:
+ 13           RESUME                   0
+              LOAD_FAST_BORROW         0 (format)
+              LOAD_SMALL_INT           2
+              COMPARE_OP             132 (>)
+              POP_JUMP_IF_FALSE        3 (to L1)
+              NOT_TAKEN
+              LOAD_COMMON_CONSTANT     1 (NotImplementedError)
+              RAISE_VARARGS            1
+      L1:     LOAD_CONST               1 ('audio_file')
+
+ 14           LOAD_CONST               2 ('str | Path')
+
+ 13           LOAD_CONST               3 ('out_root')
+
+ 15           LOAD_CONST               2 ('str | Path')
+
+ 13           LOAD_CONST               4 ('window_sec')
+
+ 16           LOAD_CONST               5 ('float')
+
+ 13           LOAD_CONST               6 ('hop_sec')
+
+ 17           LOAD_CONST               5 ('float')
+
+ 13           LOAD_CONST               7 ('sr')
+
+ 18           LOAD_CONST               8 ('int')
+
+ 13           LOAD_CONST               9 ('make_plots')
+
+ 19           LOAD_CONST              10 ('bool')
+
+ 13           LOAD_CONST              11 ('return')
+
+ 20           LOAD_CONST              12 ('Path')
+
+ 13           BUILD_MAP                7
+              RETURN_VALUE
+
+Disassembly of <code object analyse_track at 0x11e6617d0, file "src/partycore_audio_lab/analyse_track.py", line 13>:
+ 13           RESUME                   0
+
+ 21           LOAD_GLOBAL              1 (load_audio + NULL)
+              LOAD_FAST_BORROW_LOAD_FAST_BORROW 4 (audio_file, sr)
+              LOAD_CONST               0 (('sr',))
+              CALL_KW                  2
+              STORE_FAST               6 (audio)
+
+ 23           LOAD_GLOBAL              3 (compute_window_features + NULL)
+
+ 24           LOAD_FAST_BORROW_LOAD_FAST_BORROW 98 (audio, window_sec)
+              LOAD_FAST_BORROW         3 (hop_sec)
+
+ 23           LOAD_CONST               1 (('window_sec', 'hop_sec'))
+              CALL_KW                  3
+              UNPACK_SEQUENCE          2
+              STORE_FAST_STORE_FAST  120 (features, similarity)
+
+ 26           LOAD_GLOBAL              5 (add_style_labels + NULL)
+              LOAD_FAST_BORROW         7 (features)
+              CALL                     1
+              STORE_FAST               7 (features)
+
+ 27           LOAD_GLOBAL              7 (assign_material_ids + NULL)
+              LOAD_FAST_BORROW         7 (features)
+              CALL                     1
+              LOAD_FAST_BORROW         7 (features)
+              LOAD_CONST               2 ('material_id')
+              STORE_SUBSCR
+
+ 29           LOAD_GLOBAL              9 (segment_windows + NULL)
+              LOAD_FAST_BORROW         7 (features)
+              CALL                     1
+              STORE_FAST               9 (segments)
+
+ 31           LOAD_GLOBAL             11 (slugify + NULL)
+              LOAD_FAST_BORROW         6 (audio)
+              LOAD_ATTR               12 (path)
+              LOAD_ATTR               14 (stem)
+              CALL                     1
+              STORE_FAST              10 (slug)
+
+ 32           LOAD_GLOBAL             17 (track_title + NULL)
+              LOAD_FAST_BORROW         6 (audio)
+              LOAD_ATTR               12 (path)
+              CALL                     1
+              STORE_FAST              11 (title)
+
+ 33           LOAD_GLOBAL             19 (Path + NULL)
+              LOAD_FAST_BORROW         1 (out_root)
+              CALL                     1
+              LOAD_FAST_BORROW        10 (slug)
+              BINARY_OP               11 (/)
+              STORE_FAST              12 (outdir)
+
+ 34           LOAD_FAST_BORROW        12 (outdir)
+              LOAD_ATTR               21 (mkdir + NULL|self)
+              LOAD_CONST               3 (True)
+              LOAD_CONST               3 (True)
+              LOAD_CONST               4 (('parents', 'exist_ok'))
+              CALL_KW                  2
+              POP_TOP
+
+ 36           LOAD_FAST_BORROW         7 (features)
+              LOAD_ATTR               23 (to_csv + NULL|self)
+              LOAD_FAST_BORROW_LOAD_FAST_BORROW 202 (outdir, slug)
+              FORMAT_SIMPLE
+              LOAD_CONST               5 ('_window_features.csv')
+              BUILD_STRING             2
+              BINARY_OP               11 (/)
+              LOAD_CONST               6 (False)
+              LOAD_CONST               7 (('index',))
+              CALL_KW                  2
+              POP_TOP
+
+ 37           LOAD_FAST_BORROW         9 (segments)
+              LOAD_ATTR               23 (to_csv + NULL|self)
+              LOAD_FAST_BORROW_LOAD_FAST_BORROW 202 (outdir, slug)
+              FORMAT_SIMPLE
+              LOAD_CONST               8 ('_segments.csv')
+              BUILD_STRING             2
+              BINARY_OP               11 (/)
+              LOAD_CONST               6 (False)
+              LOAD_CONST               7 (('index',))
+              CALL_KW                  2
+              POP_TOP
+
+ 39           LOAD_FAST_BORROW_LOAD_FAST_BORROW 202 (outdir, slug)
+              FORMAT_SIMPLE
+              LOAD_CONST               9 ('_timeline.json')
+              BUILD_STRING             2
+              BINARY_OP               11 (/)
+              STORE_FAST              13 (timeline_path)
+
+ 40           LOAD_GLOBAL             25 (export_timeline + NULL)
+              LOAD_FAST_BORROW_LOAD_FAST_BORROW 182 (title, audio)
+              LOAD_ATTR               12 (path)
+              LOAD_FAST_BORROW         6 (audio)
+              LOAD_ATTR               26 (duration_sec)
+              LOAD_FAST_BORROW_LOAD_FAST_BORROW 157 (segments, timeline_path)
+              CALL                     5
+              POP_TOP
+
+ 41           LOAD_GLOBAL             29 (write_annotation_template + NULL)
+
+ 42           LOAD_FAST_BORROW_LOAD_FAST_BORROW 185 (title, segments)
+              LOAD_FAST_BORROW_LOAD_FAST_BORROW 202 (outdir, slug)
+              FORMAT_SIMPLE
+              LOAD_CONST              10 ('_annotation_template.csv')
+              BUILD_STRING             2
+              BINARY_OP               11 (/)
+
+ 41           CALL                     3
+              POP_TOP
+
+ 45           LOAD_FAST_BORROW         5 (make_plots)
+              TO_BOOL
+              POP_JUMP_IF_FALSE       14 (to L1)
+              NOT_TAKEN
+
+ 46           LOAD_GLOBAL             31 (write_plots + NULL)
+              LOAD_FAST_BORROW_LOAD_FAST_BORROW 103 (audio, features)
+              LOAD_FAST_BORROW_LOAD_FAST_BORROW 140 (similarity, outdir)
+              LOAD_FAST_BORROW        10 (slug)
+              CALL                     5
+              POP_TOP
+
+ 48   L1:     LOAD_FAST_BORROW        13 (timeline_path)
+              RETURN_VALUE

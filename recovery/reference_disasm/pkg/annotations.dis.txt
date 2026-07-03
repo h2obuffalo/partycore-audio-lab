@@ -1,0 +1,338 @@
+# === pkg/annotations === (from annotations.cpython-314.pyc)
+
+## STRUCTURE
+# code object: <module>
+# argcount=0 posonly=0 kwonly=0
+# varnames=()
+# names=('__future__', 'annotations', 'json', 'pathlib', 'Path', 'pandas', 'pd', 'merge_human_labels')
+# literal consts=[0, ('annotations',), None, ('Path',), (None,)]
+
+  # code object: __annotate__
+  # argcount=1 posonly=1 kwonly=0
+  # varnames=('format',)
+  # names=()
+  # literal consts=[2, 'timeline_path', 'str | Path', 'annotation_csv', 'out_path', 'str | Path | None', 'return', 'Path']
+
+  # code object: merge_human_labels
+  # docstring: ''
+  # argcount=3 posonly=0 kwonly=0
+  # varnames=('timeline_path', 'annotation_csv', 'out_path', 'timeline_file', 'annotation_file', 'data', 'annotations', 'segment', 'start', 'end', 'overlap', 'row', 'human', 'k', 'v', 'target')
+  # names=('Path', 'json', 'loads', 'read_text', 'pd', 'read_csv', 'fillna', 'get', 'float', 'astype', 'empty', 'iloc', 'items', 'str', 'strip', 'with_name', 'stem', 'write_text', 'dumps')
+  # literal consts=['', 'segments', 'start_sec', 'end_sec', 'material_id', 'style_state', 'human_label', 'gameplay_use', 'notes', 'human', False, 'human_check_needed', '_human.json', ('indent',), '\n']
+
+
+## FULL DISASSEMBLY
+  0           RESUME                   0
+
+  1           LOAD_SMALL_INT           0
+              LOAD_CONST               1 (('annotations',))
+              IMPORT_NAME              0 (__future__)
+              IMPORT_FROM              1 (annotations)
+              STORE_NAME               1 (annotations)
+              POP_TOP
+
+  3           LOAD_SMALL_INT           0
+              LOAD_CONST               2 (None)
+              IMPORT_NAME              2 (json)
+              STORE_NAME               2 (json)
+
+  4           LOAD_SMALL_INT           0
+              LOAD_CONST               3 (('Path',))
+              IMPORT_NAME              3 (pathlib)
+              IMPORT_FROM              4 (Path)
+              STORE_NAME               4 (Path)
+              POP_TOP
+
+  6           LOAD_SMALL_INT           0
+              LOAD_CONST               2 (None)
+              IMPORT_NAME              5 (pandas)
+              STORE_NAME               6 (pd)
+
+  9           LOAD_CONST               6 ((None,))
+              LOAD_CONST               4 (<code object __annotate__ at 0x104a3cf30, file "partycore-audio-lab/src/partycore_audio_lab/annotations.py", line 9>)
+              MAKE_FUNCTION
+              LOAD_CONST               5 (<code object merge_human_labels at 0x11e87d200, file "partycore-audio-lab/src/partycore_audio_lab/annotations.py", line 9>)
+              MAKE_FUNCTION
+              SET_FUNCTION_ATTRIBUTE  16 (annotate)
+              SET_FUNCTION_ATTRIBUTE   1 (defaults)
+              STORE_NAME               7 (merge_human_labels)
+              LOAD_CONST               2 (None)
+              RETURN_VALUE
+
+Disassembly of <code object __annotate__ at 0x104a3cf30, file "partycore-audio-lab/src/partycore_audio_lab/annotations.py", line 9>:
+  9           RESUME                   0
+              LOAD_FAST_BORROW         0 (format)
+              LOAD_SMALL_INT           2
+              COMPARE_OP             132 (>)
+              POP_JUMP_IF_FALSE        3 (to L1)
+              NOT_TAKEN
+              LOAD_COMMON_CONSTANT     1 (NotImplementedError)
+              RAISE_VARARGS            1
+      L1:     LOAD_CONST               1 ('timeline_path')
+              LOAD_CONST               2 ('str | Path')
+              LOAD_CONST               3 ('annotation_csv')
+              LOAD_CONST               2 ('str | Path')
+              LOAD_CONST               4 ('out_path')
+              LOAD_CONST               5 ('str | Path | None')
+              LOAD_CONST               6 ('return')
+              LOAD_CONST               7 ('Path')
+              BUILD_MAP                4
+              RETURN_VALUE
+
+Disassembly of <code object merge_human_labels at 0x11e87d200, file "partycore-audio-lab/src/partycore_audio_lab/annotations.py", line 9>:
+   9            RESUME                   0
+
+  10            LOAD_GLOBAL              1 (Path + NULL)
+                LOAD_FAST_BORROW         0 (timeline_path)
+                CALL                     1
+                STORE_FAST               3 (timeline_file)
+
+  11            LOAD_GLOBAL              1 (Path + NULL)
+                LOAD_FAST_BORROW         1 (annotation_csv)
+                CALL                     1
+                STORE_FAST               4 (annotation_file)
+
+  12            LOAD_GLOBAL              2 (json)
+                LOAD_ATTR                4 (loads)
+                PUSH_NULL
+                LOAD_FAST_BORROW         3 (timeline_file)
+                LOAD_ATTR                7 (read_text + NULL|self)
+                CALL                     0
+                CALL                     1
+                STORE_FAST               5 (data)
+
+  13            LOAD_GLOBAL              8 (pd)
+                LOAD_ATTR               10 (read_csv)
+                PUSH_NULL
+                LOAD_FAST_BORROW         4 (annotation_file)
+                CALL                     1
+                LOAD_ATTR               13 (fillna + NULL|self)
+                LOAD_CONST               0 ('')
+                CALL                     1
+                STORE_FAST               6 (annotations)
+
+  15            LOAD_FAST_BORROW         5 (data)
+                LOAD_ATTR               15 (get + NULL|self)
+                LOAD_CONST               1 ('segments')
+                BUILD_LIST               0
+                CALL                     2
+                GET_ITER
+        L1:     EXTENDED_ARG             1
+                FOR_ITER               420 (to L11)
+                STORE_FAST               7 (segment)
+
+  16            LOAD_GLOBAL             17 (float + NULL)
+                LOAD_FAST_BORROW         7 (segment)
+                LOAD_CONST               2 ('start_sec')
+                BINARY_OP               26 ([])
+                CALL                     1
+                STORE_FAST               8 (start)
+
+  17            LOAD_GLOBAL             17 (float + NULL)
+                LOAD_FAST_BORROW         7 (segment)
+                LOAD_CONST               3 ('end_sec')
+                BINARY_OP               26 ([])
+                CALL                     1
+                STORE_FAST               9 (end)
+
+  18            LOAD_FAST_BORROW         6 (annotations)
+
+  19            LOAD_FAST_BORROW         6 (annotations)
+                LOAD_CONST               2 ('start_sec')
+                BINARY_OP               26 ([])
+                LOAD_ATTR               19 (astype + NULL|self)
+                LOAD_GLOBAL             16 (float)
+                CALL                     1
+                LOAD_FAST_BORROW         9 (end)
+                COMPARE_OP               2 (<)
+
+  20            LOAD_FAST_BORROW         6 (annotations)
+                LOAD_CONST               3 ('end_sec')
+                BINARY_OP               26 ([])
+                LOAD_ATTR               19 (astype + NULL|self)
+                LOAD_GLOBAL             16 (float)
+                CALL                     1
+                LOAD_FAST_BORROW         8 (start)
+                COMPARE_OP             132 (>)
+
+  19            BINARY_OP                1 (&)
+
+  18            BINARY_OP               26 ([])
+                STORE_FAST              10 (overlap)
+
+  22            LOAD_FAST_BORROW        10 (overlap)
+                LOAD_ATTR               20 (empty)
+                TO_BOOL
+                POP_JUMP_IF_FALSE        3 (to L2)
+                NOT_TAKEN
+
+  23            JUMP_BACKWARD          134 (to L1)
+
+  24    L2:     LOAD_FAST_BORROW        10 (overlap)
+                LOAD_ATTR               22 (iloc)
+                LOAD_SMALL_INT           0
+                BINARY_OP               26 ([])
+                STORE_FAST              11 (row)
+
+  26            LOAD_CONST               4 ('material_id')
+                LOAD_FAST_BORROW        11 (row)
+                LOAD_ATTR               15 (get + NULL|self)
+                LOAD_CONST               4 ('material_id')
+                LOAD_CONST               0 ('')
+                CALL                     2
+
+  27            LOAD_CONST               5 ('style_state')
+                LOAD_FAST_BORROW        11 (row)
+                LOAD_ATTR               15 (get + NULL|self)
+                LOAD_CONST               5 ('style_state')
+                LOAD_CONST               0 ('')
+                CALL                     2
+
+  28            LOAD_CONST               6 ('human_label')
+                LOAD_FAST_BORROW        11 (row)
+                LOAD_ATTR               15 (get + NULL|self)
+                LOAD_CONST               6 ('human_label')
+                LOAD_CONST               0 ('')
+                CALL                     2
+
+  29            LOAD_CONST               7 ('gameplay_use')
+                LOAD_FAST_BORROW        11 (row)
+                LOAD_ATTR               15 (get + NULL|self)
+                LOAD_CONST               7 ('gameplay_use')
+                LOAD_CONST               0 ('')
+                CALL                     2
+
+  30            LOAD_CONST               8 ('notes')
+                LOAD_FAST_BORROW        11 (row)
+                LOAD_ATTR               15 (get + NULL|self)
+                LOAD_CONST               8 ('notes')
+                LOAD_CONST               0 ('')
+                CALL                     2
+
+  25            BUILD_MAP                5
+                STORE_FAST              12 (human)
+
+  32            LOAD_FAST_BORROW        12 (human)
+                LOAD_ATTR               25 (items + NULL|self)
+                CALL                     0
+                GET_ITER
+                LOAD_FAST_AND_CLEAR     13 (k)
+                LOAD_FAST_AND_CLEAR     14 (v)
+                SWAP                     3
+        L3:     BUILD_MAP                0
+                SWAP                     2
+        L4:     FOR_ITER                50 (to L7)
+                UNPACK_SEQUENCE          2
+                STORE_FAST_STORE_FAST  222 (k, v)
+                LOAD_GLOBAL             27 (str + NULL)
+                LOAD_FAST_BORROW        14 (v)
+                CALL                     1
+                LOAD_ATTR               29 (strip + NULL|self)
+                CALL                     0
+                TO_BOOL
+        L5:     POP_JUMP_IF_TRUE         3 (to L6)
+                NOT_TAKEN
+                JUMP_BACKWARD           38 (to L4)
+        L6:     LOAD_FAST_BORROW        13 (k)
+                LOAD_GLOBAL             27 (str + NULL)
+                LOAD_FAST_BORROW        14 (v)
+                CALL                     1
+                MAP_ADD                  2
+                JUMP_BACKWARD           52 (to L4)
+        L7:     END_FOR
+                POP_ITER
+        L8:     SWAP                     3
+                STORE_FAST              14 (v)
+                STORE_FAST              13 (k)
+                LOAD_FAST_BORROW         7 (segment)
+                LOAD_CONST               9 ('human')
+                STORE_SUBSCR
+
+  33            LOAD_FAST_BORROW        12 (human)
+                LOAD_ATTR               15 (get + NULL|self)
+                LOAD_CONST               4 ('material_id')
+                CALL                     1
+                TO_BOOL
+                POP_JUMP_IF_FALSE       22 (to L9)
+                NOT_TAKEN
+
+  34            LOAD_GLOBAL             27 (str + NULL)
+                LOAD_FAST_BORROW        12 (human)
+                LOAD_CONST               4 ('material_id')
+                BINARY_OP               26 ([])
+                CALL                     1
+                LOAD_FAST_BORROW         7 (segment)
+                LOAD_CONST               4 ('material_id')
+                STORE_SUBSCR
+
+  35    L9:     LOAD_FAST_BORROW        12 (human)
+                LOAD_ATTR               15 (get + NULL|self)
+                LOAD_CONST               5 ('style_state')
+                CALL                     1
+                TO_BOOL
+                POP_JUMP_IF_FALSE       22 (to L10)
+                NOT_TAKEN
+
+  36            LOAD_GLOBAL             27 (str + NULL)
+                LOAD_FAST_BORROW        12 (human)
+                LOAD_CONST               5 ('style_state')
+                BINARY_OP               26 ([])
+                CALL                     1
+                LOAD_FAST_BORROW         7 (segment)
+                LOAD_CONST               5 ('style_state')
+                STORE_SUBSCR
+
+  37   L10:     LOAD_CONST              10 (False)
+                LOAD_FAST_BORROW         7 (segment)
+                LOAD_CONST              11 ('human_check_needed')
+                STORE_SUBSCR
+                EXTENDED_ARG             1
+                JUMP_BACKWARD          423 (to L1)
+
+  15   L11:     END_FOR
+                POP_ITER
+
+  39            LOAD_FAST_BORROW         2 (out_path)
+                TO_BOOL
+                POP_JUMP_IF_FALSE       12 (to L12)
+                NOT_TAKEN
+                LOAD_GLOBAL              1 (Path + NULL)
+                LOAD_FAST_BORROW         2 (out_path)
+                CALL                     1
+                JUMP_FORWARD            33 (to L13)
+       L12:     LOAD_FAST_BORROW         3 (timeline_file)
+                LOAD_ATTR               31 (with_name + NULL|self)
+                LOAD_FAST_BORROW         3 (timeline_file)
+                LOAD_ATTR               32 (stem)
+                LOAD_CONST              12 ('_human.json')
+                BINARY_OP                0 (+)
+                CALL                     1
+       L13:     STORE_FAST              15 (target)
+
+  40            LOAD_FAST_BORROW        15 (target)
+                LOAD_ATTR               35 (write_text + NULL|self)
+                LOAD_GLOBAL              2 (json)
+                LOAD_ATTR               36 (dumps)
+                PUSH_NULL
+                LOAD_FAST_BORROW         5 (data)
+                LOAD_SMALL_INT           2
+                LOAD_CONST              13 (('indent',))
+                CALL_KW                  2
+                LOAD_CONST              14 ('\n')
+                BINARY_OP                0 (+)
+                CALL                     1
+                POP_TOP
+
+  41            LOAD_FAST_BORROW        15 (target)
+                RETURN_VALUE
+
+  --   L14:     SWAP                     2
+                POP_TOP
+
+  32            SWAP                     3
+                STORE_FAST              14 (v)
+                STORE_FAST              13 (k)
+                RERAISE                  0
+ExceptionTable:
+  L3 to L5 -> L14 [4]
+  L6 to L8 -> L14 [4]

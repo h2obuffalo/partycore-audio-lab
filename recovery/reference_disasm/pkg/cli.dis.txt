@@ -1,0 +1,428 @@
+# === pkg/cli === (from cli.cpython-314.pyc)
+
+## STRUCTURE
+# code object: <module>
+# argcount=0 posonly=0 kwonly=0
+# varnames=()
+# names=('__future__', 'annotations', 'argparse', 'analyse_track', 'merge_human_labels', 'batch_analyse', 'build_parser', 'main', '__name__', 'SystemExit')
+# literal consts=[0, ('annotations',), None, ('analyse_track',), ('merge_human_labels',), ('batch_analyse',), '__main__', (None,)]
+
+  # code object: __annotate__
+  # argcount=1 posonly=1 kwonly=0
+  # varnames=('format',)
+  # names=()
+  # literal consts=[2, 'return', 'argparse.ArgumentParser']
+
+  # code object: build_parser
+  # docstring: 'partycore-audio'
+  # argcount=0 posonly=0 kwonly=0
+  # varnames=('parser', 'sub', 'analyse', 'batch', 'merge')
+  # names=('argparse', 'ArgumentParser', 'add_subparsers', 'add_parser', 'add_argument', 'float', 'int')
+  # literal consts=['partycore-audio', ('prog',), 'command', True, ('dest', 'required'), 'analyse', 'Analyse one audio file', ('help',), 'audio_file', '--out', 'outputs', ('default',), '--window-sec', 4.0, ('type', 'default'), '--hop-sec', 2.0, '--sr', 22050, '--no-plots', 'store_true', ('action',), 'batch', 'Analyse all supported audio files under a folder', 'audio_root', 'merge-human', 'Merge human annotation CSV into a timeline JSON', 'timeline_json', 'annotation_csv']
+
+  # code object: __annotate__
+  # argcount=1 posonly=1 kwonly=0
+  # varnames=('format',)
+  # names=()
+  # literal consts=[2, 'argv', 'list[str] | None', 'return', 'int']
+
+  # code object: main
+  # docstring: 'analyse'
+  # argcount=1 posonly=0 kwonly=0
+  # varnames=('argv', 'args', 'timeline', 'outputs', 'path')
+  # names=('build_parser', 'parse_args', 'command', 'analyse_track', 'audio_file', 'out', 'window_sec', 'hop_sec', 'sr', 'no_plots', 'print', 'batch_analyse', 'audio_root', 'merge_human_labels', 'timeline_json', 'annotation_csv', 'AssertionError')
+  # literal consts=['analyse', ('out_root', 'window_sec', 'hop_sec', 'sr', 'make_plots'), 'batch', 'merge-human', 'unhandled command: ']
+
+
+## FULL DISASSEMBLY
+  0           RESUME                   0
+
+  1           LOAD_SMALL_INT           0
+              LOAD_CONST               1 (('annotations',))
+              IMPORT_NAME              0 (__future__)
+              IMPORT_FROM              1 (annotations)
+              STORE_NAME               1 (annotations)
+              POP_TOP
+
+  3           LOAD_SMALL_INT           0
+              LOAD_CONST               2 (None)
+              IMPORT_NAME              2 (argparse)
+              STORE_NAME               2 (argparse)
+
+  5           LOAD_SMALL_INT           1
+              LOAD_CONST               3 (('analyse_track',))
+              IMPORT_NAME              3 (analyse_track)
+              IMPORT_FROM              3 (analyse_track)
+              STORE_NAME               3 (analyse_track)
+              POP_TOP
+
+  6           LOAD_SMALL_INT           1
+              LOAD_CONST               4 (('merge_human_labels',))
+              IMPORT_NAME              1 (annotations)
+              IMPORT_FROM              4 (merge_human_labels)
+              STORE_NAME               4 (merge_human_labels)
+              POP_TOP
+
+  7           LOAD_SMALL_INT           1
+              LOAD_CONST               5 (('batch_analyse',))
+              IMPORT_NAME              5 (batch_analyse)
+              IMPORT_FROM              5 (batch_analyse)
+              STORE_NAME               5 (batch_analyse)
+              POP_TOP
+
+ 10           LOAD_CONST               6 (<code object __annotate__ at 0x104a883f0, file "partycore-audio-lab/src/partycore_audio_lab/cli.py", line 10>)
+              MAKE_FUNCTION
+              LOAD_CONST               7 (<code object build_parser at 0x11e87b000, file "partycore-audio-lab/src/partycore_audio_lab/cli.py", line 10>)
+              MAKE_FUNCTION
+              SET_FUNCTION_ATTRIBUTE  16 (annotate)
+              STORE_NAME               6 (build_parser)
+
+ 37           LOAD_CONST              11 ((None,))
+              LOAD_CONST               8 (<code object __annotate__ at 0x104a89200, file "partycore-audio-lab/src/partycore_audio_lab/cli.py", line 37>)
+              MAKE_FUNCTION
+              LOAD_CONST               9 (<code object main at 0x11e655f40, file "partycore-audio-lab/src/partycore_audio_lab/cli.py", line 37>)
+              MAKE_FUNCTION
+              SET_FUNCTION_ATTRIBUTE  16 (annotate)
+              SET_FUNCTION_ATTRIBUTE   1 (defaults)
+              STORE_NAME               7 (main)
+
+ 68           LOAD_NAME                8 (__name__)
+              LOAD_CONST              10 ('__main__')
+              COMPARE_OP              88 (bool(==))
+              POP_JUMP_IF_FALSE       14 (to L1)
+              NOT_TAKEN
+
+ 69           LOAD_NAME                9 (SystemExit)
+              PUSH_NULL
+              LOAD_NAME                7 (main)
+              PUSH_NULL
+              CALL                     0
+              CALL                     1
+              RAISE_VARARGS            1
+
+ 68   L1:     LOAD_CONST               2 (None)
+              RETURN_VALUE
+
+Disassembly of <code object __annotate__ at 0x104a883f0, file "partycore-audio-lab/src/partycore_audio_lab/cli.py", line 10>:
+ 10           RESUME                   0
+              LOAD_FAST_BORROW         0 (format)
+              LOAD_SMALL_INT           2
+              COMPARE_OP             132 (>)
+              POP_JUMP_IF_FALSE        3 (to L1)
+              NOT_TAKEN
+              LOAD_COMMON_CONSTANT     1 (NotImplementedError)
+              RAISE_VARARGS            1
+      L1:     LOAD_CONST               1 ('return')
+              LOAD_CONST               2 ('argparse.ArgumentParser')
+              BUILD_MAP                1
+              RETURN_VALUE
+
+Disassembly of <code object build_parser at 0x11e87b000, file "partycore-audio-lab/src/partycore_audio_lab/cli.py", line 10>:
+ 10           RESUME                   0
+
+ 11           LOAD_GLOBAL              0 (argparse)
+              LOAD_ATTR                2 (ArgumentParser)
+              PUSH_NULL
+              LOAD_CONST               0 ('partycore-audio')
+              LOAD_CONST               1 (('prog',))
+              CALL_KW                  1
+              STORE_FAST               0 (parser)
+
+ 12           LOAD_FAST_BORROW         0 (parser)
+              LOAD_ATTR                5 (add_subparsers + NULL|self)
+              LOAD_CONST               2 ('command')
+              LOAD_CONST               3 (True)
+              LOAD_CONST               4 (('dest', 'required'))
+              CALL_KW                  2
+              STORE_FAST               1 (sub)
+
+ 14           LOAD_FAST_BORROW         1 (sub)
+              LOAD_ATTR                7 (add_parser + NULL|self)
+              LOAD_CONST               5 ('analyse')
+              LOAD_CONST               6 ('Analyse one audio file')
+              LOAD_CONST               7 (('help',))
+              CALL_KW                  2
+              STORE_FAST               2 (analyse)
+
+ 15           LOAD_FAST_BORROW         2 (analyse)
+              LOAD_ATTR                9 (add_argument + NULL|self)
+              LOAD_CONST               8 ('audio_file')
+              CALL                     1
+              POP_TOP
+
+ 16           LOAD_FAST_BORROW         2 (analyse)
+              LOAD_ATTR                9 (add_argument + NULL|self)
+              LOAD_CONST               9 ('--out')
+              LOAD_CONST              10 ('outputs')
+              LOAD_CONST              11 (('default',))
+              CALL_KW                  2
+              POP_TOP
+
+ 17           LOAD_FAST_BORROW         2 (analyse)
+              LOAD_ATTR                9 (add_argument + NULL|self)
+              LOAD_CONST              12 ('--window-sec')
+              LOAD_GLOBAL             10 (float)
+              LOAD_CONST              13 (4.0)
+              LOAD_CONST              14 (('type', 'default'))
+              CALL_KW                  3
+              POP_TOP
+
+ 18           LOAD_FAST_BORROW         2 (analyse)
+              LOAD_ATTR                9 (add_argument + NULL|self)
+              LOAD_CONST              15 ('--hop-sec')
+              LOAD_GLOBAL             10 (float)
+              LOAD_CONST              16 (2.0)
+              LOAD_CONST              14 (('type', 'default'))
+              CALL_KW                  3
+              POP_TOP
+
+ 19           LOAD_FAST_BORROW         2 (analyse)
+              LOAD_ATTR                9 (add_argument + NULL|self)
+              LOAD_CONST              17 ('--sr')
+              LOAD_GLOBAL             12 (int)
+              LOAD_CONST              18 (22050)
+              LOAD_CONST              14 (('type', 'default'))
+              CALL_KW                  3
+              POP_TOP
+
+ 20           LOAD_FAST_BORROW         2 (analyse)
+              LOAD_ATTR                9 (add_argument + NULL|self)
+              LOAD_CONST              19 ('--no-plots')
+              LOAD_CONST              20 ('store_true')
+              LOAD_CONST              21 (('action',))
+              CALL_KW                  2
+              POP_TOP
+
+ 22           LOAD_FAST_BORROW         1 (sub)
+              LOAD_ATTR                7 (add_parser + NULL|self)
+              LOAD_CONST              22 ('batch')
+              LOAD_CONST              23 ('Analyse all supported audio files under a folder')
+              LOAD_CONST               7 (('help',))
+              CALL_KW                  2
+              STORE_FAST               3 (batch)
+
+ 23           LOAD_FAST_BORROW         3 (batch)
+              LOAD_ATTR                9 (add_argument + NULL|self)
+              LOAD_CONST              24 ('audio_root')
+              CALL                     1
+              POP_TOP
+
+ 24           LOAD_FAST_BORROW         3 (batch)
+              LOAD_ATTR                9 (add_argument + NULL|self)
+              LOAD_CONST               9 ('--out')
+              LOAD_CONST              10 ('outputs')
+              LOAD_CONST              11 (('default',))
+              CALL_KW                  2
+              POP_TOP
+
+ 25           LOAD_FAST_BORROW         3 (batch)
+              LOAD_ATTR                9 (add_argument + NULL|self)
+              LOAD_CONST              12 ('--window-sec')
+              LOAD_GLOBAL             10 (float)
+              LOAD_CONST              13 (4.0)
+              LOAD_CONST              14 (('type', 'default'))
+              CALL_KW                  3
+              POP_TOP
+
+ 26           LOAD_FAST_BORROW         3 (batch)
+              LOAD_ATTR                9 (add_argument + NULL|self)
+              LOAD_CONST              15 ('--hop-sec')
+              LOAD_GLOBAL             10 (float)
+              LOAD_CONST              16 (2.0)
+              LOAD_CONST              14 (('type', 'default'))
+              CALL_KW                  3
+              POP_TOP
+
+ 27           LOAD_FAST_BORROW         3 (batch)
+              LOAD_ATTR                9 (add_argument + NULL|self)
+              LOAD_CONST              17 ('--sr')
+              LOAD_GLOBAL             12 (int)
+              LOAD_CONST              18 (22050)
+              LOAD_CONST              14 (('type', 'default'))
+              CALL_KW                  3
+              POP_TOP
+
+ 28           LOAD_FAST_BORROW         3 (batch)
+              LOAD_ATTR                9 (add_argument + NULL|self)
+              LOAD_CONST              19 ('--no-plots')
+              LOAD_CONST              20 ('store_true')
+              LOAD_CONST              21 (('action',))
+              CALL_KW                  2
+              POP_TOP
+
+ 30           LOAD_FAST_BORROW         1 (sub)
+              LOAD_ATTR                7 (add_parser + NULL|self)
+              LOAD_CONST              25 ('merge-human')
+              LOAD_CONST              26 ('Merge human annotation CSV into a timeline JSON')
+              LOAD_CONST               7 (('help',))
+              CALL_KW                  2
+              STORE_FAST               4 (merge)
+
+ 31           LOAD_FAST_BORROW         4 (merge)
+              LOAD_ATTR                9 (add_argument + NULL|self)
+              LOAD_CONST              27 ('timeline_json')
+              CALL                     1
+              POP_TOP
+
+ 32           LOAD_FAST_BORROW         4 (merge)
+              LOAD_ATTR                9 (add_argument + NULL|self)
+              LOAD_CONST              28 ('annotation_csv')
+              CALL                     1
+              POP_TOP
+
+ 33           LOAD_FAST_BORROW         4 (merge)
+              LOAD_ATTR                9 (add_argument + NULL|self)
+              LOAD_CONST               9 ('--out')
+              CALL                     1
+              POP_TOP
+
+ 34           LOAD_FAST_BORROW         0 (parser)
+              RETURN_VALUE
+
+Disassembly of <code object __annotate__ at 0x104a89200, file "partycore-audio-lab/src/partycore_audio_lab/cli.py", line 37>:
+ 37           RESUME                   0
+              LOAD_FAST_BORROW         0 (format)
+              LOAD_SMALL_INT           2
+              COMPARE_OP             132 (>)
+              POP_JUMP_IF_FALSE        3 (to L1)
+              NOT_TAKEN
+              LOAD_COMMON_CONSTANT     1 (NotImplementedError)
+              RAISE_VARARGS            1
+      L1:     LOAD_CONST               1 ('argv')
+              LOAD_CONST               2 ('list[str] | None')
+              LOAD_CONST               3 ('return')
+              LOAD_CONST               4 ('int')
+              BUILD_MAP                2
+              RETURN_VALUE
+
+Disassembly of <code object main at 0x11e655f40, file "partycore-audio-lab/src/partycore_audio_lab/cli.py", line 37>:
+ 37           RESUME                   0
+
+ 38           LOAD_GLOBAL              1 (build_parser + NULL)
+              CALL                     0
+              LOAD_ATTR                3 (parse_args + NULL|self)
+              LOAD_FAST_BORROW         0 (argv)
+              CALL                     1
+              STORE_FAST               1 (args)
+
+ 39           LOAD_FAST_BORROW         1 (args)
+              LOAD_ATTR                4 (command)
+              LOAD_CONST               0 ('analyse')
+              COMPARE_OP              88 (bool(==))
+              POP_JUMP_IF_FALSE       96 (to L1)
+              NOT_TAKEN
+
+ 40           LOAD_GLOBAL              7 (analyse_track + NULL)
+
+ 41           LOAD_FAST_BORROW         1 (args)
+              LOAD_ATTR                8 (audio_file)
+
+ 42           LOAD_FAST_BORROW         1 (args)
+              LOAD_ATTR               10 (out)
+
+ 43           LOAD_FAST_BORROW         1 (args)
+              LOAD_ATTR               12 (window_sec)
+
+ 44           LOAD_FAST_BORROW         1 (args)
+              LOAD_ATTR               14 (hop_sec)
+
+ 45           LOAD_FAST_BORROW         1 (args)
+              LOAD_ATTR               16 (sr)
+
+ 46           LOAD_FAST_BORROW         1 (args)
+              LOAD_ATTR               18 (no_plots)
+              TO_BOOL
+              UNARY_NOT
+
+ 40           LOAD_CONST               1 (('out_root', 'window_sec', 'hop_sec', 'sr', 'make_plots'))
+              CALL_KW                  6
+              STORE_FAST               2 (timeline)
+
+ 48           LOAD_GLOBAL             21 (print + NULL)
+              LOAD_FAST_BORROW         2 (timeline)
+              CALL                     1
+              POP_TOP
+
+ 49           LOAD_SMALL_INT           0
+              RETURN_VALUE
+
+ 50   L1:     LOAD_FAST_BORROW         1 (args)
+              LOAD_ATTR                4 (command)
+              LOAD_CONST               2 ('batch')
+              COMPARE_OP              88 (bool(==))
+              POP_JUMP_IF_FALSE      105 (to L4)
+              NOT_TAKEN
+
+ 51           LOAD_GLOBAL             23 (batch_analyse + NULL)
+
+ 52           LOAD_FAST_BORROW         1 (args)
+              LOAD_ATTR               24 (audio_root)
+
+ 53           LOAD_FAST_BORROW         1 (args)
+              LOAD_ATTR               10 (out)
+
+ 54           LOAD_FAST_BORROW         1 (args)
+              LOAD_ATTR               12 (window_sec)
+
+ 55           LOAD_FAST_BORROW         1 (args)
+              LOAD_ATTR               14 (hop_sec)
+
+ 56           LOAD_FAST_BORROW         1 (args)
+              LOAD_ATTR               16 (sr)
+
+ 57           LOAD_FAST_BORROW         1 (args)
+              LOAD_ATTR               18 (no_plots)
+              TO_BOOL
+              UNARY_NOT
+
+ 51           LOAD_CONST               1 (('out_root', 'window_sec', 'hop_sec', 'sr', 'make_plots'))
+              CALL_KW                  6
+              STORE_FAST               3 (outputs)
+
+ 59           LOAD_FAST_BORROW         3 (outputs)
+              GET_ITER
+      L2:     FOR_ITER                14 (to L3)
+              STORE_FAST               4 (path)
+
+ 60           LOAD_GLOBAL             21 (print + NULL)
+              LOAD_FAST_BORROW         4 (path)
+              CALL                     1
+              POP_TOP
+              JUMP_BACKWARD           16 (to L2)
+
+ 59   L3:     END_FOR
+              POP_ITER
+
+ 61           LOAD_SMALL_INT           0
+              RETURN_VALUE
+
+ 62   L4:     LOAD_FAST_BORROW         1 (args)
+              LOAD_ATTR                4 (command)
+              LOAD_CONST               3 ('merge-human')
+              COMPARE_OP              88 (bool(==))
+              POP_JUMP_IF_FALSE       55 (to L5)
+              NOT_TAKEN
+
+ 63           LOAD_GLOBAL             21 (print + NULL)
+              LOAD_GLOBAL             27 (merge_human_labels + NULL)
+              LOAD_FAST_BORROW         1 (args)
+              LOAD_ATTR               28 (timeline_json)
+              LOAD_FAST_BORROW         1 (args)
+              LOAD_ATTR               30 (annotation_csv)
+              LOAD_FAST_BORROW         1 (args)
+              LOAD_ATTR               10 (out)
+              CALL                     3
+              CALL                     1
+              POP_TOP
+
+ 64           LOAD_SMALL_INT           0
+              RETURN_VALUE
+
+ 65   L5:     LOAD_GLOBAL             33 (AssertionError + NULL)
+              LOAD_CONST               4 ('unhandled command: ')
+              LOAD_FAST_BORROW         1 (args)
+              LOAD_ATTR                4 (command)
+              FORMAT_SIMPLE
+              BUILD_STRING             2
+              CALL                     1
+              RAISE_VARARGS            1

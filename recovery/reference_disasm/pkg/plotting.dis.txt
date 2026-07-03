@@ -1,0 +1,481 @@
+# === pkg/plotting === (from plotting.cpython-314.pyc)
+
+## STRUCTURE
+# code object: <module>
+# argcount=0 posonly=0 kwonly=0
+# varnames=()
+# names=('__future__', 'annotations', 'pathlib', 'Path', 'os', 'numpy', 'np', 'pandas', 'pd', 'features', 'AudioData', 'write_plots')
+# literal consts=[0, ('annotations',), ('Path',), None, ('AudioData',)]
+
+  # code object: __annotate__
+  # argcount=1 posonly=1 kwonly=0
+  # varnames=('format',)
+  # names=()
+  # literal consts=[2, 'audio', 'AudioData', 'features', 'pd.DataFrame', 'similarity', 'np.ndarray', 'outdir', 'Path', 'slug', 'str', 'return', 'None']
+
+  # code object: write_plots
+  # argcount=5 posonly=0 kwonly=0
+  # varnames=('audio', 'features', 'similarity', 'outdir', 'slug', 'librosa', 'matplotlib', 'plt', 'times', 'mel', 'mel_db', 'col')
+  # names=('mkdir', 'os', 'environ', 'setdefault', 'str', 'librosa', 'librosa.display', 'matplotlib', 'use', 'matplotlib.pyplot', 'pyplot', 'np', 'linspace', 'duration_sec', 'len', 'y', 'figure', 'plot', 'max', 'abs', 'title', 'path', 'stem', 'xlabel', 'tight_layout', 'savefig', 'close', 'feature', 'melspectrogram', 'sr', 'power_to_db', 'display', 'specshow', 'colorbar', 'replace', 'ylim', 'ylabel', 'legend', 'imshow')
+  # literal consts=[True, ('parents', 'exist_ok'), 'MPLCONFIGDIR', '.matplotlib-cache', None, 'Agg', 0.0, ('num',), ('figsize',), 0.4, 0.8, ('linewidth', 'alpha'), 'start_sec', 'intensity_01', 1e-09, 'intensity', ('label',), ': waveform and intensity proxy', 'time (s)', '_overview.png', ('dpi',), ('y', 'sr', 'n_mels'), ('ref',), 'time', 'mel', ('sr', 'x_axis', 'y_axis'), '%+2.0f dB', ('format',), ': mel spectrogram', '_mel_spectrogram.png', '_01', '', 1.05, ': interpretable feature curves', '0-1 within track', '_feature_curves.png', 'lower', 'auto', ('origin', 'aspect', 'vmin', 'vmax'), 'cosine similarity', ': material/style self-similarity', 'analysis window', '_self_similarity.png', (13, 4), (13, 5), (13, 6), ('intensity_01', 'rhythm_density_01', 'noise_glitch_01', 'melody_focus_01'), -0.05, (7, 6), -1]
+
+
+## FULL DISASSEMBLY
+  0           RESUME                   0
+
+  1           LOAD_SMALL_INT           0
+              LOAD_CONST               1 (('annotations',))
+              IMPORT_NAME              0 (__future__)
+              IMPORT_FROM              1 (annotations)
+              STORE_NAME               1 (annotations)
+              POP_TOP
+
+  3           LOAD_SMALL_INT           0
+              LOAD_CONST               2 (('Path',))
+              IMPORT_NAME              2 (pathlib)
+              IMPORT_FROM              3 (Path)
+              STORE_NAME               3 (Path)
+              POP_TOP
+
+  4           LOAD_SMALL_INT           0
+              LOAD_CONST               3 (None)
+              IMPORT_NAME              4 (os)
+              STORE_NAME               4 (os)
+
+  6           LOAD_SMALL_INT           0
+              LOAD_CONST               3 (None)
+              IMPORT_NAME              5 (numpy)
+              STORE_NAME               6 (np)
+
+  7           LOAD_SMALL_INT           0
+              LOAD_CONST               3 (None)
+              IMPORT_NAME              7 (pandas)
+              STORE_NAME               8 (pd)
+
+  9           LOAD_SMALL_INT           1
+              LOAD_CONST               4 (('AudioData',))
+              IMPORT_NAME              9 (features)
+              IMPORT_FROM             10 (AudioData)
+              STORE_NAME              10 (AudioData)
+              POP_TOP
+
+ 12           LOAD_CONST               5 (<code object __annotate__ at 0x104a3eb30, file "partycore-audio-lab/src/partycore_audio_lab/plotting.py", line 12>)
+              MAKE_FUNCTION
+              LOAD_CONST               6 (<code object write_plots at 0x12e80ac00, file "partycore-audio-lab/src/partycore_audio_lab/plotting.py", line 12>)
+              MAKE_FUNCTION
+              SET_FUNCTION_ATTRIBUTE  16 (annotate)
+              STORE_NAME              11 (write_plots)
+              LOAD_CONST               3 (None)
+              RETURN_VALUE
+
+Disassembly of <code object __annotate__ at 0x104a3eb30, file "partycore-audio-lab/src/partycore_audio_lab/plotting.py", line 12>:
+ 12           RESUME                   0
+              LOAD_FAST_BORROW         0 (format)
+              LOAD_SMALL_INT           2
+              COMPARE_OP             132 (>)
+              POP_JUMP_IF_FALSE        3 (to L1)
+              NOT_TAKEN
+              LOAD_COMMON_CONSTANT     1 (NotImplementedError)
+              RAISE_VARARGS            1
+      L1:     LOAD_CONST               1 ('audio')
+              LOAD_CONST               2 ('AudioData')
+              LOAD_CONST               3 ('features')
+              LOAD_CONST               4 ('pd.DataFrame')
+              LOAD_CONST               5 ('similarity')
+              LOAD_CONST               6 ('np.ndarray')
+              LOAD_CONST               7 ('outdir')
+              LOAD_CONST               8 ('Path')
+              LOAD_CONST               9 ('slug')
+              LOAD_CONST              10 ('str')
+              LOAD_CONST              11 ('return')
+              LOAD_CONST              12 ('None')
+              BUILD_MAP                6
+              RETURN_VALUE
+
+Disassembly of <code object write_plots at 0x12e80ac00, file "partycore-audio-lab/src/partycore_audio_lab/plotting.py", line 12>:
+ 12           RESUME                   0
+
+ 13           LOAD_FAST_BORROW         3 (outdir)
+              LOAD_ATTR                1 (mkdir + NULL|self)
+              LOAD_CONST               0 (True)
+              LOAD_CONST               0 (True)
+              LOAD_CONST               1 (('parents', 'exist_ok'))
+              CALL_KW                  2
+              POP_TOP
+
+ 14           LOAD_GLOBAL              2 (os)
+              LOAD_ATTR                4 (environ)
+              LOAD_ATTR                7 (setdefault + NULL|self)
+              LOAD_CONST               2 ('MPLCONFIGDIR')
+              LOAD_GLOBAL              9 (str + NULL)
+              LOAD_FAST_BORROW         3 (outdir)
+              LOAD_CONST               3 ('.matplotlib-cache')
+              BINARY_OP               11 (/)
+              CALL                     1
+              CALL                     2
+              POP_TOP
+
+ 16           LOAD_SMALL_INT           0
+              LOAD_CONST               4 (None)
+              IMPORT_NAME              5 (librosa)
+              STORE_FAST               5 (librosa)
+
+ 17           LOAD_SMALL_INT           0
+              LOAD_CONST               4 (None)
+              IMPORT_NAME              6 (librosa.display)
+              STORE_FAST               5 (librosa)
+
+ 18           LOAD_SMALL_INT           0
+              LOAD_CONST               4 (None)
+              IMPORT_NAME              7 (matplotlib)
+              STORE_FAST               6 (matplotlib)
+
+ 20           LOAD_FAST_BORROW         6 (matplotlib)
+              LOAD_ATTR               17 (use + NULL|self)
+              LOAD_CONST               5 ('Agg')
+              CALL                     1
+              POP_TOP
+
+ 21           LOAD_SMALL_INT           0
+              LOAD_CONST               4 (None)
+              IMPORT_NAME              9 (matplotlib.pyplot)
+              IMPORT_FROM             10 (pyplot)
+              STORE_FAST               7 (plt)
+              POP_TOP
+
+ 23           LOAD_GLOBAL             22 (np)
+              LOAD_ATTR               24 (linspace)
+              PUSH_NULL
+              LOAD_CONST               6 (0.0)
+              LOAD_FAST_BORROW         0 (audio)
+              LOAD_ATTR               26 (duration_sec)
+              LOAD_GLOBAL             29 (len + NULL)
+              LOAD_FAST_BORROW         0 (audio)
+              LOAD_ATTR               30 (y)
+              CALL                     1
+              LOAD_CONST               7 (('num',))
+              CALL_KW                  3
+              STORE_FAST               8 (times)
+
+ 25           LOAD_FAST_BORROW         7 (plt)
+              LOAD_ATTR               33 (figure + NULL|self)
+              LOAD_CONST              43 ((13, 4))
+              LOAD_CONST               8 (('figsize',))
+              CALL_KW                  1
+              POP_TOP
+
+ 26           LOAD_FAST_BORROW         7 (plt)
+              LOAD_ATTR               35 (plot + NULL|self)
+              LOAD_FAST_BORROW_LOAD_FAST_BORROW 128 (times, audio)
+              LOAD_ATTR               30 (y)
+              LOAD_CONST               9 (0.4)
+              LOAD_CONST              10 (0.8)
+              LOAD_CONST              11 (('linewidth', 'alpha'))
+              CALL_KW                  4
+              POP_TOP
+
+ 27           LOAD_FAST_BORROW         7 (plt)
+              LOAD_ATTR               35 (plot + NULL|self)
+              LOAD_FAST_BORROW         1 (features)
+              LOAD_CONST              12 ('start_sec')
+              BINARY_OP               26 ([])
+              LOAD_FAST_BORROW         1 (features)
+              LOAD_CONST              13 ('intensity_01')
+              BINARY_OP               26 ([])
+              LOAD_GLOBAL             37 (max + NULL)
+              LOAD_GLOBAL             22 (np)
+              LOAD_ATTR               36 (max)
+              PUSH_NULL
+              LOAD_GLOBAL             22 (np)
+              LOAD_ATTR               38 (abs)
+              PUSH_NULL
+              LOAD_FAST_BORROW         0 (audio)
+              LOAD_ATTR               30 (y)
+              CALL                     1
+              CALL                     1
+              LOAD_CONST              14 (1e-09)
+              CALL                     2
+              BINARY_OP                5 (*)
+              LOAD_CONST              15 ('intensity')
+              LOAD_CONST              16 (('label',))
+              CALL_KW                  3
+              POP_TOP
+
+ 28           LOAD_FAST_BORROW         7 (plt)
+              LOAD_ATTR               41 (title + NULL|self)
+              LOAD_FAST_BORROW         0 (audio)
+              LOAD_ATTR               42 (path)
+              LOAD_ATTR               44 (stem)
+              FORMAT_SIMPLE
+              LOAD_CONST              17 (': waveform and intensity proxy')
+              BUILD_STRING             2
+              CALL                     1
+              POP_TOP
+
+ 29           LOAD_FAST_BORROW         7 (plt)
+              LOAD_ATTR               47 (xlabel + NULL|self)
+              LOAD_CONST              18 ('time (s)')
+              CALL                     1
+              POP_TOP
+
+ 30           LOAD_FAST_BORROW         7 (plt)
+              LOAD_ATTR               49 (tight_layout + NULL|self)
+              CALL                     0
+              POP_TOP
+
+ 31           LOAD_FAST_BORROW         7 (plt)
+              LOAD_ATTR               51 (savefig + NULL|self)
+              LOAD_FAST_BORROW_LOAD_FAST_BORROW 52 (outdir, slug)
+              FORMAT_SIMPLE
+              LOAD_CONST              19 ('_overview.png')
+              BUILD_STRING             2
+              BINARY_OP               11 (/)
+              LOAD_SMALL_INT         150
+              LOAD_CONST              20 (('dpi',))
+              CALL_KW                  2
+              POP_TOP
+
+ 32           LOAD_FAST_BORROW         7 (plt)
+              LOAD_ATTR               53 (close + NULL|self)
+              CALL                     0
+              POP_TOP
+
+ 34           LOAD_FAST_BORROW         5 (librosa)
+              LOAD_ATTR               54 (feature)
+              LOAD_ATTR               57 (melspectrogram + NULL|self)
+              LOAD_FAST_BORROW         0 (audio)
+              LOAD_ATTR               30 (y)
+              LOAD_FAST_BORROW         0 (audio)
+              LOAD_ATTR               58 (sr)
+              LOAD_SMALL_INT          96
+              LOAD_CONST              21 (('y', 'sr', 'n_mels'))
+              CALL_KW                  3
+              STORE_FAST               9 (mel)
+
+ 35           LOAD_FAST_BORROW         5 (librosa)
+              LOAD_ATTR               61 (power_to_db + NULL|self)
+              LOAD_FAST_BORROW         9 (mel)
+              LOAD_GLOBAL             22 (np)
+              LOAD_ATTR               36 (max)
+              LOAD_CONST              22 (('ref',))
+              CALL_KW                  2
+              STORE_FAST              10 (mel_db)
+
+ 36           LOAD_FAST_BORROW         7 (plt)
+              LOAD_ATTR               33 (figure + NULL|self)
+              LOAD_CONST              44 ((13, 5))
+              LOAD_CONST               8 (('figsize',))
+              CALL_KW                  1
+              POP_TOP
+
+ 37           LOAD_FAST_BORROW         5 (librosa)
+              LOAD_ATTR               62 (display)
+              LOAD_ATTR               65 (specshow + NULL|self)
+              LOAD_FAST_BORROW_LOAD_FAST_BORROW 160 (mel_db, audio)
+              LOAD_ATTR               58 (sr)
+              LOAD_CONST              23 ('time')
+              LOAD_CONST              24 ('mel')
+              LOAD_CONST              25 (('sr', 'x_axis', 'y_axis'))
+              CALL_KW                  4
+              POP_TOP
+
+ 38           LOAD_FAST_BORROW         7 (plt)
+              LOAD_ATTR               67 (colorbar + NULL|self)
+              LOAD_CONST              26 ('%+2.0f dB')
+              LOAD_CONST              27 (('format',))
+              CALL_KW                  1
+              POP_TOP
+
+ 39           LOAD_FAST_BORROW         7 (plt)
+              LOAD_ATTR               41 (title + NULL|self)
+              LOAD_FAST_BORROW         0 (audio)
+              LOAD_ATTR               42 (path)
+              LOAD_ATTR               44 (stem)
+              FORMAT_SIMPLE
+              LOAD_CONST              28 (': mel spectrogram')
+              BUILD_STRING             2
+              CALL                     1
+              POP_TOP
+
+ 40           LOAD_FAST_BORROW         7 (plt)
+              LOAD_ATTR               49 (tight_layout + NULL|self)
+              CALL                     0
+              POP_TOP
+
+ 41           LOAD_FAST_BORROW         7 (plt)
+              LOAD_ATTR               51 (savefig + NULL|self)
+              LOAD_FAST_BORROW_LOAD_FAST_BORROW 52 (outdir, slug)
+              FORMAT_SIMPLE
+              LOAD_CONST              29 ('_mel_spectrogram.png')
+              BUILD_STRING             2
+              BINARY_OP               11 (/)
+              LOAD_SMALL_INT         150
+              LOAD_CONST              20 (('dpi',))
+              CALL_KW                  2
+              POP_TOP
+
+ 42           LOAD_FAST_BORROW         7 (plt)
+              LOAD_ATTR               53 (close + NULL|self)
+              CALL                     0
+              POP_TOP
+
+ 44           LOAD_FAST_BORROW         7 (plt)
+              LOAD_ATTR               33 (figure + NULL|self)
+              LOAD_CONST              45 ((13, 6))
+              LOAD_CONST               8 (('figsize',))
+              CALL_KW                  1
+              POP_TOP
+
+ 45           LOAD_CONST              46 (('intensity_01', 'rhythm_density_01', 'noise_glitch_01', 'melody_focus_01'))
+              GET_ITER
+      L1:     FOR_ITER                52 (to L2)
+              STORE_FAST              11 (col)
+
+ 46           LOAD_FAST_BORROW         7 (plt)
+              LOAD_ATTR               35 (plot + NULL|self)
+              LOAD_FAST_BORROW         1 (features)
+              LOAD_CONST              12 ('start_sec')
+              BINARY_OP               26 ([])
+              LOAD_FAST_BORROW_LOAD_FAST_BORROW 27 (features, col)
+              BINARY_OP               26 ([])
+              LOAD_FAST_BORROW        11 (col)
+              LOAD_ATTR               69 (replace + NULL|self)
+              LOAD_CONST              30 ('_01')
+              LOAD_CONST              31 ('')
+              CALL                     2
+              LOAD_CONST              16 (('label',))
+              CALL_KW                  3
+              POP_TOP
+              JUMP_BACKWARD           54 (to L1)
+
+ 45   L2:     END_FOR
+              POP_ITER
+
+ 47           LOAD_FAST_BORROW         7 (plt)
+              LOAD_ATTR               71 (ylim + NULL|self)
+              LOAD_CONST              47 (-0.05)
+              LOAD_CONST              32 (1.05)
+              CALL                     2
+              POP_TOP
+
+ 48           LOAD_FAST_BORROW         7 (plt)
+              LOAD_ATTR               41 (title + NULL|self)
+              LOAD_FAST_BORROW         0 (audio)
+              LOAD_ATTR               42 (path)
+              LOAD_ATTR               44 (stem)
+              FORMAT_SIMPLE
+              LOAD_CONST              33 (': interpretable feature curves')
+              BUILD_STRING             2
+              CALL                     1
+              POP_TOP
+
+ 49           LOAD_FAST_BORROW         7 (plt)
+              LOAD_ATTR               47 (xlabel + NULL|self)
+              LOAD_CONST              18 ('time (s)')
+              CALL                     1
+              POP_TOP
+
+ 50           LOAD_FAST_BORROW         7 (plt)
+              LOAD_ATTR               73 (ylabel + NULL|self)
+              LOAD_CONST              34 ('0-1 within track')
+              CALL                     1
+              POP_TOP
+
+ 51           LOAD_FAST_BORROW         7 (plt)
+              LOAD_ATTR               75 (legend + NULL|self)
+              CALL                     0
+              POP_TOP
+
+ 52           LOAD_FAST_BORROW         7 (plt)
+              LOAD_ATTR               49 (tight_layout + NULL|self)
+              CALL                     0
+              POP_TOP
+
+ 53           LOAD_FAST_BORROW         7 (plt)
+              LOAD_ATTR               51 (savefig + NULL|self)
+              LOAD_FAST_BORROW_LOAD_FAST_BORROW 52 (outdir, slug)
+              FORMAT_SIMPLE
+              LOAD_CONST              35 ('_feature_curves.png')
+              BUILD_STRING             2
+              BINARY_OP               11 (/)
+              LOAD_SMALL_INT         150
+              LOAD_CONST              20 (('dpi',))
+              CALL_KW                  2
+              POP_TOP
+
+ 54           LOAD_FAST_BORROW         7 (plt)
+              LOAD_ATTR               53 (close + NULL|self)
+              CALL                     0
+              POP_TOP
+
+ 56           LOAD_FAST_BORROW         7 (plt)
+              LOAD_ATTR               33 (figure + NULL|self)
+              LOAD_CONST              48 ((7, 6))
+              LOAD_CONST               8 (('figsize',))
+              CALL_KW                  1
+              POP_TOP
+
+ 57           LOAD_FAST_BORROW         7 (plt)
+              LOAD_ATTR               77 (imshow + NULL|self)
+              LOAD_FAST_BORROW         2 (similarity)
+              LOAD_CONST              36 ('lower')
+              LOAD_CONST              37 ('auto')
+              LOAD_CONST              49 (-1)
+              LOAD_SMALL_INT           1
+              LOAD_CONST              38 (('origin', 'aspect', 'vmin', 'vmax'))
+              CALL_KW                  5
+              POP_TOP
+
+ 58           LOAD_FAST_BORROW         7 (plt)
+              LOAD_ATTR               67 (colorbar + NULL|self)
+              LOAD_CONST              39 ('cosine similarity')
+              LOAD_CONST              16 (('label',))
+              CALL_KW                  1
+              POP_TOP
+
+ 59           LOAD_FAST_BORROW         7 (plt)
+              LOAD_ATTR               41 (title + NULL|self)
+              LOAD_FAST_BORROW         0 (audio)
+              LOAD_ATTR               42 (path)
+              LOAD_ATTR               44 (stem)
+              FORMAT_SIMPLE
+              LOAD_CONST              40 (': material/style self-similarity')
+              BUILD_STRING             2
+              CALL                     1
+              POP_TOP
+
+ 60           LOAD_FAST_BORROW         7 (plt)
+              LOAD_ATTR               47 (xlabel + NULL|self)
+              LOAD_CONST              41 ('analysis window')
+              CALL                     1
+              POP_TOP
+
+ 61           LOAD_FAST_BORROW         7 (plt)
+              LOAD_ATTR               73 (ylabel + NULL|self)
+              LOAD_CONST              41 ('analysis window')
+              CALL                     1
+              POP_TOP
+
+ 62           LOAD_FAST_BORROW         7 (plt)
+              LOAD_ATTR               49 (tight_layout + NULL|self)
+              CALL                     0
+              POP_TOP
+
+ 63           LOAD_FAST_BORROW         7 (plt)
+              LOAD_ATTR               51 (savefig + NULL|self)
+              LOAD_FAST_BORROW_LOAD_FAST_BORROW 52 (outdir, slug)
+              FORMAT_SIMPLE
+              LOAD_CONST              42 ('_self_similarity.png')
+              BUILD_STRING             2
+              BINARY_OP               11 (/)
+              LOAD_SMALL_INT         150
+              LOAD_CONST              20 (('dpi',))
+              CALL_KW                  2
+              POP_TOP
+
+ 64           LOAD_FAST_BORROW         7 (plt)
+              LOAD_ATTR               53 (close + NULL|self)
+              CALL                     0
+              POP_TOP
+              LOAD_CONST               4 (None)
+              RETURN_VALUE

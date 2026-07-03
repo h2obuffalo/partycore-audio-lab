@@ -1,0 +1,29 @@
+# === pkg/__init__ === (from __init__.cpython-314.pyc)
+
+## STRUCTURE
+# code object: <module>
+# docstring: 'Breakcore-oriented audio analysis helpers for Partycore.'
+# argcount=0 posonly=0 kwonly=0
+# varnames=()
+# names=('__doc__', 'analyse_track', '__all__')
+# literal consts=['Breakcore-oriented audio analysis helpers for Partycore.', ('analyse_track',), 'analyse_track', None]
+
+
+## FULL DISASSEMBLY
+  0           RESUME                   0
+
+  1           LOAD_CONST               0 ('Breakcore-oriented audio analysis helpers for Partycore.')
+              STORE_NAME               0 (__doc__)
+
+  3           LOAD_SMALL_INT           1
+              LOAD_CONST               1 (('analyse_track',))
+              IMPORT_NAME              1 (analyse_track)
+              IMPORT_FROM              1 (analyse_track)
+              STORE_NAME               1 (analyse_track)
+              POP_TOP
+
+  5           LOAD_CONST               2 ('analyse_track')
+              BUILD_LIST               1
+              STORE_NAME               2 (__all__)
+              LOAD_CONST               3 (None)
+              RETURN_VALUE
